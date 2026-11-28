@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-11-28T00:15:04+00:00",
+  "generated_at": "2026-11-28T21:05:53+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 12,
@@ -697,11 +697,11 @@
       "active": true
     },
     "conf_weights": [
-      0.01957257963620027,
-      0.09754782082179947,
-      -0.1063750070441066,
-      -0.23421346300219562,
-      -0.09190987002912972,
+      0.019572579636199947,
+      0.09754782082179925,
+      -0.10637500704410305,
+      -0.234213463002197,
+      -0.09190987002912927,
       9.514134544646458
     ],
     "conf_names": [
@@ -1799,34 +1799,6 @@
       "indoor": false
     },
     {
-      "game_id": "2026_12_NE_LAC",
-      "week": 12,
-      "kickoff": "2026-11-29T21:05:00+00:00",
-      "away": "Patriots",
-      "home": "Chargers",
-      "pick": "Over",
-      "edge": 9.0,
-      "confidence": 0.75,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Patriots on 7 more days of rest"
-        },
-        {
-          "kind": "weather",
-          "text": "Indoors, weather removed"
-        }
-      ],
-      "line": 34.5,
-      "model_total": 43.5,
-      "wind": null,
-      "indoor": true
-    },
-    {
       "game_id": "2026_13_JAX_CHI",
       "week": 13,
       "kickoff": "2026-12-06T18:00:00+00:00",
@@ -1857,8 +1829,8 @@
       "away": "Raiders",
       "home": "Browns",
       "pick": "Over",
-      "edge": 7.1,
-      "confidence": 0.59,
+      "edge": 8.2,
+      "confidence": 0.68,
       "tier": "A",
       "top_pick": true,
       "qualified": true,
@@ -1869,10 +1841,38 @@
           "text": "Browns on 7 more days of rest"
         }
       ],
-      "line": 39.5,
-      "model_total": 46.6,
+      "line": 38.5,
+      "model_total": 46.7,
       "wind": null,
       "indoor": false
+    },
+    {
+      "game_id": "2026_12_NE_LAC",
+      "week": 12,
+      "kickoff": "2026-11-29T21:05:00+00:00",
+      "away": "Patriots",
+      "home": "Chargers",
+      "pick": "Over",
+      "edge": 7.9,
+      "confidence": 0.65,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Patriots on 7 more days of rest"
+        },
+        {
+          "kind": "weather",
+          "text": "Indoors, weather removed"
+        }
+      ],
+      "line": 35.5,
+      "model_total": 43.4,
+      "wind": null,
+      "indoor": true
     },
     {
       "game_id": "2026_13_LAC_TB",
@@ -3983,7 +3983,7 @@
       "n": 21,
       "pct": 57.1,
       "side": "over",
-      "corr": -0.895
+      "corr": -0.894
     }
   },
   "ratings": [
