@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-11-28T21:05:53+00:00",
+  "generated_at": "2026-11-28T22:37:05+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 12,
@@ -697,11 +697,11 @@
       "active": true
     },
     "conf_weights": [
-      0.019572579636199947,
-      0.09754782082179925,
-      -0.10637500704410305,
-      -0.234213463002197,
-      -0.09190987002912927,
+      0.01957257963620027,
+      0.09754782082179947,
+      -0.1063750070441066,
+      -0.23421346300219562,
+      -0.09190987002912972,
       9.514134544646458
     ],
     "conf_names": [
@@ -1932,6 +1932,30 @@
       "indoor": false
     },
     {
+      "game_id": "2026_12_SEA_SF",
+      "week": 12,
+      "kickoff": "2026-11-29T21:25:00+00:00",
+      "away": "Seahawks",
+      "home": "49ers",
+      "pick": "Over",
+      "edge": 4.5,
+      "confidence": 0.37,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Seahawks on 7 more days of rest"
+        }
+      ],
+      "line": 41.5,
+      "model_total": 46.0,
+      "wind": null,
+      "indoor": false
+    },
+    {
       "game_id": "2026_12_NYJ_MIA",
       "week": 12,
       "kickoff": "2026-11-29T18:00:00+00:00",
@@ -1992,30 +2016,6 @@
       "model_total": 48.0,
       "wind": null,
       "indoor": true
-    },
-    {
-      "game_id": "2026_12_SEA_SF",
-      "week": 12,
-      "kickoff": "2026-11-29T21:25:00+00:00",
-      "away": "Seahawks",
-      "home": "49ers",
-      "pick": "Over",
-      "edge": 3.3,
-      "confidence": 0.28,
-      "tier": "A",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Seahawks on 7 more days of rest"
-        }
-      ],
-      "line": 42.5,
-      "model_total": 45.8,
-      "wind": null,
-      "indoor": false
     },
     {
       "game_id": "2026_12_NYG_IND",
@@ -3983,7 +3983,7 @@
       "n": 21,
       "pct": 57.1,
       "side": "over",
-      "corr": -0.894
+      "corr": -0.895
     }
   },
   "ratings": [
