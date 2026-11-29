@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-11-28T22:48:22+00:00",
+  "generated_at": "2026-11-29T02:05:36+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 12,
@@ -697,11 +697,11 @@
       "active": true
     },
     "conf_weights": [
-      0.01957257963620027,
-      0.09754782082179947,
-      -0.10637500704410482,
-      -0.23421346300220344,
-      -0.09190987002913041,
+      0.019572579636199947,
+      0.09754782082179925,
+      -0.10637500704410749,
+      -0.23421346300219933,
+      -0.0919098700291315,
       9.514134544646462
     ],
     "conf_names": [
@@ -1307,34 +1307,6 @@
       "sigma": 9.4
     },
     {
-      "game_id": "2026_12_ATL_MIN",
-      "week": 12,
-      "kickoff": "2026-11-29T18:00:00+00:00",
-      "away": "Falcons",
-      "home": "Vikings",
-      "pick": "ATL",
-      "edge": -1.9,
-      "confidence": 0.2,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Falcons on 7 more days of rest"
-        },
-        {
-          "kind": "rating",
-          "text": "Model ranks Vikings #11, Falcons #23"
-        }
-      ],
-      "pick_spread": 7.0,
-      "model_margin": 5.1,
-      "market_margin": 7.0,
-      "sigma": 9.3
-    },
-    {
       "game_id": "2026_13_MIA_DEN",
       "week": 13,
       "kickoff": "2026-12-06T21:05:00+00:00",
@@ -1380,6 +1352,34 @@
       "pick_spread": 3.0,
       "model_margin": 1.2,
       "market_margin": 3.0,
+      "sigma": 9.3
+    },
+    {
+      "game_id": "2026_12_ATL_MIN",
+      "week": 12,
+      "kickoff": "2026-11-29T18:00:00+00:00",
+      "away": "Falcons",
+      "home": "Vikings",
+      "pick": "ATL",
+      "edge": -1.8,
+      "confidence": 0.19,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Falcons on 7 more days of rest"
+        },
+        {
+          "kind": "rating",
+          "text": "Model ranks Vikings #11, Falcons #23"
+        }
+      ],
+      "pick_spread": 6.5,
+      "model_margin": 4.7,
+      "market_margin": 6.5,
       "sigma": 9.3
     },
     {
@@ -1433,6 +1433,30 @@
       "model_margin": 12.7,
       "market_margin": 14.0,
       "sigma": 9.4
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "week": 13,
+      "kickoff": "2026-12-08T01:15:00+00:00",
+      "away": "Cowboys",
+      "home": "Seahawks",
+      "pick": "DAL",
+      "edge": -1.2,
+      "confidence": 0.13,
+      "tier": "C",
+      "top_pick": false,
+      "qualified": true,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Cowboys on 3 more days of rest"
+        }
+      ],
+      "pick_spread": 6.0,
+      "model_margin": 4.8,
+      "market_margin": 6.0,
+      "sigma": 9.3
     },
     {
       "game_id": "2026_12_SEA_SF",
@@ -1606,6 +1630,30 @@
       "sigma": 9.3
     },
     {
+      "game_id": "2026_12_LV_CLE",
+      "week": 12,
+      "kickoff": "2026-11-30T01:20:00+00:00",
+      "away": "Raiders",
+      "home": "Browns",
+      "pick": "LV",
+      "edge": -0.7,
+      "confidence": 0.07,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Browns on 7 more days of rest"
+        }
+      ],
+      "pick_spread": 6.0,
+      "model_margin": 5.3,
+      "market_margin": 6.0,
+      "sigma": 9.3
+    },
+    {
       "game_id": "2026_13_CAR_MIN",
       "week": 13,
       "kickoff": "2026-12-06T21:25:00+00:00",
@@ -1675,30 +1723,6 @@
       "model_margin": -12.1,
       "market_margin": -12.5,
       "sigma": 9.4
-    },
-    {
-      "game_id": "2026_12_LV_CLE",
-      "week": 12,
-      "kickoff": "2026-11-30T01:20:00+00:00",
-      "away": "Raiders",
-      "home": "Browns",
-      "pick": "LV",
-      "edge": -0.3,
-      "confidence": 0.03,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Browns on 7 more days of rest"
-        }
-      ],
-      "pick_spread": 4.5,
-      "model_margin": 4.2,
-      "market_margin": 4.5,
-      "sigma": 9.3
     },
     {
       "game_id": "2026_13_HOU_PIT",
@@ -2014,6 +2038,30 @@
       "drivers": [],
       "line": 39.5,
       "model_total": 43.6,
+      "wind": null,
+      "indoor": false
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "week": 13,
+      "kickoff": "2026-12-08T01:15:00+00:00",
+      "away": "Cowboys",
+      "home": "Seahawks",
+      "pick": "Under",
+      "edge": -3.7,
+      "confidence": 0.31,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Cowboys on 3 more days of rest"
+        }
+      ],
+      "line": 51.5,
+      "model_total": 47.8,
       "wind": null,
       "indoor": false
     },
@@ -4055,16 +4103,16 @@
   },
   "board_balance": {
     "spread": {
-      "n": 23,
-      "pct": 65.2,
+      "n": 24,
+      "pct": 66.7,
       "side": "underdog",
-      "corr": -0.368
+      "corr": -0.382
     },
     "total": {
-      "n": 23,
-      "pct": 60.9,
+      "n": 24,
+      "pct": 58.3,
       "side": "over",
-      "corr": -0.877
+      "corr": -0.878
     }
   },
   "ratings": [
