@@ -1509,10 +1509,7 @@ def main():
                             in_season_weight=in_season_weight)
     for _f in (picks, total_picks):
         if len(_f) and "confidence" in _f.columns:
-            cw = _f["current_week"] if "current_week" in _f.columns else True
-            rel, absol = relative_tiers(_f["confidence"],
-                                        _f["qualified"] & cw,
-                                        _abs_cuts)
+            rel, absol = relative_tiers(_f["confidence"], absolute_cuts=_abs_cuts)
             _f["tier_rel"] = rel
             _f["tier_abs"] = absol
 
@@ -1699,7 +1696,7 @@ def main():
     def week_strength(frame, label):
         if not len(frame) or "tier_rel" not in frame.columns:
             return None
-        top = frame[(frame.tier_rel == "A")]
+        top = frame[(frame.tier_rel == "A") & frame.qualified]
         if not len(top):
             return None
         weak = int((top["tier_abs"].isin(["D", "E"]) | top["tier_abs"].isna()).sum())
