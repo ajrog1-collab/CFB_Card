@@ -284,8 +284,8 @@ def write_payload(path, payload):
     return len(text)
 
 
-def relative_tiers(conf, qualified, absolute_cuts=None):
-    """Star bands cut across the picks that actually cleared the bar.
+def relative_tiers(conf, qualified=None, absolute_cuts=None):
+    """Star bands cut across the board.
 
     Two jobs were being asked of one number. Qualification answers "is any of
     this worth betting", and it has to be absolute — a historical threshold —
@@ -293,15 +293,14 @@ def relative_tiers(conf, qualified, absolute_cuts=None):
     "which of these is best", and that only means something relative to the
     board in front of you.
 
-    So the gate stays absolute and the ranking goes relative: of the picks that
-    survived, the top fifth are five stars. A thin week yields few qualified
-    picks and therefore few stars, rather than a full board of false confidence.
+    So the gate stays absolute and the ranking goes relative: of the picks on the
+    board, the top fifth are five stars. Qualifying still decides what is worth
+    betting and what gets logged; the stars only order the board.
 
     `absolute_cuts`, when given, records where each pick would have landed on
     the historical scale, so the card can say when a week is weak.
     """
     conf = np.asarray(conf, dtype=float)
-    qualified = np.asarray(qualified, dtype=bool)
     out = [None] * len(conf)
     absolute = [None] * len(conf)
 
@@ -309,7 +308,13 @@ def relative_tiers(conf, qualified, absolute_cuts=None):
         for i, c in enumerate(conf):
             absolute[i] = assign_tier(c, absolute_cuts)
 
-    idx = np.where(qualified & np.isfinite(conf))[0]
+    # Rank every pick on the board, not just the ones that qualify. Ranking the
+    # qualified slice alone meant a week with three qualified picks produced a
+    # lone five-star and nothing else, while every other card showed no stars at
+    # all. Qualifying is still the gate — it drives the gold PICK bar, the
+    # QUALIFIED filter and what gets logged — but the stars now say where each
+    # pick sits on the board you are actually looking at.
+    idx = np.where(np.isfinite(conf))[0]
     if not len(idx):
         return out, absolute
 
