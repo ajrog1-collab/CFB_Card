@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:17:28+00:00",
+  "generated_at": "2026-12-02T11:52:55+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 14,
@@ -45,16 +45,16 @@
   "board_balance": {
     "spread": {
       "n": 11,
-      "pct": 63.6,
+      "pct": 72.7,
       "side": "underdog",
-      "corr": 0.174,
+      "corr": -0.414,
       "debias": "history"
     },
     "total": {
       "n": 11,
-      "pct": 72.7,
+      "pct": 63.6,
       "side": "over",
-      "corr": -0.715,
+      "corr": -0.669,
       "debias": "history"
     }
   },
@@ -63,7 +63,7 @@
       "market": "spreads",
       "top_n": 3,
       "weak": 0,
-      "top_edge": 5.6
+      "top_edge": 8.3
     },
     {
       "market": "totals",
@@ -1506,13 +1506,13 @@
       }
     ],
     "conf_weights": [
-      -5.989660421223363e-06,
-      0.023080757450725464,
-      -6.55669294488704,
-      -0.33394232869386625,
+      -5.989660421136546e-06,
+      0.023080757450725686,
+      -6.556692944887016,
+      -0.33394232869386503,
       1.7763568394002505e-15,
-      0.2675742692892371,
-      11.849027339902275
+      0.267574269289236,
+      11.849027339902278
     ],
     "conf_names": [
       "abs_pred",
@@ -2097,6 +2097,37 @@
   "qb_season": 2026,
   "picks": [
     {
+      "game_id": 401869534,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "We rate Indiana 7.5 pts lower than the book's number implies"
+        },
+        {
+          "kind": "rating",
+          "text": "We rate UCLA 5.5 pts higher than the book's number implies"
+        }
+      ],
+      "home_rating": 5.4,
+      "away_rating": 2.1,
+      "week": 14,
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "away": "UCLA",
+      "home": "Indiana",
+      "pick": "Indiana",
+      "pick_spread": 14.0,
+      "model_margin": -5.7,
+      "market_margin": -14.0,
+      "edge": 8.3,
+      "confidence": 0.66,
+      "sigma": 12.5,
+      "top_pick": true,
+      "tier": "A",
+      "tier_absolute": "A",
+      "qualified": true,
+      "current_week": true
+    },
+    {
       "game_id": 401869545,
       "drivers": [
         {
@@ -2138,11 +2169,11 @@
       "away": "Toledo",
       "home": "Buffalo",
       "pick": "Toledo",
-      "pick_spread": -7.0,
-      "model_margin": -12.4,
-      "market_margin": -7.0,
-      "edge": -5.4,
-      "confidence": 0.43,
+      "pick_spread": -7.5,
+      "model_margin": -12.7,
+      "market_margin": -7.5,
+      "edge": -5.2,
+      "confidence": 0.41,
       "sigma": 12.5,
       "top_pick": true,
       "tier": "A",
@@ -2155,7 +2186,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "4.0 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "3.8 pts of disagreement against a typical miss of 13 on games like this"
         }
       ],
       "home_rating": 0.9,
@@ -2165,15 +2196,15 @@
       "away": "North Texas",
       "home": "UTSA",
       "pick": "North Texas",
-      "pick_spread": 7.5,
-      "model_margin": 3.5,
-      "market_margin": 7.5,
-      "edge": -4.0,
-      "confidence": 0.32,
+      "pick_spread": 7.0,
+      "model_margin": 3.2,
+      "market_margin": 7.0,
+      "edge": -3.8,
+      "confidence": 0.3,
       "sigma": 12.5,
       "top_pick": true,
-      "tier": "A",
-      "tier_absolute": "C",
+      "tier": "B",
+      "tier_absolute": "D",
       "qualified": true,
       "current_week": true
     },
@@ -2225,8 +2256,8 @@
       "edge": -3.2,
       "confidence": 0.25,
       "sigma": 12.5,
-      "top_pick": true,
-      "tier": "B",
+      "top_pick": false,
+      "tier": "C",
       "tier_absolute": "E",
       "qualified": true,
       "current_week": true
@@ -2277,42 +2308,11 @@
       "away": "Jacksonville State",
       "home": "Liberty",
       "pick": "Jacksonville State",
-      "pick_spread": 13.5,
-      "model_margin": 11.5,
-      "market_margin": 13.5,
-      "edge": -2.0,
-      "confidence": 0.16,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401869534,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "We rate Indiana 7.5 pts lower than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate UCLA 5.5 pts higher than the book's number implies"
-        }
-      ],
-      "home_rating": 2.1,
-      "away_rating": 5.4,
-      "week": 14,
-      "kickoff": "2026-12-06T01:00:00+00:00",
-      "away": "Indiana",
-      "home": "UCLA",
-      "pick": "Indiana",
-      "pick_spread": -14.0,
-      "model_margin": -15.6,
-      "market_margin": -14.0,
-      "edge": -1.6,
-      "confidence": 0.12,
+      "pick_spread": 13.0,
+      "model_margin": 11.3,
+      "market_margin": 13.0,
+      "edge": -1.7,
+      "confidence": 0.14,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
@@ -2421,8 +2421,8 @@
       ],
       "week": 14,
       "kickoff": "2026-12-06T01:00:00+00:00",
-      "away": "Indiana",
-      "home": "UCLA",
+      "away": "UCLA",
+      "home": "Indiana",
       "pick": "Over",
       "line": 38.0,
       "model_total": 52.9,
@@ -2441,7 +2441,7 @@
       "drivers": [
         {
           "kind": "weather",
-          "text": "26 mph wind, the biggest drag on scoring"
+          "text": "19 mph wind, the biggest drag on scoring"
         }
       ],
       "week": 14,
@@ -2450,11 +2450,11 @@
       "home": "New Mexico",
       "pick": "Over",
       "line": 39.5,
-      "model_total": 52.7,
-      "edge": 13.2,
-      "wind": 26.5,
+      "model_total": 54.0,
+      "edge": 14.5,
+      "wind": 19.2,
       "indoor": false,
-      "confidence": 1.0,
+      "confidence": 1.1,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
@@ -2475,11 +2475,11 @@
       "home": "Boise State",
       "pick": "Under",
       "line": 57.5,
-      "model_total": 44.5,
-      "edge": -13.0,
-      "wind": 14.6,
+      "model_total": 43.5,
+      "edge": -14.0,
+      "wind": 16.0,
       "indoor": false,
-      "confidence": 0.99,
+      "confidence": 1.06,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
@@ -2545,6 +2545,26 @@
       "current_week": true
     },
     {
+      "game_id": 401869535,
+      "drivers": [],
+      "week": 14,
+      "kickoff": "2026-12-04T23:00:00+00:00",
+      "away": "Jacksonville State",
+      "home": "Liberty",
+      "pick": "Over",
+      "line": 51.0,
+      "model_total": 56.7,
+      "edge": 5.7,
+      "wind": 7.3,
+      "indoor": false,
+      "confidence": 0.43,
+      "top_pick": false,
+      "tier": "C",
+      "tier_absolute": "B",
+      "qualified": true,
+      "current_week": true
+    },
+    {
       "game_id": 401869545,
       "drivers": [
         {
@@ -2574,22 +2594,27 @@
       "current_week": true
     },
     {
-      "game_id": 401869535,
-      "drivers": [],
+      "game_id": 401869546,
+      "drivers": [
+        {
+          "kind": "defense",
+          "text": "Defence drives this one: the two rate 7 pts below average combined"
+        }
+      ],
       "week": 14,
-      "kickoff": "2026-12-04T23:00:00+00:00",
-      "away": "Jacksonville State",
-      "home": "Liberty",
+      "kickoff": "2026-12-05T00:00:00+00:00",
+      "away": "Louisiana Tech",
+      "home": "Georgia Southern",
       "pick": "Over",
-      "line": 51.5,
-      "model_total": 56.7,
-      "edge": 5.2,
-      "wind": 4.1,
+      "line": 52.0,
+      "model_total": 55.9,
+      "edge": 3.9,
+      "wind": 7.9,
       "indoor": false,
-      "confidence": 0.39,
+      "confidence": 0.3,
       "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "B",
+      "tier": "D",
+      "tier_absolute": "D",
       "qualified": false,
       "current_week": true
     },
@@ -2606,40 +2631,15 @@
       "away": "Wake Forest",
       "home": "Miami",
       "pick": "Under",
-      "line": 57.5,
+      "line": 56.5,
       "model_total": 52.7,
-      "edge": -4.8,
-      "wind": 7.4,
+      "edge": -3.8,
+      "wind": 9.4,
       "indoor": false,
-      "confidence": 0.36,
+      "confidence": 0.29,
       "top_pick": false,
       "tier": "D",
-      "tier_absolute": "C",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401869546,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 7 pts below average combined"
-        }
-      ],
-      "week": 14,
-      "kickoff": "2026-12-05T00:00:00+00:00",
-      "away": "Louisiana Tech",
-      "home": "Georgia Southern",
-      "pick": "Over",
-      "line": 51.5,
-      "model_total": 55.9,
-      "edge": 4.4,
-      "wind": 8.6,
-      "indoor": false,
-      "confidence": 0.33,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "C",
+      "tier_absolute": "D",
       "qualified": false,
       "current_week": true
     },
@@ -2656,15 +2656,15 @@
       "away": "Toledo",
       "home": "Buffalo",
       "pick": "Over",
-      "line": 49.0,
-      "model_total": 53.2,
-      "edge": 4.2,
+      "line": 49.5,
+      "model_total": 53.3,
+      "edge": 3.8,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.32,
+      "confidence": 0.28,
       "top_pick": false,
       "tier": "E",
-      "tier_absolute": "C",
+      "tier_absolute": "D",
       "qualified": false,
       "current_week": true
     },
@@ -2674,19 +2674,23 @@
         {
           "kind": "defense",
           "text": "Defence drives this one: the two rate 5 pts above average combined"
+        },
+        {
+          "kind": "weather",
+          "text": "22 mph wind, the biggest drag on scoring"
         }
       ],
       "week": 15,
       "kickoff": "2026-12-12T20:00:00+00:00",
       "away": "Navy",
       "home": "Army",
-      "pick": "Over",
+      "pick": "Under",
       "line": 40.5,
-      "model_total": 41.9,
-      "edge": 1.4,
-      "wind": 9.4,
+      "model_total": 39.3,
+      "edge": -1.2,
+      "wind": 22.1,
       "indoor": false,
-      "confidence": 0.11,
+      "confidence": 0.09,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
@@ -8586,7 +8590,7 @@
   ],
   "record": {
     "settled": 403,
-    "pending": 12,
+    "pending": 13,
     "wins": 209,
     "losses": 194,
     "pushes": 0,
@@ -11584,12 +11588,12 @@
     },
     {
       "rank": 153,
-      "team": "Tennessee Tech",
+      "team": "Idaho State",
       "rating": -1.23
     },
     {
       "rank": 154,
-      "team": "Idaho State",
+      "team": "Tennessee Tech",
       "rating": -1.23
     },
     {
@@ -11784,82 +11788,82 @@
     },
     {
       "rank": 193,
-      "team": "Butler",
-      "rating": -1.44
-    },
-    {
-      "rank": 194,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 195,
-      "team": "Davidson",
-      "rating": -1.44
-    },
-    {
-      "rank": 196,
       "team": "Indiana State",
       "rating": -1.44
     },
     {
-      "rank": 197,
-      "team": "Charleston Southern",
-      "rating": -1.44
-    },
-    {
-      "rank": 198,
+      "rank": 194,
       "team": "Wagner",
       "rating": -1.44
     },
     {
-      "rank": 199,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "Lafayette",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Morgan State",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
-      "team": "Southeastern Louisiana",
-      "rating": -1.44
-    },
-    {
-      "rank": 203,
-      "team": "Stetson",
-      "rating": -1.44
-    },
-    {
-      "rank": 204,
-      "team": "Alcorn State",
-      "rating": -1.44
-    },
-    {
-      "rank": 205,
-      "team": "North Dakota",
-      "rating": -1.44
-    },
-    {
-      "rank": 206,
+      "rank": 195,
       "team": "Dayton",
       "rating": -1.44
     },
     {
-      "rank": 207,
+      "rank": 196,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 197,
       "team": "Maine",
       "rating": -1.44
     },
     {
-      "rank": 208,
+      "rank": 198,
+      "team": "Charleston Southern",
+      "rating": -1.44
+    },
+    {
+      "rank": 199,
+      "team": "Southeastern Louisiana",
+      "rating": -1.44
+    },
+    {
+      "rank": 200,
+      "team": "Butler",
+      "rating": -1.44
+    },
+    {
+      "rank": 201,
+      "team": "Alcorn State",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
+      "team": "Morgan State",
+      "rating": -1.44
+    },
+    {
+      "rank": 203,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "Stetson",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
       "team": "Morehead State",
+      "rating": -1.44
+    },
+    {
+      "rank": 206,
+      "team": "North Dakota",
+      "rating": -1.44
+    },
+    {
+      "rank": 207,
+      "team": "Davidson",
+      "rating": -1.44
+    },
+    {
+      "rank": 208,
+      "team": "Valparaiso",
       "rating": -1.44
     },
     {
