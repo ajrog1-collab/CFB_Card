@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:52:55+00:00",
+  "generated_at": "2026-12-02T14:08:08+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 14,
@@ -77,7 +77,7 @@
     "model_disagree": 0.023,
     "missing_epa": -6.557,
     "rivalry": -0.334,
-    "wx_unknown": 0.0,
+    "wx_unknown": -0.0,
     "immaturity": 0.268,
     "baseline": 11.85
   },
@@ -1397,7 +1397,7 @@
       "model_disagree": 0.023,
       "missing_epa": -6.557,
       "rivalry": -0.334,
-      "wx_unknown": 0.0,
+      "wx_unknown": -0.0,
       "immaturity": 0.268,
       "baseline": 11.85
     },
@@ -1506,13 +1506,13 @@
       }
     ],
     "conf_weights": [
-      -5.989660421136546e-06,
-      0.023080757450725686,
-      -6.556692944887016,
-      -0.33394232869386503,
-      1.7763568394002505e-15,
-      0.267574269289236,
-      11.849027339902278
+      -5.989660421223363e-06,
+      0.02308075745072613,
+      -6.556692944887029,
+      -0.33394232869387575,
+      -3.552713678800501e-15,
+      0.267574269289238,
+      11.849027339902268
     ],
     "conf_names": [
       "abs_pred",
@@ -2555,7 +2555,7 @@
       "line": 51.0,
       "model_total": 56.7,
       "edge": 5.7,
-      "wind": 7.3,
+      "wind": 8.3,
       "indoor": false,
       "confidence": 0.43,
       "top_pick": false,
@@ -2590,6 +2590,31 @@
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "B",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401869536,
+      "drivers": [
+        {
+          "kind": "weather",
+          "text": "Indoor, weather removed"
+        }
+      ],
+      "week": 14,
+      "kickoff": "2026-12-05T17:00:00+00:00",
+      "away": "Toledo",
+      "home": "Buffalo",
+      "pick": "Over",
+      "line": 49.0,
+      "model_total": 53.2,
+      "edge": 4.2,
+      "wind": 0.0,
+      "indoor": true,
+      "confidence": 0.32,
+      "top_pick": false,
+      "tier": "D",
+      "tier_absolute": "C",
       "qualified": false,
       "current_week": true
     },
@@ -2637,31 +2662,6 @@
       "wind": 9.4,
       "indoor": false,
       "confidence": 0.29,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "D",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401869536,
-      "drivers": [
-        {
-          "kind": "weather",
-          "text": "Indoor, weather removed"
-        }
-      ],
-      "week": 14,
-      "kickoff": "2026-12-05T17:00:00+00:00",
-      "away": "Toledo",
-      "home": "Buffalo",
-      "pick": "Over",
-      "line": 49.5,
-      "model_total": 53.3,
-      "edge": 3.8,
-      "wind": 0.0,
-      "indoor": true,
-      "confidence": 0.28,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "D",
@@ -11523,12 +11523,12 @@
     },
     {
       "rank": 140,
-      "team": "Southern Utah",
+      "team": "Norfolk State",
       "rating": -1.21
     },
     {
       "rank": 141,
-      "team": "Norfolk State",
+      "team": "Southern Utah",
       "rating": -1.21
     },
     {
@@ -11588,12 +11588,12 @@
     },
     {
       "rank": 153,
-      "team": "Idaho State",
+      "team": "Tennessee Tech",
       "rating": -1.23
     },
     {
       "rank": 154,
-      "team": "Tennessee Tech",
+      "team": "Idaho State",
       "rating": -1.23
     },
     {
@@ -11788,82 +11788,82 @@
     },
     {
       "rank": 193,
-      "team": "Indiana State",
-      "rating": -1.44
-    },
-    {
-      "rank": 194,
-      "team": "Wagner",
-      "rating": -1.44
-    },
-    {
-      "rank": 195,
       "team": "Dayton",
       "rating": -1.44
     },
     {
-      "rank": 196,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 197,
-      "team": "Maine",
-      "rating": -1.44
-    },
-    {
-      "rank": 198,
-      "team": "Charleston Southern",
-      "rating": -1.44
-    },
-    {
-      "rank": 199,
-      "team": "Southeastern Louisiana",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "Butler",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Alcorn State",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
+      "rank": 194,
       "team": "Morgan State",
       "rating": -1.44
     },
     {
-      "rank": 203,
-      "team": "Lafayette",
+      "rank": 195,
+      "team": "Indiana State",
       "rating": -1.44
     },
     {
-      "rank": 204,
-      "team": "Stetson",
+      "rank": 196,
+      "team": "Maine",
       "rating": -1.44
     },
     {
-      "rank": 205,
-      "team": "Morehead State",
+      "rank": 197,
+      "team": "Butler",
       "rating": -1.44
     },
     {
-      "rank": 206,
+      "rank": 198,
       "team": "North Dakota",
       "rating": -1.44
     },
     {
-      "rank": 207,
+      "rank": 199,
       "team": "Davidson",
       "rating": -1.44
     },
     {
-      "rank": 208,
+      "rank": 200,
+      "team": "Morehead State",
+      "rating": -1.44
+    },
+    {
+      "rank": 201,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
       "team": "Valparaiso",
+      "rating": -1.44
+    },
+    {
+      "rank": 203,
+      "team": "Charleston Southern",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
+      "team": "Alcorn State",
+      "rating": -1.44
+    },
+    {
+      "rank": 206,
+      "team": "Stetson",
+      "rating": -1.44
+    },
+    {
+      "rank": 207,
+      "team": "Southeastern Louisiana",
+      "rating": -1.44
+    },
+    {
+      "rank": 208,
+      "team": "Wagner",
       "rating": -1.44
     },
     {
