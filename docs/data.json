@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:31:56+00:00",
+  "generated_at": "2026-12-04T23:31:55+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 14,
@@ -44,30 +44,28 @@
   },
   "board_balance": {
     "spread": {
-      "n": 11,
-      "pct": 81.8,
+      "n": 10,
+      "pct": 80.0,
       "side": "underdog",
-      "corr": 0.335,
       "debias": "history"
     },
     "total": {
-      "n": 11,
-      "pct": 72.7,
+      "n": 10,
+      "pct": 70.0,
       "side": "over",
-      "corr": -0.744,
       "debias": "history"
     }
   },
   "week_strength": [
     {
       "market": "spreads",
-      "top_n": 3,
+      "top_n": 2,
       "weak": 0,
-      "top_edge": 5.2
+      "top_edge": 5.4
     },
     {
       "market": "totals",
-      "top_n": 3,
+      "top_n": 2,
       "weak": 0,
       "top_edge": 17.4
     }
@@ -1506,13 +1504,13 @@
       }
     ],
     "conf_weights": [
-      -7.842541235418409e-05,
-      0.022173418029336922,
-      -6.557949121488729,
-      -0.30976241516817415,
-      1.7763568394002505e-15,
-      0.2671909555143027,
-      11.850049613552414
+      -7.84254123545238e-05,
+      0.022173418029336478,
+      -6.5579491214887335,
+      -0.30976241516818304,
+      0.0,
+      0.26719095551430183,
+      11.85004961355242
     ],
     "conf_names": [
       "abs_pred",
@@ -1774,22 +1772,6 @@
       "logo": "https://cdn.collegefootballdata.com/logos/500/84.png",
       "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/84.png"
     },
-    "Jacksonville State": {
-      "abbr": "JXST",
-      "conf": "Conference USA",
-      "color": "#cc0000",
-      "alt": "#000000",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/55.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/55.png"
-    },
-    "Liberty": {
-      "abbr": "LIB",
-      "conf": "Conference USA",
-      "color": "#0a254e",
-      "alt": "#b72025",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/2335.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/2335.png"
-    },
     "Louisiana Tech": {
       "abbr": "LT",
       "conf": "Sun Belt",
@@ -1965,22 +1947,6 @@
       "points": 2.4,
       "estimated": false
     },
-    "Jacksonville State": {
-      "starter": "Caden Creel",
-      "starter_ppa": 0.247,
-      "backup": "Jack Moran",
-      "backup_ppa": 1.504,
-      "points": -37.7,
-      "estimated": false
-    },
-    "Liberty": {
-      "starter": "Jaylen Henderson",
-      "starter_ppa": 0.282,
-      "backup": "Ethan Vasko",
-      "backup_ppa": 0.527,
-      "points": -7.4,
-      "estimated": false
-    },
     "Louisiana Tech": {
       "starter": "Blake Baker",
       "starter_ppa": 0.282,
@@ -2115,11 +2081,11 @@
       "away": "UCLA",
       "home": "Indiana",
       "pick": "UCLA",
-      "pick_spread": 13.5,
-      "model_margin": 8.3,
-      "market_margin": 13.5,
-      "edge": -5.2,
-      "confidence": 0.42,
+      "pick_spread": 14.0,
+      "model_margin": 8.6,
+      "market_margin": 14.0,
+      "edge": -5.4,
+      "confidence": 0.43,
       "sigma": 12.5,
       "top_pick": true,
       "tier": "A",
@@ -2176,7 +2142,7 @@
       "confidence": 0.36,
       "sigma": 12.5,
       "top_pick": true,
-      "tier": "A",
+      "tier": "B",
       "tier_absolute": "C",
       "qualified": true,
       "current_week": true
@@ -2230,7 +2196,7 @@
       "confidence": 0.23,
       "sigma": 12.5,
       "top_pick": false,
-      "tier": "B",
+      "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
       "current_week": true
@@ -2284,7 +2250,7 @@
       "confidence": 0.2,
       "sigma": 12.5,
       "top_pick": false,
-      "tier": "C",
+      "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
       "current_week": true
@@ -2304,11 +2270,11 @@
       "away": "North Dakota State",
       "home": "New Mexico",
       "pick": "North Dakota State",
-      "pick_spread": 10.0,
-      "model_margin": 8.9,
-      "market_margin": 10.0,
-      "edge": -1.1,
-      "confidence": 0.09,
+      "pick_spread": 9.5,
+      "model_margin": 8.7,
+      "market_margin": 9.5,
+      "edge": -0.8,
+      "confidence": 0.07,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
@@ -2339,37 +2305,6 @@
       "model_margin": 16.7,
       "market_margin": 17.5,
       "edge": -0.8,
-      "confidence": 0.06,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401869535,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "We rate Jacksonville State 5.2 pts higher than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate Liberty 4.4 pts higher than the book's number implies"
-        }
-      ],
-      "home_rating": 3.6,
-      "away_rating": 1.5,
-      "week": 14,
-      "kickoff": "2026-12-04T23:00:00+00:00",
-      "away": "Jacksonville State",
-      "home": "Liberty",
-      "pick": "Jacksonville State",
-      "pick_spread": 11.0,
-      "model_margin": 10.3,
-      "market_margin": 11.0,
-      "edge": -0.7,
       "confidence": 0.06,
       "sigma": 12.5,
       "top_pick": false,
@@ -2448,12 +2383,12 @@
       "away": "UCLA",
       "home": "Indiana",
       "pick": "Over",
-      "line": 38.0,
+      "line": 38.5,
       "model_total": 52.8,
-      "edge": 14.8,
+      "edge": 14.3,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 1.12,
+      "confidence": 1.08,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
@@ -2473,14 +2408,14 @@
       "away": "San Diego State",
       "home": "Boise State",
       "pick": "Under",
-      "line": 57.5,
-      "model_total": 44.4,
-      "edge": -13.1,
+      "line": 55.5,
+      "model_total": 44.3,
+      "edge": -11.2,
       "wind": 14.7,
       "indoor": false,
-      "confidence": 0.99,
+      "confidence": 0.85,
       "top_pick": true,
-      "tier": "A",
+      "tier": "B",
       "tier_absolute": "A",
       "qualified": true,
       "current_week": true
@@ -2538,7 +2473,7 @@
       "indoor": true,
       "confidence": 0.53,
       "top_pick": true,
-      "tier": "B",
+      "tier": "C",
       "tier_absolute": "A",
       "qualified": true,
       "current_week": true
@@ -2573,26 +2508,6 @@
       "current_week": true
     },
     {
-      "game_id": 401869535,
-      "drivers": [],
-      "week": 14,
-      "kickoff": "2026-12-04T23:00:00+00:00",
-      "away": "Jacksonville State",
-      "home": "Liberty",
-      "pick": "Over",
-      "line": 50.5,
-      "model_total": 56.6,
-      "edge": 6.1,
-      "wind": 7.2,
-      "indoor": false,
-      "confidence": 0.46,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "B",
-      "qualified": true,
-      "current_week": true
-    },
-    {
       "game_id": 401869546,
       "drivers": [
         {
@@ -2606,15 +2521,15 @@
       "home": "Georgia Southern",
       "pick": "Over",
       "line": 50.5,
-      "model_total": 55.8,
-      "edge": 5.3,
-      "wind": 8.5,
+      "model_total": 56.3,
+      "edge": 5.8,
+      "wind": 11.2,
       "indoor": false,
-      "confidence": 0.4,
+      "confidence": 0.44,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "B",
-      "qualified": false,
+      "qualified": true,
       "current_week": true
     },
     {
@@ -2633,7 +2548,7 @@
       "line": 57.5,
       "model_total": 52.7,
       "edge": -4.8,
-      "wind": 5.9,
+      "wind": 5.8,
       "indoor": false,
       "confidence": 0.37,
       "top_pick": false,
@@ -2681,11 +2596,11 @@
       "home": "Army",
       "pick": "Over",
       "line": 40.5,
-      "model_total": 41.8,
-      "edge": 1.3,
-      "wind": 11.0,
+      "model_total": 41.5,
+      "edge": 1.0,
+      "wind": 13.0,
       "indoor": false,
-      "confidence": 0.1,
+      "confidence": 0.07,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
@@ -8585,7 +8500,7 @@
   ],
   "record": {
     "settled": 403,
-    "pending": 14,
+    "pending": 15,
     "wins": 209,
     "losses": 194,
     "pushes": 0,
@@ -11518,12 +11433,12 @@
     },
     {
       "rank": 140,
-      "team": "Southern Utah",
+      "team": "Norfolk State",
       "rating": -1.21
     },
     {
       "rank": 141,
-      "team": "Norfolk State",
+      "team": "Southern Utah",
       "rating": -1.21
     },
     {
@@ -11783,82 +11698,82 @@
     },
     {
       "rank": 193,
-      "team": "Davidson",
-      "rating": -1.44
-    },
-    {
-      "rank": 194,
-      "team": "Wagner",
-      "rating": -1.44
-    },
-    {
-      "rank": 195,
       "team": "Maine",
       "rating": -1.44
     },
     {
-      "rank": 196,
+      "rank": 194,
       "team": "Alcorn State",
       "rating": -1.44
     },
     {
-      "rank": 197,
-      "team": "Butler",
-      "rating": -1.44
-    },
-    {
-      "rank": 198,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 199,
-      "team": "Lafayette",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "North Dakota",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
-      "team": "Stetson",
-      "rating": -1.44
-    },
-    {
-      "rank": 203,
-      "team": "Indiana State",
-      "rating": -1.44
-    },
-    {
-      "rank": 204,
-      "team": "Dayton",
-      "rating": -1.44
-    },
-    {
-      "rank": 205,
+      "rank": 195,
       "team": "Charleston Southern",
       "rating": -1.44
     },
     {
-      "rank": 206,
-      "team": "Southeastern Louisiana",
+      "rank": 196,
+      "team": "Davidson",
       "rating": -1.44
     },
     {
-      "rank": 207,
+      "rank": 197,
       "team": "Morgan State",
       "rating": -1.44
     },
     {
-      "rank": 208,
+      "rank": 198,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 199,
+      "team": "Indiana State",
+      "rating": -1.44
+    },
+    {
+      "rank": 200,
+      "team": "Southeastern Louisiana",
+      "rating": -1.44
+    },
+    {
+      "rank": 201,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
+      "team": "Wagner",
+      "rating": -1.44
+    },
+    {
+      "rank": 203,
+      "team": "Stetson",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "Valparaiso",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
       "team": "Morehead State",
+      "rating": -1.44
+    },
+    {
+      "rank": 206,
+      "team": "North Dakota",
+      "rating": -1.44
+    },
+    {
+      "rank": 207,
+      "team": "Dayton",
+      "rating": -1.44
+    },
+    {
+      "rank": 208,
+      "team": "Butler",
       "rating": -1.44
     },
     {
