@@ -1,15 +1,15 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-06T20:53:20+00:00",
+  "generated_at": "2026-12-06T21:22:43+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 13,
   "assumed_price": -110.0,
   "top_pick_count": 5,
   "state": {
-    "games_played": 180,
-    "in_season_weight": 0.738,
+    "games_played": 186,
+    "in_season_weight": 0.744,
     "home_field": 1.83,
     "uses_epa": false,
     "uses_turnovers": false,
@@ -697,11 +697,11 @@
       "active": true
     },
     "conf_weights": [
-      0.01957257963620027,
-      0.09754782082179947,
-      -0.1063750070441066,
-      -0.23421346300219562,
-      -0.09190987002912972,
+      0.019572579636199947,
+      0.09754782082179925,
+      -0.10637500704410305,
+      -0.234213463002197,
+      -0.09190987002912927,
       9.514134544646458
     ],
     "conf_names": [
@@ -1251,30 +1251,6 @@
   },
   "picks": [
     {
-      "game_id": "2026_13_MIA_DEN",
-      "week": 13,
-      "kickoff": "2026-12-06T21:05:00+00:00",
-      "away": "Dolphins",
-      "home": "Broncos",
-      "pick": "MIA",
-      "edge": -2.2,
-      "confidence": 0.23,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks Broncos #13, Dolphins #29"
-        }
-      ],
-      "pick_spread": 16.5,
-      "model_margin": 14.3,
-      "market_margin": 16.5,
-      "sigma": 9.5
-    },
-    {
       "game_id": "2026_13_DAL_SEA",
       "week": 13,
       "kickoff": "2026-12-08T01:15:00+00:00",
@@ -1297,30 +1273,6 @@
       "model_margin": 5.5,
       "market_margin": 7.0,
       "sigma": 9.4
-    },
-    {
-      "game_id": "2026_13_PHI_ARI",
-      "week": 13,
-      "kickoff": "2026-12-06T21:05:00+00:00",
-      "away": "Eagles",
-      "home": "Cardinals",
-      "pick": "PHI",
-      "edge": -1.4,
-      "confidence": 0.15,
-      "tier": "B",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Eagles on 3 more days of rest"
-        }
-      ],
-      "pick_spread": -3.5,
-      "model_margin": -4.9,
-      "market_margin": -3.5,
-      "sigma": 9.3
     },
     {
       "game_id": "2026_13_CAR_MIN",
@@ -1376,44 +1328,20 @@
       "away": "Texans",
       "home": "Steelers",
       "pick": "PIT",
-      "edge": 0.0,
-      "confidence": 0.0,
+      "edge": 0.1,
+      "confidence": 0.01,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
       "current_week": true,
       "drivers": [],
       "pick_spread": 2.5,
-      "model_margin": -2.5,
+      "model_margin": -2.4,
       "market_margin": -2.5,
       "sigma": 9.3
     }
   ],
   "total_picks": [
-    {
-      "game_id": "2026_13_PHI_ARI",
-      "week": 13,
-      "kickoff": "2026-12-06T21:05:00+00:00",
-      "away": "Eagles",
-      "home": "Cardinals",
-      "pick": "Over",
-      "edge": 8.1,
-      "confidence": 0.67,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Eagles on 3 more days of rest"
-        }
-      ],
-      "line": 38.5,
-      "model_total": 46.6,
-      "wind": null,
-      "indoor": false
-    },
     {
       "game_id": "2026_13_HOU_PIT",
       "week": 13,
@@ -1430,25 +1358,6 @@
       "drivers": [],
       "line": 36.5,
       "model_total": 43.3,
-      "wind": null,
-      "indoor": false
-    },
-    {
-      "game_id": "2026_13_MIA_DEN",
-      "week": 13,
-      "kickoff": "2026-12-06T21:05:00+00:00",
-      "away": "Dolphins",
-      "home": "Broncos",
-      "pick": "Over",
-      "edge": 5.9,
-      "confidence": 0.49,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [],
-      "line": 36.5,
-      "model_total": 42.4,
       "wind": null,
       "indoor": false
     },
@@ -1526,6 +1435,54 @@
     }
   ],
   "history": [
+    {
+      "week": 13,
+      "away": "Commanders",
+      "home": "Titans",
+      "pick": "WAS",
+      "pick_spread": -4.5,
+      "edge": -1.1,
+      "margin": 7,
+      "result": "loss",
+      "units": -1.0,
+      "clv": -1.0
+    },
+    {
+      "week": 13,
+      "away": "Jaguars",
+      "home": "Bears",
+      "pick": "JAX",
+      "pick_spread": 3.5,
+      "edge": -2.0,
+      "margin": 18,
+      "result": "loss",
+      "units": -1.0,
+      "clv": 0.5
+    },
+    {
+      "week": 13,
+      "away": "Lions",
+      "home": "Falcons",
+      "pick": "DET",
+      "pick_spread": -5.5,
+      "edge": -1.8,
+      "margin": -8,
+      "result": "win",
+      "units": 0.91,
+      "clv": 1.0
+    },
+    {
+      "week": 13,
+      "away": "49ers",
+      "home": "Giants",
+      "pick": "SF",
+      "pick_spread": -6.0,
+      "edge": -1.0,
+      "margin": -10,
+      "result": "win",
+      "units": 0.91,
+      "clv": 1.0
+    },
     {
       "week": 12,
       "away": "Jets",
@@ -2836,30 +2793,50 @@
       "n": 77,
       "units": 5.27,
       "market": "total"
+    },
+    {
+      "n": 78,
+      "units": 4.27,
+      "market": "spread"
+    },
+    {
+      "n": 79,
+      "units": 5.18,
+      "market": "spread"
+    },
+    {
+      "n": 80,
+      "units": 6.09,
+      "market": "spread"
+    },
+    {
+      "n": 81,
+      "units": 5.09,
+      "market": "spread"
     }
   ],
   "record": {
-    "settled": 77,
-    "pending": 11,
-    "wins": 41,
-    "losses": 32,
+    "settled": 81,
+    "pending": 7,
+    "wins": 43,
+    "losses": 34,
     "pushes": 4,
-    "win_pct": 56.2,
-    "units": 5.27,
-    "roi_pct": 6.8,
-    "avg_clv": 0.49,
-    "beat_close_pct": 40.3,
+    "win_pct": 55.8,
+    "units": 5.09,
+    "roi_pct": 6.3,
+    "avg_clv": 0.48,
+    "beat_close_pct": 42.0,
     "breakeven_pct": 52.4
   },
   "record_by_market": {
     "spread": {
-      "settled": 74,
-      "wins": 40,
-      "losses": 30,
+      "settled": 78,
+      "wins": 42,
+      "losses": 32,
       "pushes": 4,
-      "win_pct": 57.1,
-      "units": 6.36,
-      "roi_pct": 8.6
+      "win_pct": 56.8,
+      "units": 6.18,
+      "roi_pct": 7.9
     },
     "total": {
       "settled": 3,
@@ -2871,20 +2848,20 @@
       "roi_pct": -36.4
     },
     "top": {
-      "settled": 62,
-      "wins": 34,
-      "losses": 26,
+      "settled": 64,
+      "wins": 35,
+      "losses": 27,
       "pushes": 2,
-      "win_pct": 56.7,
-      "units": 4.91,
-      "roi_pct": 7.9
+      "win_pct": 56.5,
+      "units": 4.82,
+      "roi_pct": 7.5
     }
   },
   "clv_by_market": {
     "spread": {
-      "n": 74,
-      "avg": 0.51,
-      "beat_pct": 39.2,
+      "n": 78,
+      "avg": 0.5,
+      "beat_pct": 41.0,
       "median": 0.0
     },
     "total": {
@@ -2894,17 +2871,17 @@
       "median": 1.0
     },
     "all": {
-      "n": 77,
-      "avg": 0.49,
-      "beat_pct": 40.3,
+      "n": 81,
+      "avg": 0.48,
+      "beat_pct": 42.0,
       "median": 0.0
     }
   },
   "clv_by_tier": {
     "A": {
-      "n": 31,
-      "avg": 0.84,
-      "beat_pct": 41.9,
+      "n": 33,
+      "avg": 0.83,
+      "beat_pct": 45.5,
       "median": 0.0
     },
     "B": {
@@ -2918,6 +2895,12 @@
       "avg": 0.0,
       "beat_pct": 20.0,
       "median": 0.0
+    },
+    "D": {
+      "n": 4,
+      "avg": 0.12,
+      "beat_pct": 50.0,
+      "median": 0.25
     }
   },
   "record_tiers": [],
@@ -3431,31 +3414,31 @@
   },
   "board_balance": {
     "spread": {
-      "n": 6,
-      "pct": 66.7,
+      "n": 4,
+      "pct": 75.0,
       "side": "underdog"
     },
     "total": {
-      "n": 6,
-      "pct": 50.0,
+      "n": 4,
+      "pct": 25.0,
       "side": "over"
     }
   },
   "ratings": [
     {
       "rank": 1,
-      "team": "Jaguars",
-      "rating": 4.75
-    },
-    {
-      "rank": 2,
       "team": "Bills",
       "rating": 4.28
     },
     {
-      "rank": 3,
+      "rank": 2,
       "team": "49ers",
-      "rating": 3.98
+      "rating": 4.2
+    },
+    {
+      "rank": 3,
+      "team": "Jaguars",
+      "rating": 4.16
     },
     {
       "rank": 4,
@@ -3464,63 +3447,63 @@
     },
     {
       "rank": 5,
-      "team": "Rams",
-      "rating": 2.81
+      "team": "Bears",
+      "rating": 3.06
     },
     {
       "rank": 6,
-      "team": "Bengals",
-      "rating": 2.68
+      "team": "Rams",
+      "rating": 2.8
     },
     {
       "rank": 7,
       "team": "Lions",
-      "rating": 2.61
+      "rating": 2.77
     },
     {
       "rank": 8,
-      "team": "Seahawks",
-      "rating": 2.59
+      "team": "Bengals",
+      "rating": 2.63
     },
     {
       "rank": 9,
-      "team": "Bears",
-      "rating": 2.32
+      "team": "Seahawks",
+      "rating": 2.61
     },
     {
       "rank": 10,
-      "team": "Texans",
-      "rating": 1.72
+      "team": "Vikings",
+      "rating": 1.68
     },
     {
       "rank": 11,
-      "team": "Vikings",
-      "rating": 1.61
+      "team": "Texans",
+      "rating": 1.67
     },
     {
       "rank": 12,
       "team": "Steelers",
-      "rating": 1.02
+      "rating": 0.99
     },
     {
       "rank": 13,
       "team": "Broncos",
-      "rating": 0.97
+      "rating": 0.95
     },
     {
       "rank": 14,
       "team": "Patriots",
-      "rating": 0.77
+      "rating": 0.8
     },
     {
       "rank": 15,
       "team": "Packers",
-      "rating": 0.27
+      "rating": 0.68
     },
     {
       "rank": 16,
       "team": "Buccaneers",
-      "rating": 0.21
+      "rating": 0.32
     },
     {
       "rank": 17,
@@ -3530,77 +3513,77 @@
     {
       "rank": 18,
       "team": "Giants",
-      "rating": -0.25
+      "rating": -0.48
     },
     {
       "rank": 19,
       "team": "Panthers",
-      "rating": -0.54
+      "rating": -0.49
     },
     {
       "rank": 20,
       "team": "Commanders",
-      "rating": -0.87
+      "rating": -1.25
     },
     {
       "rank": 21,
       "team": "Ravens",
-      "rating": -1.73
+      "rating": -1.77
     },
     {
       "rank": 22,
       "team": "Eagles",
-      "rating": -1.75
+      "rating": -1.78
     },
     {
       "rank": 23,
       "team": "Browns",
-      "rating": -2.05
+      "rating": -2.07
     },
     {
       "rank": 24,
-      "team": "Saints",
-      "rating": -2.09
+      "team": "Falcons",
+      "rating": -2.27
     },
     {
       "rank": 25,
-      "team": "Falcons",
-      "rating": -2.2
-    },
-    {
-      "rank": 26,
       "team": "Raiders",
       "rating": -2.39
     },
     {
+      "rank": 26,
+      "team": "Saints",
+      "rating": -2.44
+    },
+    {
       "rank": 27,
       "team": "Jets",
-      "rating": -2.7
+      "rating": -2.63
     },
     {
       "rank": 28,
       "team": "Colts",
-      "rating": -2.71
+      "rating": -2.76
     },
     {
       "rank": 29,
       "team": "Dolphins",
-      "rating": -3.6
+      "rating": -3.58
     },
     {
       "rank": 30,
       "team": "Chargers",
-      "rating": -4.02
+      "rating": -4.18
     },
     {
       "rank": 31,
       "team": "Titans",
-      "rating": -4.55
+      "rating": -4.3
     },
     {
       "rank": 32,
       "team": "Cardinals",
-      "rating": -4.61
+      "rating": -4.62
     },
     {
       "rank": 33,
@@ -3615,25 +3598,25 @@
     "Totals now qualify and are logged so they build a record, but the backtest is not encouraging: without play-level data the pro totals model ran 1.4 points behind the book and hit 46% on 291 picks. Read the By type panel, not the headline, until the live sample is larger."
   ],
   "season_to_date": {
-    "games": 180,
+    "games": 186,
     "weeks": 13,
     "spread": {
-      "picks": 113,
-      "wins": 54,
-      "losses": 55,
+      "picks": 118,
+      "wins": 57,
+      "losses": 57,
       "pushes": 4,
-      "win_pct": 49.5,
-      "units": -5.91,
-      "roi_pct": -5.2
+      "win_pct": 50.0,
+      "units": -5.18,
+      "roi_pct": -4.4
     },
     "total": {
-      "picks": 16,
-      "wins": 7,
+      "picks": 17,
+      "wins": 8,
       "losses": 9,
       "pushes": 0,
-      "win_pct": 43.8,
-      "units": -2.64,
-      "roi_pct": -16.5
+      "win_pct": 47.1,
+      "units": -1.73,
+      "roi_pct": -10.2
     }
   }
 }
