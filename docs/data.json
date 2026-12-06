@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T02:20:46+00:00",
+  "generated_at": "2026-12-06T20:53:17+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 15,
   "assumed_price": -110.0,
   "state": {
-    "games_played": 899,
+    "games_played": 901,
     "in_season_weight": 0.669,
     "home_field": 3.35,
     "uses_epa": true,
@@ -61,7 +61,7 @@
       "market": "spreads",
       "top_n": 1,
       "weak": 1,
-      "top_edge": 3.5
+      "top_edge": 3.2
     }
   ],
   "uncertainty": {
@@ -1498,13 +1498,13 @@
       }
     ],
     "conf_weights": [
-      -5.989660421230825e-06,
-      0.023080757450725686,
-      -6.5566929448870175,
-      -0.3339423286938749,
+      -5.989660421057191e-06,
+      0.02308075745072502,
+      -6.556692944887029,
+      -0.33394232869387414,
       1.7763568394002505e-15,
-      0.26757426928923744,
-      11.849027339902273
+      0.26757426928923855,
+      11.84902733990228
     ],
     "conf_names": [
       "abs_pred",
@@ -1773,7 +1773,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "3.5 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "3.2 pts of disagreement against a typical miss of 13 on games like this"
         }
       ],
       "home_rating": 0.3,
@@ -1783,15 +1783,15 @@
       "away": "Navy",
       "home": "Army",
       "pick": "Navy",
-      "pick_spread": 1.5,
-      "model_margin": -2.0,
-      "market_margin": 1.5,
-      "edge": -3.5,
-      "confidence": 0.28,
+      "pick_spread": 1.0,
+      "model_margin": -2.2,
+      "market_margin": 1.0,
+      "edge": -3.2,
+      "confidence": 0.26,
       "sigma": 12.5,
       "top_pick": true,
       "tier": "A",
-      "tier_absolute": "D",
+      "tier_absolute": "E",
       "qualified": true,
       "current_week": true
     }
@@ -1810,12 +1810,12 @@
       "away": "Navy",
       "home": "Army",
       "pick": "Over",
-      "line": 38.5,
-      "model_total": 41.1,
-      "edge": 2.6,
-      "wind": 15.7,
+      "line": 38.0,
+      "model_total": 41.4,
+      "edge": 3.4,
+      "wind": 14.0,
       "indoor": false,
-      "confidence": 0.2,
+      "confidence": 0.26,
       "top_pick": false,
       "tier": "A",
       "tier_absolute": "E",
@@ -2902,6 +2902,18 @@
     },
     {
       "week": 14,
+      "away": "UCLA",
+      "home": "Indiana",
+      "pick": "Indiana",
+      "pick_spread": 14.0,
+      "edge": 8.3,
+      "margin": 10,
+      "result": "win",
+      "units": 0.91,
+      "clv": 28.0
+    },
+    {
+      "week": 14,
       "away": "Wake Forest",
       "home": "Miami",
       "pick": "Wake Forest",
@@ -2962,6 +2974,18 @@
     },
     {
       "week": 14,
+      "away": "North Texas",
+      "home": "UTSA",
+      "pick": "North Texas",
+      "pick_spread": 7.5,
+      "edge": -4.0,
+      "margin": 1,
+      "result": "win",
+      "units": 0.91,
+      "clv": 3.0
+    },
+    {
+      "week": 14,
       "away": "Texas Tech",
       "home": "Utah",
       "pick": "Texas Tech",
@@ -2971,6 +2995,30 @@
       "result": "win",
       "units": 0.91,
       "clv": 1.0
+    },
+    {
+      "week": 14,
+      "away": "Indiana",
+      "home": "UCLA",
+      "pick": "Over",
+      "pick_spread": 39.5,
+      "edge": 13.4,
+      "margin": 10,
+      "result": "win",
+      "units": 0.91,
+      "clv": 1.5
+    },
+    {
+      "week": 14,
+      "away": "North Texas",
+      "home": "UTSA",
+      "pick": "Over",
+      "pick_spread": 52.5,
+      "edge": 13.0,
+      "margin": 1,
+      "result": "win",
+      "units": 0.91,
+      "clv": 5.0
     },
     {
       "week": 14,
@@ -7846,16 +7894,16 @@
     }
   ],
   "record": {
-    "settled": 414,
-    "pending": 5,
-    "wins": 215,
+    "settled": 418,
+    "pending": 1,
+    "wins": 219,
     "losses": 199,
     "pushes": 0,
-    "win_pct": 51.9,
-    "units": -3.55,
-    "roi_pct": -0.9,
-    "avg_clv": 0.11,
-    "beat_close_pct": 39.9,
+    "win_pct": 52.4,
+    "units": 0.09,
+    "roi_pct": 0.0,
+    "avg_clv": 0.2,
+    "beat_close_pct": 40.4,
     "breakeven_pct": 52.4
   },
   "equity": [
@@ -9892,58 +9940,78 @@
     {
       "n": 407,
       "units": -4.18,
-      "market": "total"
+      "market": "spread"
     },
     {
       "n": 408,
-      "units": -5.18,
+      "units": -3.27,
       "market": "total"
     },
     {
       "n": 409,
-      "units": -6.18,
+      "units": -2.36,
       "market": "total"
     },
     {
       "n": 410,
-      "units": -5.27,
-      "market": "spread"
+      "units": -1.45,
+      "market": "total"
     },
     {
       "n": 411,
-      "units": -4.36,
+      "units": -2.45,
       "market": "total"
     },
     {
       "n": 412,
-      "units": -5.36,
+      "units": -3.45,
       "market": "total"
     },
     {
       "n": 413,
-      "units": -4.45,
-      "market": "total"
+      "units": -2.55,
+      "market": "spread"
     },
     {
       "n": 414,
-      "units": -3.55,
+      "units": -1.64,
+      "market": "total"
+    },
+    {
+      "n": 415,
+      "units": -2.64,
+      "market": "total"
+    },
+    {
+      "n": 416,
+      "units": -1.73,
+      "market": "spread"
+    },
+    {
+      "n": 417,
+      "units": -0.82,
+      "market": "total"
+    },
+    {
+      "n": 418,
+      "units": 0.09,
       "market": "total"
     }
   ],
   "record_tiers": [
     {
       "label": "3-5",
-      "bets": 24,
-      "wins": 12,
+      "bets": 25,
+      "wins": 13,
       "losses": 12,
       "pushes": 0,
-      "win_pct": 50.0,
-      "se": 10.2,
-      "units": -1.09,
-      "roi_pct": -4.5,
+      "win_pct": 52.0,
+      "se": 10.0,
+      "units": -0.18,
+      "roi_pct": -0.7,
       "pred_edge": 4.0,
-      "realized_edge": -1.1,
-      "calibration": -0.28
+      "realized_edge": -0.8,
+      "calibration": -0.21
     },
     {
       "label": "5-7",
@@ -9961,17 +10029,17 @@
     },
     {
       "label": "7-10",
-      "bets": 12,
-      "wins": 4,
+      "bets": 13,
+      "wins": 5,
       "losses": 8,
       "pushes": 0,
-      "win_pct": 33.3,
-      "se": 13.6,
-      "units": -4.36,
-      "roi_pct": -36.4,
+      "win_pct": 38.5,
+      "se": 13.5,
+      "units": -3.45,
+      "roi_pct": -26.6,
       "pred_edge": 8.4,
-      "realized_edge": -3.7,
-      "calibration": -0.44
+      "realized_edge": -1.6,
+      "calibration": -0.19
     },
     {
       "label": "15+",
@@ -10019,17 +10087,17 @@
     },
     {
       "label": "10-15",
-      "bets": 56,
-      "wins": 33,
+      "bets": 58,
+      "wins": 35,
       "losses": 23,
       "pushes": 0,
-      "win_pct": 58.9,
-      "se": 6.6,
-      "units": 7.0,
-      "roi_pct": 12.5,
-      "pred_edge": 12.0,
-      "realized_edge": 1.8,
-      "calibration": 0.15
+      "win_pct": 60.3,
+      "se": 6.4,
+      "units": 8.82,
+      "roi_pct": 15.2,
+      "pred_edge": 12.1,
+      "realized_edge": 2.4,
+      "calibration": 0.2
     },
     {
       "label": "15+",
@@ -10048,58 +10116,58 @@
   ],
   "record_by_market": {
     "spread": {
-      "settled": 85,
-      "wins": 36,
+      "settled": 87,
+      "wins": 38,
       "losses": 49,
       "pushes": 0,
-      "win_pct": 42.4,
-      "units": -16.27,
-      "roi_pct": -19.1
+      "win_pct": 43.7,
+      "units": -14.45,
+      "roi_pct": -16.6
     },
     "total": {
-      "settled": 329,
-      "wins": 179,
+      "settled": 331,
+      "wins": 181,
       "losses": 150,
       "pushes": 0,
-      "win_pct": 54.4,
-      "units": 12.73,
-      "roi_pct": 3.9
+      "win_pct": 54.7,
+      "units": 14.55,
+      "roi_pct": 4.4
     },
     "top": {
-      "settled": 124,
-      "wins": 65,
+      "settled": 128,
+      "wins": 69,
       "losses": 59,
       "pushes": 0,
-      "win_pct": 52.4,
-      "units": 0.09,
-      "roi_pct": 0.1
+      "win_pct": 53.9,
+      "units": 3.73,
+      "roi_pct": 2.9
     }
   },
   "clv_by_market": {
     "spread": {
-      "n": 85,
-      "avg": 0.25,
-      "beat_pct": 37.6,
+      "n": 87,
+      "avg": 0.6,
+      "beat_pct": 39.1,
       "median": 0.0
     },
     "total": {
-      "n": 329,
-      "avg": 0.07,
-      "beat_pct": 40.4,
+      "n": 331,
+      "avg": 0.09,
+      "beat_pct": 40.8,
       "median": 0.0
     },
     "all": {
-      "n": 414,
-      "avg": 0.11,
-      "beat_pct": 39.9,
+      "n": 418,
+      "avg": 0.2,
+      "beat_pct": 40.4,
       "median": 0.0
     }
   },
   "clv_by_tier": {
     "A": {
-      "n": 250,
-      "avg": 0.14,
-      "beat_pct": 42.0,
+      "n": 253,
+      "avg": 0.27,
+      "beat_pct": 42.7,
       "median": 0.0
     },
     "B": {
@@ -10109,9 +10177,9 @@
       "median": 0.0
     },
     "C": {
-      "n": 40,
-      "avg": -0.14,
-      "beat_pct": 35.0,
+      "n": 41,
+      "avg": -0.06,
+      "beat_pct": 36.6,
       "median": 0.0
     },
     "D": {
@@ -10129,13 +10197,13 @@
   },
   "record_live_season": {
     "season": 2026,
-    "settled": 414,
-    "wins": 215,
+    "settled": 418,
+    "wins": 219,
     "losses": 199,
     "pushes": 0,
-    "win_pct": 51.9,
-    "units": -3.55,
-    "roi_pct": -0.9
+    "win_pct": 52.4,
+    "units": 0.09,
+    "roi_pct": 0.0
   },
   "ratings": [
     {
@@ -10191,7 +10259,7 @@
     {
       "rank": 11,
       "team": "Indiana",
-      "rating": 5.39
+      "rating": 5.45
     },
     {
       "rank": 12,
@@ -10271,7 +10339,7 @@
     {
       "rank": 27,
       "team": "Nebraska",
-      "rating": 2.8
+      "rating": 2.81
     },
     {
       "rank": 28,
@@ -10315,23 +10383,23 @@
     },
     {
       "rank": 36,
-      "team": "North Texas",
-      "rating": 2.19
-    },
-    {
-      "rank": 37,
       "team": "Toledo",
       "rating": 2.15
     },
     {
+      "rank": 37,
+      "team": "North Texas",
+      "rating": 2.14
+    },
+    {
       "rank": 38,
       "team": "UCLA",
-      "rating": 2.11
+      "rating": 2.07
     },
     {
       "rank": 39,
       "team": "Washington",
-      "rating": 2.03
+      "rating": 2.04
     },
     {
       "rank": 40,
@@ -10411,7 +10479,7 @@
     {
       "rank": 55,
       "team": "Northwestern",
-      "rating": 1.29
+      "rating": 1.3
     },
     {
       "rank": 56,
@@ -10426,7 +10494,7 @@
     {
       "rank": 58,
       "team": "UTSA",
-      "rating": 0.94
+      "rating": 0.99
     },
     {
       "rank": 59,
@@ -10435,12 +10503,12 @@
     },
     {
       "rank": 60,
-      "team": "UNLV",
+      "team": "Virginia",
       "rating": 0.75
     },
     {
       "rank": 61,
-      "team": "Virginia",
+      "team": "UNLV",
       "rating": 0.75
     },
     {
@@ -10616,7 +10684,7 @@
     {
       "rank": 96,
       "team": "Nevada",
-      "rating": -0.81
+      "rating": -0.82
     },
     {
       "rank": 97,
@@ -10720,18 +10788,18 @@
     },
     {
       "rank": 117,
-      "team": "Michigan State",
-      "rating": -1.04
-    },
-    {
-      "rank": 118,
       "team": "Eastern Washington",
       "rating": -1.04
     },
     {
-      "rank": 119,
+      "rank": 118,
       "team": "Utah Tech",
       "rating": -1.04
+    },
+    {
+      "rank": 119,
+      "team": "Michigan State",
+      "rating": -1.05
     },
     {
       "rank": 120,
@@ -10900,12 +10968,12 @@
     },
     {
       "rank": 153,
-      "team": "Idaho State",
+      "team": "Tennessee Tech",
       "rating": -1.23
     },
     {
       "rank": 154,
-      "team": "Tennessee Tech",
+      "team": "Idaho State",
       "rating": -1.23
     },
     {
@@ -10955,12 +11023,12 @@
     },
     {
       "rank": 164,
-      "team": "Southern",
+      "team": "Robert Morris",
       "rating": -1.25
     },
     {
       "rank": 165,
-      "team": "Robert Morris",
+      "team": "Southern",
       "rating": -1.25
     },
     {
@@ -11100,17 +11168,17 @@
     },
     {
       "rank": 193,
-      "team": "North Dakota",
+      "team": "Butler",
       "rating": -1.44
     },
     {
       "rank": 194,
-      "team": "Lafayette",
+      "team": "Indiana State",
       "rating": -1.44
     },
     {
       "rank": 195,
-      "team": "Indiana State",
+      "team": "Southeastern Louisiana",
       "rating": -1.44
     },
     {
@@ -11120,22 +11188,22 @@
     },
     {
       "rank": 197,
-      "team": "Charleston Southern",
+      "team": "Dayton",
       "rating": -1.44
     },
     {
       "rank": 198,
-      "team": "Wagner",
+      "team": "Maine",
       "rating": -1.44
     },
     {
       "rank": 199,
-      "team": "Morehead State",
+      "team": "Valparaiso",
       "rating": -1.44
     },
     {
       "rank": 200,
-      "team": "Davidson",
+      "team": "Morgan State",
       "rating": -1.44
     },
     {
@@ -11145,27 +11213,27 @@
     },
     {
       "rank": 202,
-      "team": "Southeastern Louisiana",
+      "team": "Lafayette",
       "rating": -1.44
     },
     {
       "rank": 203,
-      "team": "Butler",
+      "team": "North Dakota",
       "rating": -1.44
     },
     {
       "rank": 204,
-      "team": "Dayton",
+      "team": "Charleston Southern",
       "rating": -1.44
     },
     {
       "rank": 205,
-      "team": "Valparaiso",
+      "team": "Wagner",
       "rating": -1.44
     },
     {
       "rank": 206,
-      "team": "Maine",
+      "team": "Davidson",
       "rating": -1.44
     },
     {
@@ -11175,7 +11243,7 @@
     },
     {
       "rank": 208,
-      "team": "Morgan State",
+      "team": "Morehead State",
       "rating": -1.44
     },
     {
@@ -11206,7 +11274,7 @@
     {
       "rank": 214,
       "team": "Cincinnati",
-      "rating": -1.71
+      "rating": -1.7
     },
     {
       "rank": 215,
@@ -11316,7 +11384,7 @@
     {
       "rank": 236,
       "team": "Kent State",
-      "rating": -3.79
+      "rating": -3.78
     },
     {
       "rank": 237,
@@ -11376,7 +11444,7 @@
     {
       "rank": 248,
       "team": "Charlotte",
-      "rating": -7.03
+      "rating": -7.04
     },
     {
       "rank": 249,
