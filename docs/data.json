@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:56:44+00:00",
+  "generated_at": "2026-12-08T03:03:30+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 15,
@@ -45,7 +45,7 @@
   "board_balance": {
     "spread": {
       "n": 1,
-      "pct": 100.0,
+      "pct": 0.0,
       "side": "underdog",
       "debias": "history"
     },
@@ -56,20 +56,13 @@
       "debias": "history"
     }
   },
-  "week_strength": [
-    {
-      "market": "spreads",
-      "top_n": 1,
-      "weak": 1,
-      "top_edge": 3.2
-    }
-  ],
+  "week_strength": [],
   "uncertainty": {
     "abs_pred": -0.0,
     "model_disagree": 0.023,
     "missing_epa": -6.557,
     "rivalry": -0.334,
-    "wx_unknown": -0.0,
+    "wx_unknown": 0.0,
     "immaturity": 0.268,
     "baseline": 11.85
   },
@@ -1389,7 +1382,7 @@
       "model_disagree": 0.023,
       "missing_epa": -6.557,
       "rivalry": -0.334,
-      "wx_unknown": -0.0,
+      "wx_unknown": 0.0,
       "immaturity": 0.268,
       "baseline": 11.85
     },
@@ -1498,13 +1491,13 @@
       }
     ],
     "conf_weights": [
-      -5.989660421317642e-06,
-      0.02308075745072613,
-      -6.556692944887029,
-      -0.3339423286938775,
-      -1.7763568394002505e-15,
-      0.2675742692892389,
-      11.84902733990227
+      -5.989660421144008e-06,
+      0.023080757450725686,
+      -6.5566929448870415,
+      -0.3339423286938689,
+      1.7763568394002505e-15,
+      0.26757426928923717,
+      11.849027339902273
     ],
     "conf_names": [
       "abs_pred",
@@ -1773,7 +1766,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "3.2 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "2.3 pts of disagreement against a typical miss of 13 on games like this"
         }
       ],
       "home_rating": 0.3,
@@ -1783,16 +1776,16 @@
       "away": "Navy",
       "home": "Army",
       "pick": "Navy",
-      "pick_spread": 1.0,
-      "model_margin": -2.2,
-      "market_margin": 1.0,
-      "edge": -3.2,
-      "confidence": 0.26,
+      "pick_spread": -1.0,
+      "model_margin": -3.3,
+      "market_margin": -1.0,
+      "edge": -2.3,
+      "confidence": 0.18,
       "sigma": 12.5,
-      "top_pick": true,
+      "top_pick": false,
       "tier": "A",
       "tier_absolute": "E",
-      "qualified": true,
+      "qualified": false,
       "current_week": true
     }
   ],
@@ -1810,15 +1803,15 @@
       "away": "Navy",
       "home": "Army",
       "pick": "Over",
-      "line": 38.0,
-      "model_total": 41.4,
-      "edge": 3.4,
-      "wind": 14.0,
+      "line": 37.5,
+      "model_total": 41.2,
+      "edge": 3.7,
+      "wind": 14.8,
       "indoor": false,
-      "confidence": 0.26,
+      "confidence": 0.28,
       "top_pick": false,
       "tier": "A",
-      "tier_absolute": "E",
+      "tier_absolute": "D",
       "qualified": false,
       "current_week": true
     }
@@ -10968,12 +10961,12 @@
     },
     {
       "rank": 153,
-      "team": "Idaho State",
+      "team": "Tennessee Tech",
       "rating": -1.23
     },
     {
       "rank": 154,
-      "team": "Tennessee Tech",
+      "team": "Idaho State",
       "rating": -1.23
     },
     {
@@ -11168,37 +11161,37 @@
     },
     {
       "rank": 193,
-      "team": "Morehead State",
-      "rating": -1.44
-    },
-    {
-      "rank": 194,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 195,
       "team": "Southeastern Louisiana",
       "rating": -1.44
     },
     {
+      "rank": 194,
+      "team": "Wagner",
+      "rating": -1.44
+    },
+    {
+      "rank": 195,
+      "team": "Morgan State",
+      "rating": -1.44
+    },
+    {
       "rank": 196,
-      "team": "Drake",
+      "team": "Butler",
       "rating": -1.44
     },
     {
       "rank": 197,
-      "team": "Maine",
+      "team": "Valparaiso",
       "rating": -1.44
     },
     {
       "rank": 198,
-      "team": "Stetson",
+      "team": "North Dakota",
       "rating": -1.44
     },
     {
       "rank": 199,
-      "team": "Lafayette",
+      "team": "Davidson",
       "rating": -1.44
     },
     {
@@ -11208,22 +11201,22 @@
     },
     {
       "rank": 201,
-      "team": "Morgan State",
+      "team": "Dayton",
       "rating": -1.44
     },
     {
       "rank": 202,
-      "team": "Davidson",
+      "team": "Stetson",
       "rating": -1.44
     },
     {
       "rank": 203,
-      "team": "Butler",
+      "team": "Indiana State",
       "rating": -1.44
     },
     {
       "rank": 204,
-      "team": "North Dakota",
+      "team": "Lafayette",
       "rating": -1.44
     },
     {
@@ -11233,17 +11226,17 @@
     },
     {
       "rank": 206,
-      "team": "Wagner",
+      "team": "Maine",
       "rating": -1.44
     },
     {
       "rank": 207,
-      "team": "Indiana State",
+      "team": "Drake",
       "rating": -1.44
     },
     {
       "rank": 208,
-      "team": "Dayton",
+      "team": "Morehead State",
       "rating": -1.44
     },
     {
@@ -11452,7 +11445,5 @@
       "rating": -7.32
     }
   ],
-  "notes": [
-    "Thin week for spreads: the top-rated picks are small by historical standards. Stars rank this week's board, they do not promise a strong edge."
-  ]
+  "notes": []
 }
