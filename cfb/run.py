@@ -57,6 +57,23 @@ MIN_EDGE_TOTAL = float(CONFIG.get("min_edge_total", 4.0))
 TOP_PICK_COUNT = int(CONFIG.get("top_pick_count", 5))
 CONF_TIERS = CONFIG.get("confidence_tiers", [0.2, 0.35, 0.5, 0.7])
 LOOKAHEAD_DAYS = int(CONFIG["lookahead_days"])
+# Bowl season runs from mid-December to a title game in mid-January, so the
+# two-week window that suits the regular season would show the early bowls and
+# hide the New Year's slate. Ratings do not move between bowls anyway, so the
+# whole postseason is treated as one board.
+LOOKAHEAD_DAYS_POST = int(CONFIG.get("lookahead_days_postseason", 45))
+
+
+def lookahead_for(frame):
+    """Days of games to show: wider once the postseason has started."""
+    try:
+        post = frame["season_type"].astype(str).str.startswith("post")
+        unplayed = frame["home_pts"].isna() if "home_pts" in frame.columns else True
+        if bool((post & unplayed).any()):
+            return LOOKAHEAD_DAYS_POST
+    except Exception:
+        pass
+    return LOOKAHEAD_DAYS
 PRICE = float(CONFIG["assumed_price"])  # e.g. -110
 
 
@@ -149,9 +166,11 @@ def load_everything():
             g = cfbd_get("games", {"year": yr, "seasonType": st})
             if len(g):
                 games_raw.append(g)
-        l = cfbd_get("lines", {"year": yr, "seasonType": "regular"})
-        if len(l):
-            lines_raw.append(l)
+        for st in ("regular", "postseason"):
+            l = cfbd_get("lines", {"year": yr, "seasonType": st},
+                         required=(st == "regular"))
+            if len(l):
+                lines_raw.append(l)
         a = cfbd_get("stats/game/advanced",
                      {"year": yr, "seasonType": "regular", "excludeGarbageTime": "true"},
                      required=False)
@@ -209,9 +228,37 @@ def load_everything():
     else:
         qb_season = CURRENT
 
-    cur_games = cfbd_get("games", {"year": CURRENT, "seasonType": "regular"}, force=True)
-    cur_lines = cfbd_get("lines", {"year": CURRENT, "seasonType": "regular"}, force=True)
-    print(f"  {CURRENT} (live)")
+    # Both halves of the season. Only "regular" was requested here, so bowl
+    # games never reached the board — the historical loop above has always
+    # fetched postseason too, which is why the backtest knew about bowls and
+    # the live site did not.
+    cur_games = cfbd_get("games", {"year": CURRENT, "seasonType": "regular"},
+                         force=True, cache_empty=False)
+    cur_lines = cfbd_get("lines", {"year": CURRENT, "seasonType": "regular"},
+                         force=True, cache_empty=False)
+
+    # Bowl matchups are not announced until December, so asking for them in
+    # September spends two calls a run on an empty answer. The free CFBD tier
+    # allows 1,000 calls a month and this job runs ~74 times, so only ask once
+    # the regular season is far enough along to have a postseason.
+    played_weeks = 0
+    if len(cur_games):
+        wk = pd.to_numeric(cur_games.get(col(cur_games, "week")), errors="coerce")
+        hp = pd.to_numeric(cur_games.get(col(cur_games, "homePoints", "home_points")),
+                           errors="coerce")
+        done = wk[hp.notna()]
+        played_weeks = int(done.max()) if len(done) else 0
+    if played_weeks >= 10:
+        pg = cfbd_get("games", {"year": CURRENT, "seasonType": "postseason"},
+                      force=True, cache_empty=False, required=False)
+        pl = cfbd_get("lines", {"year": CURRENT, "seasonType": "postseason"},
+                      force=True, cache_empty=False, required=False)
+        if len(pg):
+            cur_games = pd.concat([cur_games, pg], ignore_index=True)
+        if len(pl):
+            cur_lines = pd.concat([cur_lines, pl], ignore_index=True)
+        print(f"  {CURRENT} postseason: {len(pg)} games, {len(pl)} with lines")
+    print(f"  {CURRENT} (live): {len(cur_games)} games, {len(cur_lines)} with lines")
 
     venues_raw = cfbd_get("venues", {}, required=False)
 
@@ -882,7 +929,8 @@ def find_total_picks(cur, off, dfn, hfa_off, base, cal_w, cal_names, debias=None
     now = datetime.now(timezone.utc)
     up = cur[
         cur.home_pts.isna() & cur.kickoff.notna()
-        & (cur.kickoff > now) & (cur.kickoff < now + timedelta(days=LOOKAHEAD_DAYS))
+        & (cur.kickoff > now)
+        & (cur.kickoff < now + timedelta(days=lookahead_for(cur)))
     ].copy()
     up = up[(up.home_team != "NON_FBS") & (up.away_team != "NON_FBS")]
     if not len(up) or off is None or cal_w is None:
@@ -1124,7 +1172,7 @@ def find_picks(cur, ratings, hfa, sit_weights=None, prior=None,
         cur.home_pts.isna()
         & cur.kickoff.notna()
         & (cur.kickoff > now)
-        & (cur.kickoff < now + timedelta(days=LOOKAHEAD_DAYS))
+        & (cur.kickoff < now + timedelta(days=lookahead_for(cur)))
     ].copy()
 
     # Non-FBS opponents are excluded: the pooled rating is too crude to bet.
@@ -1444,7 +1492,7 @@ def main():
         cur = add_situational(cur, venues, home_venue)
         up_ids = cur.loc[cur.home_pts.isna(), "venue_id"].dropna().unique()
         fc = fetch_venue_forecast(
-            venues, up_ids, days=LOOKAHEAD_DAYS + 2,
+            venues, up_ids, days=lookahead_for(cur) + 2,
             seconds_budget=int(CONFIG.get("forecast_seconds_budget", 90)))
         cur_wx = pd.concat([wx_daily, fc], ignore_index=True) if len(fc) else wx_daily
         cur, _ = attach_venue_weather(cur, cur_wx, venues)
