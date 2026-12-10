@@ -439,10 +439,15 @@ def build_games(games_raw, fbs, keep_unplayed=False):
     g = games_raw
     sd = col(g, "startDate", "start_date")
     vid = col(g, "venueId", "venue_id")
+    stc = col(g, "seasonType", "season_type")
     out = pd.DataFrame({
         "game_id":   g[col(g, "id", "gameId", "game_id")],
         "season":    g[col(g, "season", "year")],
         "week":      g[col(g, "week")],
+        # CFBD numbers the postseason from 1 again, so every bowl arrives as
+        # "week 1" and collides with the opening Saturday. Keep the type so the
+        # weeks can be made sequential below.
+        "season_type": (g[stc].astype(str).str.lower() if stc else "regular"),
         "home_team": g[col(g, "homeTeam", "home_team")],
         "away_team": g[col(g, "awayTeam", "away_team")],
         "home_pts":  pd.to_numeric(g[col(g, "homePoints", "home_points")], errors="coerce"),
@@ -455,6 +460,18 @@ def build_games(games_raw, fbs, keep_unplayed=False):
         out = out.dropna(subset=["home_pts", "away_pts"])
     out["margin"] = out["home_pts"] - out["away_pts"]
     out["actual_total"] = out["home_pts"] + out["away_pts"]
+
+    # Push the postseason past the end of its own regular season. Left alone,
+    # bowls sat in week 1: the walk-forward backtest predicted them with
+    # preseason ratings and no games played, and graded them in the
+    # early-season bucket alongside the opening Saturday.
+    out["week"] = pd.to_numeric(out["week"], errors="coerce")
+    post = out["season_type"].astype(str).str.startswith("post")
+    if post.any():
+        last_reg = (out.loc[~post].groupby("season")["week"].max()
+                    if (~post).any() else pd.Series(dtype=float))
+        bump = out.loc[post, "season"].map(last_reg).fillna(15.0)
+        out.loc[post, "week"] = bump.to_numpy() + out.loc[post, "week"].to_numpy()
 
     # Keep real school names alongside the pooled labels, for display.
     out["home_name"] = out["home_team"]
