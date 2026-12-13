@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-13T06:51:18+00:00",
+  "generated_at": "2026-12-13T09:06:21+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 14,
@@ -697,12 +697,12 @@
       "active": true
     },
     "conf_weights": [
-      0.01957257963620027,
+      0.019572579636199464,
       0.09754782082179947,
-      -0.1063750070441066,
-      -0.23421346300219562,
-      -0.09190987002912972,
-      9.514134544646458
+      -0.1063750070440986,
+      -0.2342134630022042,
+      -0.09190987002913058,
+      9.514134544646462
     ],
     "conf_names": [
       "abs_pred",
@@ -1355,30 +1355,6 @@
       "sigma": 9.2
     },
     {
-      "game_id": "2026_14_IND_PHI",
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00+00:00",
-      "away": "Colts",
-      "home": "Eagles",
-      "pick": "IND",
-      "edge": -0.9,
-      "confidence": 0.1,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Colts on 7 more days of rest"
-        }
-      ],
-      "pick_spread": 3.0,
-      "model_margin": 2.1,
-      "market_margin": 3.0,
-      "sigma": 9.3
-    },
-    {
       "game_id": "2026_15_IND_TEN",
       "week": 15,
       "kickoff": "2026-12-20T18:00:00+00:00",
@@ -1403,6 +1379,30 @@
       "sigma": 9.2
     },
     {
+      "game_id": "2026_14_IND_PHI",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "away": "Colts",
+      "home": "Eagles",
+      "pick": "IND",
+      "edge": -0.8,
+      "confidence": 0.09,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Colts on 7 more days of rest"
+        }
+      ],
+      "pick_spread": 2.5,
+      "model_margin": 1.7,
+      "market_margin": 2.5,
+      "sigma": 9.3
+    },
+    {
       "game_id": "2026_15_NE_KC",
       "week": 15,
       "kickoff": "2026-12-22T01:15:00+00:00",
@@ -1410,7 +1410,7 @@
       "home": "Chiefs",
       "pick": "NE",
       "edge": -0.6,
-      "confidence": 0.06,
+      "confidence": 0.07,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1548,7 +1548,7 @@
       "away": "Steelers",
       "home": "Jaguars",
       "pick": "JAX",
-      "edge": 0.5,
+      "edge": 0.4,
       "confidence": 0.05,
       "tier": "E",
       "top_pick": false,
@@ -1556,7 +1556,7 @@
       "current_week": true,
       "drivers": [],
       "pick_spread": -6.5,
-      "model_margin": 7.0,
+      "model_margin": 6.9,
       "market_margin": 6.5,
       "sigma": 9.4
     },
@@ -1568,7 +1568,7 @@
       "home": "Chargers",
       "pick": "SF",
       "edge": -0.4,
-      "confidence": 0.05,
+      "confidence": 0.04,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1639,7 +1639,7 @@
       "away": "Falcons",
       "home": "Commanders",
       "pick": "ATL",
-      "edge": -0.2,
+      "edge": -0.3,
       "confidence": 0.03,
       "tier": "E",
       "top_pick": false,
@@ -1647,7 +1647,7 @@
       "current_week": false,
       "drivers": [],
       "pick_spread": 5.5,
-      "model_margin": 5.3,
+      "model_margin": 5.2,
       "market_margin": 5.5,
       "sigma": 9.4
     },
@@ -4728,7 +4728,7 @@
       "n": 30,
       "pct": 43.3,
       "side": "underdog",
-      "corr": -0.0
+      "corr": 0.0
     },
     "total": {
       "n": 30,
