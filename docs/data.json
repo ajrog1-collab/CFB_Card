@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T08:26:50+00:00",
+  "generated_at": "2026-12-13T05:16:52+00:00",
   "season": 2026,
   "min_edge": 3.1,
-  "board_week": 15,
+  "board_week": 16,
   "assumed_price": -110.0,
   "state": {
-    "games_played": 901,
+    "games_played": 902,
     "in_season_weight": 0.669,
     "home_field": 3.35,
     "uses_epa": true,
@@ -44,32 +44,32 @@
   },
   "board_balance": {
     "spread": {
-      "n": 41,
-      "pct": 53.7,
+      "n": 40,
+      "pct": 55.0,
       "side": "underdog",
-      "corr": -0.0,
+      "corr": 0.0,
       "debias": "slate"
     },
     "total": {
-      "n": 41,
-      "pct": 51.2,
+      "n": 40,
+      "pct": 50.0,
       "side": "over",
-      "corr": 0.0,
+      "corr": -0.0,
       "debias": "slate"
     }
   },
   "week_strength": [
     {
       "market": "spreads",
-      "top_n": 9,
-      "weak": 1,
+      "top_n": 8,
+      "weak": 0,
       "top_edge": 6.5
     },
     {
       "market": "totals",
-      "top_n": 9,
+      "top_n": 8,
       "weak": 0,
-      "top_edge": 10.7
+      "top_edge": 10.5
     }
   ],
   "uncertainty": {
@@ -1506,13 +1506,13 @@
       }
     ],
     "conf_weights": [
-      -0.0014895110661317672,
-      0.026353581598246967,
-      0.22009504806676064,
-      -0.3519219119513494,
-      -4.210732250079838,
-      0.23204772018125305,
-      11.861644082486514
+      -0.0014895110661315941,
+      0.0263535815982463,
+      0.22009504806675864,
+      -0.3519219119513388,
+      -4.210732250079814,
+      0.23204772018125355,
+      11.861644082486515
     ],
     "conf_names": [
       "abs_pred",
@@ -2062,14 +2062,6 @@
       "logo": "https://cdn.collegefootballdata.com/logos/500/142.png",
       "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/142.png"
     },
-    "Navy": {
-      "abbr": "NAVY",
-      "conf": "American Athletic",
-      "color": "#00225b",
-      "alt": "#b5a67c",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/2426.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/2426.png"
-    },
     "Nebraska": {
       "abbr": "NEB",
       "conf": "Big Ten",
@@ -2431,10 +2423,10 @@
     },
     "Army": {
       "starter": "Cale Hellums",
-      "starter_ppa": 0.239,
+      "starter_ppa": 0.25,
       "backup": "Ethan Washington",
       "backup_ppa": 0.362,
-      "points": -3.7,
+      "points": -3.4,
       "estimated": false
     },
     "Auburn": {
@@ -2723,14 +2715,6 @@
       "backup": "Austin Simmons",
       "backup_ppa": 0.348,
       "points": 3.1,
-      "estimated": false
-    },
-    "Navy": {
-      "starter": "Braxton Woodson",
-      "starter_ppa": 0.368,
-      "backup": "Jackson Gutierrez",
-      "backup_ppa": 0.348,
-      "points": 0.6,
       "estimated": false
     },
     "Nebraska": {
@@ -3065,7 +3049,7 @@
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874406,
@@ -3096,7 +3080,7 @@
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874427,
@@ -3123,7 +3107,7 @@
       "tier": "A",
       "tier_absolute": "B",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874418,
@@ -3141,16 +3125,16 @@
       "home": "Pittsburgh",
       "pick": "James Madison",
       "pick_spread": -3.5,
-      "model_margin": -8.2,
+      "model_margin": -8.1,
       "market_margin": -3.5,
-      "edge": -4.7,
+      "edge": -4.6,
       "confidence": 0.37,
       "sigma": 12.5,
       "top_pick": true,
       "tier": "A",
-      "tier_absolute": "B",
+      "tier_absolute": "C",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874405,
@@ -3167,17 +3151,44 @@
       "away": "UConn",
       "home": "Florida Atlantic",
       "pick": "Florida Atlantic",
-      "pick_spread": 3.0,
-      "model_margin": 1.6,
-      "market_margin": -3.0,
-      "edge": 4.6,
-      "confidence": 0.37,
+      "pick_spread": 2.5,
+      "model_margin": 2.0,
+      "market_margin": -2.5,
+      "edge": 4.5,
+      "confidence": 0.36,
       "sigma": 12.5,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "C",
       "qualified": true,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874395,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks LSU #14, Iowa State #68"
+        }
+      ],
+      "home_rating": 4.9,
+      "away_rating": 0.3,
+      "week": 16,
+      "kickoff": "2027-01-03T00:30:00+00:00",
+      "away": "Iowa State",
+      "home": "LSU",
+      "pick": "LSU",
+      "pick_spread": -6.0,
+      "model_margin": 10.4,
+      "market_margin": 6.0,
+      "edge": 4.4,
+      "confidence": 0.35,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "A",
+      "tier_absolute": "C",
+      "qualified": true,
+      "current_week": true
     },
     {
       "game_id": 401915245,
@@ -3199,43 +3210,16 @@
       "home": "Oregon State",
       "pick": "Oregon State",
       "pick_spread": -2.0,
-      "model_margin": 6.3,
+      "model_margin": 6.4,
       "market_margin": 2.0,
-      "edge": 4.3,
-      "confidence": 0.34,
+      "edge": 4.4,
+      "confidence": 0.35,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "A",
       "tier_absolute": "C",
       "qualified": true,
-      "current_week": false
-    },
-    {
-      "game_id": 401874395,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks LSU #14, Iowa State #68"
-        }
-      ],
-      "home_rating": 4.9,
-      "away_rating": 0.3,
-      "week": 16,
-      "kickoff": "2027-01-03T00:30:00+00:00",
-      "away": "Iowa State",
-      "home": "LSU",
-      "pick": "LSU",
-      "pick_spread": -6.5,
-      "model_margin": 10.7,
-      "market_margin": 6.5,
-      "edge": 4.2,
-      "confidence": 0.33,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "A",
-      "tier_absolute": "C",
-      "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874298,
@@ -3256,13 +3240,13 @@
       "model_margin": 10.9,
       "market_margin": 7.0,
       "edge": 3.9,
-      "confidence": 0.31,
+      "confidence": 0.32,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "A",
       "tier_absolute": "C",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874410,
@@ -3286,10 +3270,10 @@
       "confidence": 0.3,
       "sigma": 12.5,
       "top_pick": false,
-      "tier": "A",
+      "tier": "B",
       "tier_absolute": "D",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874408,
@@ -3307,16 +3291,16 @@
       "home": "Texas State",
       "pick": "Western Michigan",
       "pick_spread": 12.5,
-      "model_margin": 9.1,
+      "model_margin": 9.0,
       "market_margin": 12.5,
-      "edge": -3.4,
+      "edge": -3.5,
       "confidence": 0.28,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "B",
       "tier_absolute": "D",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874295,
@@ -3334,16 +3318,16 @@
       "home": "BYU",
       "pick": "BYU",
       "pick_spread": -1.5,
-      "model_margin": 4.8,
+      "model_margin": 4.9,
       "market_margin": 1.5,
-      "edge": 3.3,
+      "edge": 3.4,
       "confidence": 0.27,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "B",
       "tier_absolute": "E",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874413,
@@ -3370,7 +3354,38 @@
       "tier": "B",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874412,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "We rate Jacksonville State 5.3 pts higher than the book's number implies"
+        },
+        {
+          "kind": "rating",
+          "text": "We rate Louisiana 4.4 pts higher than the book's number implies"
+        }
+      ],
+      "home_rating": 1.9,
+      "away_rating": 0.3,
+      "week": 16,
+      "kickoff": "2026-12-23T19:00:00+00:00",
+      "away": "Louisiana",
+      "home": "Jacksonville State",
+      "pick": "Jacksonville State",
+      "pick_spread": 2.5,
+      "model_margin": 0.2,
+      "market_margin": -2.5,
+      "edge": 2.7,
+      "confidence": 0.22,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "B",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874419,
@@ -3401,38 +3416,7 @@
       "tier": "B",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874412,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "We rate Jacksonville State 5.3 pts higher than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate Louisiana 4.4 pts higher than the book's number implies"
-        }
-      ],
-      "home_rating": 1.9,
-      "away_rating": 0.3,
-      "week": 16,
-      "kickoff": "2026-12-23T19:00:00+00:00",
-      "away": "Louisiana",
-      "home": "Jacksonville State",
-      "pick": "Jacksonville State",
-      "pick_spread": 2.5,
-      "model_margin": 0.2,
-      "market_margin": -2.5,
-      "edge": 2.7,
-      "confidence": 0.21,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "B",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401923399,
@@ -3459,7 +3443,34 @@
       "tier": "B",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874296,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "2.6 pts of disagreement against a typical miss of 13 on games like this"
+        }
+      ],
+      "home_rating": 4.8,
+      "away_rating": 5.2,
+      "week": 16,
+      "kickoff": "2026-12-19T17:00:00+00:00",
+      "away": "Iowa",
+      "home": "Tennessee",
+      "pick": "Tennessee",
+      "pick_spread": -4.0,
+      "model_margin": 6.6,
+      "market_margin": 4.0,
+      "edge": 2.6,
+      "confidence": 0.21,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "B",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874433,
@@ -3480,40 +3491,13 @@
       "model_margin": -5.6,
       "market_margin": -3.0,
       "edge": -2.6,
-      "confidence": 0.21,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "B",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874296,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "2.5 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": 4.8,
-      "away_rating": 5.2,
-      "week": 16,
-      "kickoff": "2026-12-19T17:00:00+00:00",
-      "away": "Iowa",
-      "home": "Tennessee",
-      "pick": "Tennessee",
-      "pick_spread": -4.0,
-      "model_margin": 6.5,
-      "market_margin": 4.0,
-      "edge": 2.5,
       "confidence": 0.2,
       "sigma": 12.5,
       "top_pick": false,
-      "tier": "B",
+      "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874426,
@@ -3531,16 +3515,16 @@
       "home": "Oregon",
       "pick": "Oregon",
       "pick_spread": -4.0,
-      "model_margin": 6.4,
+      "model_margin": 6.5,
       "market_margin": 4.0,
-      "edge": 2.4,
+      "edge": 2.5,
       "confidence": 0.2,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874396,
@@ -3562,23 +3546,23 @@
       "home": "UCLA",
       "pick": "SMU",
       "pick_spread": 4.5,
-      "model_margin": 2.1,
+      "model_margin": 2.2,
       "market_margin": 4.5,
-      "edge": -2.4,
+      "edge": -2.3,
       "confidence": 0.19,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874423,
       "drivers": [
         {
           "kind": "rating",
-          "text": "2.0 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "1.9 pts of disagreement against a typical miss of 13 on games like this"
         }
       ],
       "home_rating": 0.2,
@@ -3589,16 +3573,16 @@
       "home": "Virginia Tech",
       "pick": "Army",
       "pick_spread": 3.5,
-      "model_margin": 1.5,
+      "model_margin": 1.6,
       "market_margin": 3.5,
-      "edge": -2.0,
-      "confidence": 0.16,
+      "edge": -1.9,
+      "confidence": 0.15,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874297,
@@ -3616,16 +3600,16 @@
       "home": "Texas",
       "pick": "Texas",
       "pick_spread": -20.5,
-      "model_margin": 22.4,
+      "model_margin": 22.3,
       "market_margin": 20.5,
-      "edge": 1.9,
-      "confidence": 0.15,
+      "edge": 1.8,
+      "confidence": 0.14,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874431,
@@ -3652,7 +3636,7 @@
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874407,
@@ -3669,17 +3653,17 @@
       "away": "App State",
       "home": "Middle Tennessee",
       "pick": "App State",
-      "pick_spread": -4.5,
-      "model_margin": -6.1,
-      "market_margin": -4.5,
-      "edge": -1.6,
+      "pick_spread": -4.0,
+      "model_margin": -5.7,
+      "market_margin": -4.0,
+      "edge": -1.7,
       "confidence": 0.13,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874415,
@@ -3710,7 +3694,38 @@
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874425,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "We rate Oklahoma State 11.4 pts higher than the book's number implies"
+        },
+        {
+          "kind": "rating",
+          "text": "We rate Clemson 5.3 pts lower than the book's number implies"
+        }
+      ],
+      "home_rating": 1.4,
+      "away_rating": 1.4,
+      "week": 16,
+      "kickoff": "2026-12-29T22:30:00+00:00",
+      "away": "Oklahoma State",
+      "home": "Clemson",
+      "pick": "Oklahoma State",
+      "pick_spread": 2.5,
+      "model_margin": 1.1,
+      "market_margin": 2.5,
+      "edge": -1.4,
+      "confidence": 0.11,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "D",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874411,
@@ -3735,34 +3750,7 @@
       "model_margin": 6.7,
       "market_margin": 5.5,
       "edge": 1.2,
-      "confidence": 0.09,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401862844,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "1.2 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": 0.3,
-      "away_rating": -0.2,
-      "week": 15,
-      "kickoff": "2026-12-12T20:00:00+00:00",
-      "away": "Navy",
-      "home": "Army",
-      "pick": "Army",
-      "pick_spread": 3.0,
-      "model_margin": -1.8,
-      "market_margin": -3.0,
-      "edge": 1.2,
-      "confidence": 0.09,
+      "confidence": 0.1,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
@@ -3789,44 +3777,13 @@
       "model_margin": -1.4,
       "market_margin": -2.5,
       "edge": 1.1,
-      "confidence": 0.08,
+      "confidence": 0.09,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874425,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "We rate Oklahoma State 11.4 pts higher than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate Clemson 5.3 pts lower than the book's number implies"
-        }
-      ],
-      "home_rating": 1.4,
-      "away_rating": 1.4,
-      "week": 16,
-      "kickoff": "2026-12-29T22:30:00+00:00",
-      "away": "Oklahoma State",
-      "home": "Clemson",
-      "pick": "Oklahoma State",
-      "pick_spread": 1.0,
-      "model_margin": 0.0,
-      "market_margin": 1.0,
-      "edge": -1.0,
-      "confidence": 0.08,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874416,
@@ -3853,7 +3810,34 @@
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874429,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "0.7 pts of disagreement against a typical miss of 13 on games like this"
+        }
+      ],
+      "home_rating": 2.8,
+      "away_rating": 2.7,
+      "week": 16,
+      "kickoff": "2026-12-31T17:00:00+00:00",
+      "away": "Florida",
+      "home": "Nebraska",
+      "pick": "Nebraska",
+      "pick_spread": 3.0,
+      "model_margin": -2.3,
+      "market_margin": -3.0,
+      "edge": 0.7,
+      "confidence": 0.05,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "D",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874422,
@@ -3871,43 +3855,16 @@
       "home": "UCF",
       "pick": "UCF",
       "pick_spread": -3.5,
-      "model_margin": 4.1,
+      "model_margin": 4.2,
       "market_margin": 3.5,
-      "edge": 0.6,
+      "edge": 0.7,
       "confidence": 0.05,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874429,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "0.6 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": 2.8,
-      "away_rating": 2.7,
-      "week": 16,
-      "kickoff": "2026-12-31T17:00:00+00:00",
-      "away": "Florida",
-      "home": "Nebraska",
-      "pick": "Nebraska",
-      "pick_spread": 3.0,
-      "model_margin": -2.4,
-      "market_margin": -3.0,
-      "edge": 0.6,
-      "confidence": 0.05,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874404,
@@ -3928,13 +3885,13 @@
       "model_margin": 12.6,
       "market_margin": 12.0,
       "edge": 0.6,
-      "confidence": 0.05,
+      "confidence": 0.04,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874430,
@@ -3965,14 +3922,14 @@
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401915453,
       "drivers": [
         {
           "kind": "rating",
-          "text": "0.4 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "0.5 pts of disagreement against a typical miss of 13 on games like this"
         }
       ],
       "home_rating": 4.0,
@@ -3983,8 +3940,35 @@
       "home": "Arizona",
       "pick": "Arizona",
       "pick_spread": -4.5,
-      "model_margin": 4.9,
+      "model_margin": 5.0,
       "market_margin": 4.5,
+      "edge": 0.5,
+      "confidence": 0.04,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "E",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401874420,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "0.4 pts of disagreement against a typical miss of 13 on games like this"
+        }
+      ],
+      "home_rating": -2.0,
+      "away_rating": -2.0,
+      "week": 16,
+      "kickoff": "2026-12-26T22:30:00+00:00",
+      "away": "Marshall",
+      "home": "Central Michigan",
+      "pick": "Central Michigan",
+      "pick_spread": 3.0,
+      "model_margin": -2.6,
+      "market_margin": -3.0,
       "edge": 0.4,
       "confidence": 0.03,
       "sigma": 12.5,
@@ -3992,34 +3976,7 @@
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874417,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "0.3 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": 1.3,
-      "away_rating": 0.8,
-      "week": 16,
-      "kickoff": "2026-12-26T17:00:00+00:00",
-      "away": "Virginia",
-      "home": "Northwestern",
-      "pick": "Virginia",
-      "pick_spread": 1.5,
-      "model_margin": 1.2,
-      "market_margin": 1.5,
-      "edge": -0.3,
-      "confidence": 0.02,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "E",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874424,
@@ -4046,65 +4003,34 @@
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
-      "game_id": 401874432,
+      "game_id": 401874417,
       "drivers": [
         {
           "kind": "rating",
-          "text": "We rate Wisconsin 5.0 pts higher than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate Oklahoma 3.7 pts lower than the book's number implies"
+          "text": "0.2 pts of disagreement against a typical miss of 13 on games like this"
         }
       ],
-      "home_rating": 3.1,
-      "away_rating": 3.6,
+      "home_rating": 1.3,
+      "away_rating": 0.8,
       "week": 16,
-      "kickoff": "2027-01-02T17:00:00+00:00",
-      "away": "Oklahoma",
-      "home": "Wisconsin",
-      "pick": "Oklahoma",
-      "pick_spread": -3.5,
-      "model_margin": -3.7,
-      "market_margin": -3.5,
+      "kickoff": "2026-12-26T17:00:00+00:00",
+      "away": "Virginia",
+      "home": "Northwestern",
+      "pick": "Virginia",
+      "pick_spread": 1.5,
+      "model_margin": 1.3,
+      "market_margin": 1.5,
       "edge": -0.2,
-      "confidence": 0.01,
+      "confidence": 0.02,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401932016,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks South Alabama #190, Fresno State #76"
-        }
-      ],
-      "home_rating": -0.2,
-      "away_rating": -1.4,
-      "week": 16,
-      "kickoff": "2026-12-17T00:30:00+00:00",
-      "away": "South Alabama",
-      "home": "Fresno State",
-      "pick": "South Alabama",
-      "pick_spread": 4.0,
-      "model_margin": 3.8,
-      "market_margin": 4.0,
-      "edge": -0.2,
-      "confidence": 0.01,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "E",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874403,
@@ -4131,7 +4057,65 @@
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401932016,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks South Alabama #190, Fresno State #76"
+        }
+      ],
+      "home_rating": -0.2,
+      "away_rating": -1.4,
+      "week": 16,
+      "kickoff": "2026-12-17T00:30:00+00:00",
+      "away": "South Alabama",
+      "home": "Fresno State",
+      "pick": "South Alabama",
+      "pick_spread": 4.0,
+      "model_margin": 3.9,
+      "market_margin": 4.0,
+      "edge": -0.1,
+      "confidence": 0.01,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "E",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401874432,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "We rate Wisconsin 5.0 pts higher than the book's number implies"
+        },
+        {
+          "kind": "rating",
+          "text": "We rate Oklahoma 3.7 pts lower than the book's number implies"
+        }
+      ],
+      "home_rating": 3.1,
+      "away_rating": 3.6,
+      "week": 16,
+      "kickoff": "2027-01-02T17:00:00+00:00",
+      "away": "Oklahoma",
+      "home": "Wisconsin",
+      "pick": "Oklahoma",
+      "pick_spread": -3.5,
+      "model_margin": -3.6,
+      "market_margin": -3.5,
+      "edge": -0.1,
+      "confidence": 0.01,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "E",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874414,
@@ -4151,37 +4135,10 @@
       "kickoff": "2026-12-24T02:00:00+00:00",
       "away": "Liberty",
       "home": "New Mexico",
-      "pick": "Liberty",
-      "pick_spread": -3.0,
-      "model_margin": -3.1,
+      "pick": "New Mexico",
+      "pick_spread": 3.0,
+      "model_margin": -3.0,
       "market_margin": -3.0,
-      "edge": -0.1,
-      "confidence": 0.01,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "E",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874420,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "0.0 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": -2.0,
-      "away_rating": -2.0,
-      "week": 16,
-      "kickoff": "2026-12-26T22:30:00+00:00",
-      "away": "Marshall",
-      "home": "Central Michigan",
-      "pick": "Central Michigan",
-      "pick_spread": 2.0,
-      "model_margin": -2.0,
-      "market_margin": -2.0,
       "edge": 0.0,
       "confidence": 0.0,
       "sigma": 12.5,
@@ -4189,7 +4146,7 @@
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     }
   ],
   "total_picks": [
@@ -4207,16 +4164,16 @@
       "home": "UCLA",
       "pick": "Over",
       "line": 49.0,
-      "model_total": 59.7,
-      "edge": 10.7,
+      "model_total": 59.5,
+      "edge": 10.5,
       "wind": null,
       "indoor": false,
-      "confidence": 0.79,
+      "confidence": 0.78,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874423,
@@ -4232,16 +4189,16 @@
       "home": "Virginia Tech",
       "pick": "Under",
       "line": 50.5,
-      "model_total": 41.0,
-      "edge": -9.5,
+      "model_total": 40.8,
+      "edge": -9.7,
       "wind": null,
       "indoor": false,
-      "confidence": 0.7,
+      "confidence": 0.71,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401932016,
@@ -4266,7 +4223,7 @@
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874430,
@@ -4285,8 +4242,8 @@
       "away": "USC",
       "home": "Ole Miss",
       "pick": "Over",
-      "line": 60.5,
-      "model_total": 69.2,
+      "line": 61.0,
+      "model_total": 69.7,
       "edge": 8.7,
       "wind": 0.0,
       "indoor": true,
@@ -4295,7 +4252,7 @@
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874415,
@@ -4311,16 +4268,16 @@
       "home": "Tulane",
       "pick": "Under",
       "line": 45.5,
-      "model_total": 37.5,
-      "edge": -8.0,
+      "model_total": 37.2,
+      "edge": -8.3,
       "wind": null,
       "indoor": false,
-      "confidence": 0.59,
+      "confidence": 0.61,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874433,
@@ -4336,16 +4293,16 @@
       "home": "Louisiana Tech",
       "pick": "Over",
       "line": 58.5,
-      "model_total": 65.9,
-      "edge": 7.4,
+      "model_total": 66.0,
+      "edge": 7.5,
       "wind": null,
       "indoor": false,
-      "confidence": 0.54,
+      "confidence": 0.55,
       "top_pick": false,
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874404,
@@ -4361,8 +4318,8 @@
       "home": "North Texas",
       "pick": "Over",
       "line": 57.5,
-      "model_total": 64.8,
-      "edge": 7.3,
+      "model_total": 64.9,
+      "edge": 7.4,
       "wind": null,
       "indoor": false,
       "confidence": 0.54,
@@ -4370,32 +4327,7 @@
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
-    },
-    {
-      "game_id": 401874414,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 8 pts below average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-24T02:00:00+00:00",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "pick": "Over",
-      "line": 42.0,
-      "model_total": 48.8,
-      "edge": 6.8,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.5,
-      "top_pick": false,
-      "tier": "A",
-      "tier_absolute": "A",
-      "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874417,
@@ -4411,16 +4343,16 @@
       "home": "Northwestern",
       "pick": "Under",
       "line": 42.5,
-      "model_total": 35.8,
-      "edge": -6.7,
+      "model_total": 35.4,
+      "edge": -7.1,
       "wind": null,
       "indoor": false,
-      "confidence": 0.49,
+      "confidence": 0.52,
       "top_pick": false,
       "tier": "A",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874409,
@@ -4445,7 +4377,32 @@
       "tier": "B",
       "tier_absolute": "A",
       "qualified": true,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874414,
+      "drivers": [
+        {
+          "kind": "defense",
+          "text": "Defence drives this one: the two rate 8 pts below average combined"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-24T02:00:00+00:00",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "pick": "Over",
+      "line": 42.0,
+      "model_total": 48.5,
+      "edge": 6.5,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.48,
+      "top_pick": false,
+      "tier": "B",
+      "tier_absolute": "A",
+      "qualified": true,
+      "current_week": true
     },
     {
       "game_id": 401915245,
@@ -4456,16 +4413,16 @@
       "home": "Oregon State",
       "pick": "Under",
       "line": 65.5,
-      "model_total": 59.4,
-      "edge": -6.1,
+      "model_total": 59.7,
+      "edge": -5.8,
       "wind": null,
       "indoor": false,
-      "confidence": 0.45,
+      "confidence": 0.43,
       "top_pick": false,
       "tier": "B",
       "tier_absolute": "B",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874431,
@@ -4485,16 +4442,66 @@
       "home": "Missouri",
       "pick": "Over",
       "line": 42.0,
-      "model_total": 47.7,
-      "edge": 5.7,
+      "model_total": 47.4,
+      "edge": 5.4,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.42,
+      "confidence": 0.39,
       "top_pick": false,
       "tier": "B",
       "tier_absolute": "B",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874428,
+      "drivers": [
+        {
+          "kind": "defense",
+          "text": "Defence drives this one: the two rate 13 pts above average combined"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-30T20:00:00+00:00",
+      "away": "Penn State",
+      "home": "Kentucky",
+      "pick": "Under",
+      "line": 46.5,
+      "model_total": 41.2,
+      "edge": -5.3,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.39,
+      "top_pick": false,
+      "tier": "B",
+      "tier_absolute": "B",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401874416,
+      "drivers": [
+        {
+          "kind": "offense",
+          "text": "Scoring drives this one: the two offences rate 6 pts below average combined"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-25T00:00:00+00:00",
+      "away": "San Diego State",
+      "home": "UNLV",
+      "pick": "Under",
+      "line": 51.5,
+      "model_total": 46.4,
+      "edge": -5.1,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.38,
+      "top_pick": false,
+      "tier": "B",
+      "tier_absolute": "B",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874297,
@@ -4514,53 +4521,28 @@
       "edge": 5.1,
       "wind": null,
       "indoor": false,
-      "confidence": 0.38,
-      "top_pick": false,
-      "tier": "B",
-      "tier_absolute": "B",
-      "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874428,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 13 pts above average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-30T20:00:00+00:00",
-      "away": "Penn State",
-      "home": "Kentucky",
-      "pick": "Under",
-      "line": 46.5,
-      "model_total": 41.5,
-      "edge": -5.0,
-      "wind": null,
-      "indoor": false,
       "confidence": 0.37,
       "top_pick": false,
       "tier": "B",
       "tier_absolute": "B",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
-      "game_id": 401874416,
+      "game_id": 401874395,
       "drivers": [
         {
-          "kind": "offense",
-          "text": "Scoring drives this one: the two offences rate 6 pts below average combined"
+          "kind": "defense",
+          "text": "Defence drives this one: the two rate 11 pts above average combined"
         }
       ],
       "week": 16,
-      "kickoff": "2026-12-25T00:00:00+00:00",
-      "away": "San Diego State",
-      "home": "UNLV",
+      "kickoff": "2027-01-03T00:30:00+00:00",
+      "away": "Iowa State",
+      "home": "LSU",
       "pick": "Under",
-      "line": 51.5,
-      "model_total": 46.5,
+      "line": 52.0,
+      "model_total": 47.0,
       "edge": -5.0,
       "wind": null,
       "indoor": false,
@@ -4569,7 +4551,7 @@
       "tier": "B",
       "tier_absolute": "C",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874426,
@@ -4589,41 +4571,16 @@
       "home": "Oregon",
       "pick": "Over",
       "line": 56.0,
-      "model_total": 60.9,
-      "edge": 4.9,
+      "model_total": 61.0,
+      "edge": 5.0,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.36,
+      "confidence": 0.37,
       "top_pick": false,
-      "tier": "B",
+      "tier": "C",
       "tier_absolute": "C",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874395,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 11 pts above average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2027-01-03T00:30:00+00:00",
-      "away": "Iowa State",
-      "home": "LSU",
-      "pick": "Under",
-      "line": 52.0,
-      "model_total": 47.1,
-      "edge": -4.9,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.36,
-      "top_pick": false,
-      "tier": "B",
-      "tier_absolute": "C",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874420,
@@ -4639,16 +4596,16 @@
       "home": "Central Michigan",
       "pick": "Under",
       "line": 49.0,
-      "model_total": 44.2,
-      "edge": -4.8,
+      "model_total": 44.0,
+      "edge": -5.0,
       "wind": null,
       "indoor": false,
-      "confidence": 0.35,
+      "confidence": 0.36,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "C",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874406,
@@ -4673,7 +4630,7 @@
       "tier": "C",
       "tier_absolute": "C",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874432,
@@ -4689,33 +4646,8 @@
       "home": "Wisconsin",
       "pick": "Over",
       "line": 37.5,
-      "model_total": 42.1,
-      "edge": 4.6,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.34,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "C",
-      "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401862844,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 5 pts above average combined"
-        }
-      ],
-      "week": 15,
-      "kickoff": "2026-12-12T20:00:00+00:00",
-      "away": "Navy",
-      "home": "Army",
-      "pick": "Under",
-      "line": 37.0,
-      "model_total": 33.0,
-      "edge": -4.0,
+      "model_total": 41.6,
+      "edge": 4.1,
       "wind": null,
       "indoor": false,
       "confidence": 0.3,
@@ -4724,26 +4656,6 @@
       "tier_absolute": "D",
       "qualified": false,
       "current_week": true
-    },
-    {
-      "game_id": 401874419,
-      "drivers": [],
-      "week": 16,
-      "kickoff": "2026-12-26T20:30:00+00:00",
-      "away": "Illinois",
-      "home": "North Carolina",
-      "pick": "Over",
-      "line": 48.0,
-      "model_total": 51.8,
-      "edge": 3.8,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.28,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "D",
-      "qualified": false,
-      "current_week": false
     },
     {
       "game_id": 401874298,
@@ -4759,7 +4671,27 @@
       "home": "Miami",
       "pick": "Over",
       "line": 64.5,
-      "model_total": 68.1,
+      "model_total": 68.4,
+      "edge": 3.9,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.29,
+      "top_pick": false,
+      "tier": "C",
+      "tier_absolute": "D",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401874419,
+      "drivers": [],
+      "week": 16,
+      "kickoff": "2026-12-26T20:30:00+00:00",
+      "away": "Illinois",
+      "home": "North Carolina",
+      "pick": "Over",
+      "line": 48.0,
+      "model_total": 51.6,
       "edge": 3.6,
       "wind": null,
       "indoor": false,
@@ -4768,7 +4700,7 @@
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401915453,
@@ -4779,16 +4711,16 @@
       "home": "Arizona",
       "pick": "Over",
       "line": 51.0,
-      "model_total": 54.6,
-      "edge": 3.6,
+      "model_total": 54.5,
+      "edge": 3.5,
       "wind": null,
       "indoor": false,
-      "confidence": 0.27,
+      "confidence": 0.26,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874403,
@@ -4804,8 +4736,8 @@
       "home": "Tulsa",
       "pick": "Under",
       "line": 53.5,
-      "model_total": 50.6,
-      "edge": -2.9,
+      "model_total": 50.5,
+      "edge": -3.0,
       "wind": null,
       "indoor": false,
       "confidence": 0.22,
@@ -4813,7 +4745,7 @@
       "tier": "C",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874413,
@@ -4833,52 +4765,7 @@
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874422,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 6 pts above average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-27T00:30:00+00:00",
-      "away": "Minnesota",
-      "home": "UCF",
-      "pick": "Over",
-      "line": 41.5,
-      "model_total": 44.3,
-      "edge": 2.8,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.21,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401923399,
-      "drivers": [],
-      "week": 16,
-      "kickoff": "2027-01-02T21:30:00+00:00",
-      "away": "Ohio",
-      "home": "North Dakota State",
-      "pick": "Over",
-      "line": 44.5,
-      "model_total": 47.1,
-      "edge": 2.6,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.19,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874408,
@@ -4894,8 +4781,33 @@
       "home": "Texas State",
       "pick": "Over",
       "line": 56.5,
-      "model_total": 59.0,
-      "edge": 2.5,
+      "model_total": 59.1,
+      "edge": 2.6,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.19,
+      "top_pick": false,
+      "tier": "D",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401874422,
+      "drivers": [
+        {
+          "kind": "defense",
+          "text": "Defence drives this one: the two rate 6 pts above average combined"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-27T00:30:00+00:00",
+      "away": "Minnesota",
+      "home": "UCF",
+      "pick": "Over",
+      "line": 41.5,
+      "model_total": 43.9,
+      "edge": 2.4,
       "wind": null,
       "indoor": false,
       "confidence": 0.18,
@@ -4903,7 +4815,7 @@
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874410,
@@ -4914,16 +4826,36 @@
       "home": "Georgia Southern",
       "pick": "Over",
       "line": 51.0,
-      "model_total": 53.4,
-      "edge": 2.4,
+      "model_total": 53.3,
+      "edge": 2.3,
       "wind": null,
       "indoor": false,
-      "confidence": 0.18,
+      "confidence": 0.17,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401923399,
+      "drivers": [],
+      "week": 16,
+      "kickoff": "2027-01-02T21:30:00+00:00",
+      "away": "Ohio",
+      "home": "North Dakota State",
+      "pick": "Over",
+      "line": 44.5,
+      "model_total": 46.8,
+      "edge": 2.3,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.17,
+      "top_pick": false,
+      "tier": "D",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874411,
@@ -4939,16 +4871,16 @@
       "home": "Washington",
       "pick": "Under",
       "line": 50.0,
-      "model_total": 47.9,
-      "edge": -2.1,
+      "model_total": 47.8,
+      "edge": -2.2,
       "wind": null,
       "indoor": false,
-      "confidence": 0.15,
+      "confidence": 0.16,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874427,
@@ -4964,8 +4896,8 @@
       "home": "Auburn",
       "pick": "Under",
       "line": 50.0,
-      "model_total": 48.2,
-      "edge": -1.8,
+      "model_total": 48.0,
+      "edge": -2.0,
       "wind": null,
       "indoor": false,
       "confidence": 0.14,
@@ -4973,7 +4905,7 @@
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874412,
@@ -4989,16 +4921,16 @@
       "home": "Jacksonville State",
       "pick": "Over",
       "line": 51.0,
-      "model_total": 52.8,
-      "edge": 1.8,
+      "model_total": 52.7,
+      "edge": 1.7,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.14,
+      "confidence": 0.13,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874429,
@@ -5014,16 +4946,41 @@
       "home": "Nebraska",
       "pick": "Under",
       "line": 47.0,
-      "model_total": 45.5,
-      "edge": -1.5,
+      "model_total": 45.3,
+      "edge": -1.7,
       "wind": null,
       "indoor": false,
-      "confidence": 0.11,
+      "confidence": 0.12,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874425,
+      "drivers": [
+        {
+          "kind": "offense",
+          "text": "Scoring drives this one: the two offences rate 12 pts above average combined"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-29T22:30:00+00:00",
+      "away": "Oklahoma State",
+      "home": "Clemson",
+      "pick": "Over",
+      "line": 51.5,
+      "model_total": 52.9,
+      "edge": 1.4,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.1,
+      "top_pick": false,
+      "tier": "E",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     },
     {
       "game_id": 401874405,
@@ -5039,41 +4996,36 @@
       "home": "Florida Atlantic",
       "pick": "Under",
       "line": 65.5,
-      "model_total": 64.0,
-      "edge": -1.5,
+      "model_total": 64.4,
+      "edge": -1.1,
       "wind": null,
       "indoor": false,
-      "confidence": 0.11,
+      "confidence": 0.08,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
-      "game_id": 401874425,
-      "drivers": [
-        {
-          "kind": "offense",
-          "text": "Scoring drives this one: the two offences rate 12 pts above average combined"
-        }
-      ],
+      "game_id": 401874407,
+      "drivers": [],
       "week": 16,
-      "kickoff": "2026-12-29T22:30:00+00:00",
-      "away": "Oklahoma State",
-      "home": "Clemson",
+      "kickoff": "2026-12-21T16:00:00+00:00",
+      "away": "App State",
+      "home": "Middle Tennessee",
       "pick": "Over",
-      "line": 52.0,
+      "line": 52.5,
       "model_total": 53.3,
-      "edge": 1.3,
+      "edge": 0.8,
       "wind": null,
       "indoor": false,
-      "confidence": 0.1,
+      "confidence": 0.06,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874295,
@@ -5093,36 +5045,16 @@
       "home": "BYU",
       "pick": "Over",
       "line": 43.5,
-      "model_total": 44.6,
-      "edge": 1.1,
+      "model_total": 44.2,
+      "edge": 0.7,
       "wind": null,
       "indoor": false,
-      "confidence": 0.08,
+      "confidence": 0.06,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874407,
-      "drivers": [],
-      "week": 16,
-      "kickoff": "2026-12-21T16:00:00+00:00",
-      "away": "App State",
-      "home": "Middle Tennessee",
-      "pick": "Over",
-      "line": 52.5,
-      "model_total": 53.4,
-      "edge": 0.9,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.07,
-      "top_pick": false,
-      "tier": "E",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874418,
@@ -5138,8 +5070,8 @@
       "home": "Pittsburgh",
       "pick": "Under",
       "line": 51.5,
-      "model_total": 51.0,
-      "edge": -0.5,
+      "model_total": 50.9,
+      "edge": -0.6,
       "wind": null,
       "indoor": false,
       "confidence": 0.04,
@@ -5147,27 +5079,7 @@
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
-    },
-    {
-      "game_id": 401874424,
-      "drivers": [],
-      "week": 16,
-      "kickoff": "2026-12-29T19:00:00+00:00",
-      "away": "East Carolina",
-      "home": "South Carolina",
-      "pick": "Over",
-      "line": 45.5,
-      "model_total": 45.6,
-      "edge": 0.1,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.01,
-      "top_pick": false,
-      "tier": "E",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": false
+      "current_week": true
     },
     {
       "game_id": 401874296,
@@ -5183,16 +5095,36 @@
       "home": "Tennessee",
       "pick": "Under",
       "line": 36.5,
-      "model_total": 36.5,
-      "edge": -0.0,
+      "model_total": 36.0,
+      "edge": -0.5,
       "wind": null,
       "indoor": false,
-      "confidence": 0.0,
+      "confidence": 0.04,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
       "qualified": false,
-      "current_week": false
+      "current_week": true
+    },
+    {
+      "game_id": 401874424,
+      "drivers": [],
+      "week": 16,
+      "kickoff": "2026-12-29T19:00:00+00:00",
+      "away": "East Carolina",
+      "home": "South Carolina",
+      "pick": "Under",
+      "line": 45.5,
+      "model_total": 45.4,
+      "edge": -0.1,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.01,
+      "top_pick": false,
+      "tier": "E",
+      "tier_absolute": "E",
+      "qualified": false,
+      "current_week": true
     }
   ],
   "totals": {
@@ -6248,6 +6180,18 @@
     }
   ],
   "history": [
+    {
+      "week": 15,
+      "away": "Navy",
+      "home": "Army",
+      "pick": "Navy",
+      "pick_spread": 1.5,
+      "edge": -3.5,
+      "margin": 3,
+      "result": "loss",
+      "units": -1.0,
+      "clv": 4.5
+    },
     {
       "week": 14,
       "away": "Louisiana Tech",
@@ -11266,16 +11210,16 @@
     }
   ],
   "record": {
-    "settled": 418,
-    "pending": 1,
+    "settled": 419,
+    "pending": 21,
     "wins": 219,
-    "losses": 199,
+    "losses": 200,
     "pushes": 0,
-    "win_pct": 52.4,
-    "units": 0.09,
-    "roi_pct": 0.0,
-    "avg_clv": 0.2,
-    "beat_close_pct": 40.4,
+    "win_pct": 52.3,
+    "units": -0.91,
+    "roi_pct": -0.2,
+    "avg_clv": 0.21,
+    "beat_close_pct": 40.6,
     "breakeven_pct": 52.4
   },
   "equity": [
@@ -13368,19 +13312,24 @@
       "n": 418,
       "units": 0.09,
       "market": "total"
+    },
+    {
+      "n": 419,
+      "units": -0.91,
+      "market": "spread"
     }
   ],
   "record_tiers": [
     {
       "label": "3-5",
-      "bets": 25,
+      "bets": 26,
       "wins": 13,
-      "losses": 12,
+      "losses": 13,
       "pushes": 0,
-      "win_pct": 52.0,
-      "se": 10.0,
-      "units": -0.18,
-      "roi_pct": -0.7,
+      "win_pct": 50.0,
+      "se": 9.8,
+      "units": -1.18,
+      "roi_pct": -4.5,
       "pred_edge": 4.0,
       "realized_edge": -0.8,
       "calibration": -0.21
@@ -13488,13 +13437,13 @@
   ],
   "record_by_market": {
     "spread": {
-      "settled": 87,
+      "settled": 88,
       "wins": 38,
-      "losses": 49,
+      "losses": 50,
       "pushes": 0,
-      "win_pct": 43.7,
-      "units": -14.45,
-      "roi_pct": -16.6
+      "win_pct": 43.2,
+      "units": -15.45,
+      "roi_pct": -17.6
     },
     "total": {
       "settled": 331,
@@ -13506,20 +13455,20 @@
       "roi_pct": 4.4
     },
     "top": {
-      "settled": 128,
+      "settled": 129,
       "wins": 69,
-      "losses": 59,
+      "losses": 60,
       "pushes": 0,
-      "win_pct": 53.9,
-      "units": 3.73,
-      "roi_pct": 2.9
+      "win_pct": 53.5,
+      "units": 2.73,
+      "roi_pct": 2.1
     }
   },
   "clv_by_market": {
     "spread": {
-      "n": 87,
-      "avg": 0.6,
-      "beat_pct": 39.1,
+      "n": 88,
+      "avg": 0.65,
+      "beat_pct": 39.8,
       "median": 0.0
     },
     "total": {
@@ -13529,9 +13478,9 @@
       "median": 0.0
     },
     "all": {
-      "n": 418,
-      "avg": 0.2,
-      "beat_pct": 40.4,
+      "n": 419,
+      "avg": 0.21,
+      "beat_pct": 40.6,
       "median": 0.0
     }
   },
@@ -13555,9 +13504,9 @@
       "median": 0.0
     },
     "D": {
-      "n": 20,
-      "avg": 0.33,
-      "beat_pct": 55.0,
+      "n": 21,
+      "avg": 0.52,
+      "beat_pct": 57.1,
       "median": 0.5
     },
     "E": {
@@ -13569,13 +13518,13 @@
   },
   "record_live_season": {
     "season": 2026,
-    "settled": 418,
+    "settled": 419,
     "wins": 219,
-    "losses": 199,
+    "losses": 200,
     "pushes": 0,
-    "win_pct": 52.4,
-    "units": 0.09,
-    "roi_pct": 0.0
+    "win_pct": 52.3,
+    "units": -0.91,
+    "roi_pct": -0.2
   },
   "ratings": [
     {
@@ -13671,7 +13620,7 @@
     {
       "rank": 19,
       "team": "Arizona",
-      "rating": 3.99
+      "rating": 4.0
     },
     {
       "rank": 20,
@@ -13905,13 +13854,13 @@
     },
     {
       "rank": 66,
-      "team": "Army",
-      "rating": 0.34
+      "team": "Louisiana",
+      "rating": 0.31
     },
     {
       "rank": 67,
-      "team": "Louisiana",
-      "rating": 0.31
+      "team": "Army",
+      "rating": 0.3
     },
     {
       "rank": 68,
@@ -13945,13 +13894,13 @@
     },
     {
       "rank": 74,
-      "team": "Campbell",
-      "rating": -0.15
+      "team": "Navy",
+      "rating": -0.1
     },
     {
       "rank": 75,
-      "team": "Navy",
-      "rating": -0.16
+      "team": "Campbell",
+      "rating": -0.15
     },
     {
       "rank": 76,
@@ -14340,12 +14289,12 @@
     },
     {
       "rank": 153,
-      "team": "Idaho State",
+      "team": "Tennessee Tech",
       "rating": -1.23
     },
     {
       "rank": 154,
-      "team": "Tennessee Tech",
+      "team": "Idaho State",
       "rating": -1.23
     },
     {
@@ -14540,12 +14489,12 @@
     },
     {
       "rank": 193,
-      "team": "Morgan State",
+      "team": "Davidson",
       "rating": -1.44
     },
     {
       "rank": 194,
-      "team": "Davidson",
+      "team": "Wagner",
       "rating": -1.44
     },
     {
@@ -14555,67 +14504,67 @@
     },
     {
       "rank": 196,
-      "team": "Wagner",
-      "rating": -1.44
-    },
-    {
-      "rank": 197,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 198,
-      "team": "Dayton",
-      "rating": -1.44
-    },
-    {
-      "rank": 199,
-      "team": "Maine",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "Indiana State",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
-      "team": "North Dakota",
-      "rating": -1.44
-    },
-    {
-      "rank": 203,
-      "team": "Lafayette",
-      "rating": -1.44
-    },
-    {
-      "rank": 204,
-      "team": "Charleston Southern",
-      "rating": -1.44
-    },
-    {
-      "rank": 205,
       "team": "Alcorn State",
       "rating": -1.44
     },
     {
-      "rank": 206,
+      "rank": 197,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 198,
+      "team": "Maine",
+      "rating": -1.44
+    },
+    {
+      "rank": 199,
+      "team": "North Dakota",
+      "rating": -1.44
+    },
+    {
+      "rank": 200,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 201,
+      "team": "Charleston Southern",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
       "team": "Butler",
       "rating": -1.44
     },
     {
-      "rank": 207,
+      "rank": 203,
+      "team": "Indiana State",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "Valparaiso",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
+      "team": "Dayton",
+      "rating": -1.44
+    },
+    {
+      "rank": 206,
       "team": "Morehead State",
       "rating": -1.44
     },
     {
-      "rank": 208,
+      "rank": 207,
       "team": "Southeastern Louisiana",
+      "rating": -1.44
+    },
+    {
+      "rank": 208,
+      "team": "Morgan State",
       "rating": -1.44
     },
     {
@@ -14756,7 +14705,7 @@
     {
       "rank": 236,
       "team": "Kent State",
-      "rating": -3.78
+      "rating": -3.79
     },
     {
       "rank": 237,
