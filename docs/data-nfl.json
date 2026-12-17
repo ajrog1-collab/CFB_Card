@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-16T23:15:31+00:00",
+  "generated_at": "2026-12-17T18:31:06+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 15,
@@ -697,11 +697,11 @@
       "active": true
     },
     "conf_weights": [
-      0.01957257963620027,
-      0.09754782082179947,
-      -0.1063750070441066,
-      -0.23421346300219562,
-      -0.09190987002912972,
+      0.019572579636200054,
+      0.09754782082179925,
+      -0.10637500704410305,
+      -0.234213463002197,
+      -0.09190987002912927,
       9.514134544646458
     ],
     "conf_names": [
@@ -1299,6 +1299,30 @@
       "sigma": 9.2
     },
     {
+      "game_id": "2026_15_SF_LAC",
+      "week": 15,
+      "kickoff": "2026-12-18T01:15:00+00:00",
+      "away": "49ers",
+      "home": "Chargers",
+      "pick": "SF",
+      "edge": -1.6,
+      "confidence": 0.17,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks 49ers #2, Chargers #29"
+        }
+      ],
+      "pick_spread": -10.0,
+      "model_margin": -11.6,
+      "market_margin": -10.0,
+      "sigma": 9.5
+    },
+    {
       "game_id": "2026_15_DET_MIN",
       "week": 15,
       "kickoff": "2026-12-21T01:20:00+00:00",
@@ -1348,30 +1372,6 @@
       "pick_spread": 13.5,
       "model_margin": 11.9,
       "market_margin": 13.5,
-      "sigma": 9.5
-    },
-    {
-      "game_id": "2026_15_SF_LAC",
-      "week": 15,
-      "kickoff": "2026-12-18T01:15:00+00:00",
-      "away": "49ers",
-      "home": "Chargers",
-      "pick": "SF",
-      "edge": -1.5,
-      "confidence": 0.16,
-      "tier": "B",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks 49ers #2, Chargers #29"
-        }
-      ],
-      "pick_spread": -10.5,
-      "model_margin": -12.0,
-      "market_margin": -10.5,
       "sigma": 9.5
     },
     {
@@ -1437,6 +1437,30 @@
       "sigma": 9.3
     },
     {
+      "game_id": "2026_16_LA_SEA",
+      "week": 16,
+      "kickoff": "2026-12-26T01:15:00+00:00",
+      "away": "Rams",
+      "home": "Seahawks",
+      "pick": "LA",
+      "edge": -1.1,
+      "confidence": 0.12,
+      "tier": "C",
+      "top_pick": false,
+      "qualified": true,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "rivalry",
+          "text": "Division game, historically closer"
+        }
+      ],
+      "pick_spread": 4.5,
+      "model_margin": 3.4,
+      "market_margin": 4.5,
+      "sigma": 9.2
+    },
+    {
       "game_id": "2026_15_IND_TEN",
       "week": 15,
       "kickoff": "2026-12-20T18:00:00+00:00",
@@ -1477,6 +1501,30 @@
       "pick_spread": -2.5,
       "model_margin": -3.6,
       "market_margin": -2.5,
+      "sigma": 9.3
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "week": 15,
+      "kickoff": "2026-12-20T21:05:00+00:00",
+      "away": "Jets",
+      "home": "Cardinals",
+      "pick": "ARI",
+      "edge": 1.0,
+      "confidence": 0.1,
+      "tier": "D",
+      "top_pick": false,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Cardinals on 7 more days of rest"
+        }
+      ],
+      "pick_spread": 5.5,
+      "model_margin": -4.5,
+      "market_margin": -5.5,
       "sigma": 9.3
     },
     {
@@ -1638,30 +1686,6 @@
       "sigma": 9.2
     },
     {
-      "game_id": "2026_15_NYJ_ARI",
-      "week": 15,
-      "kickoff": "2026-12-20T21:05:00+00:00",
-      "away": "Jets",
-      "home": "Cardinals",
-      "pick": "ARI",
-      "edge": 0.7,
-      "confidence": 0.08,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Cardinals on 7 more days of rest"
-        }
-      ],
-      "pick_spread": 4.5,
-      "model_margin": -3.8,
-      "market_margin": -4.5,
-      "sigma": 9.3
-    },
-    {
       "game_id": "2026_15_DEN_LV",
       "week": 15,
       "kickoff": "2026-12-20T21:25:00+00:00",
@@ -1754,6 +1778,25 @@
       "indoor": false
     },
     {
+      "game_id": "2026_15_SEA_PHI",
+      "week": 15,
+      "kickoff": "2026-12-19T22:00:00+00:00",
+      "away": "Seahawks",
+      "home": "Eagles",
+      "pick": "Over",
+      "edge": 7.8,
+      "confidence": 0.65,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [],
+      "line": 38.5,
+      "model_total": 46.3,
+      "wind": null,
+      "indoor": false
+    },
+    {
       "game_id": "2026_16_BUF_DEN",
       "week": 16,
       "kickoff": "2026-12-25T21:30:00+00:00",
@@ -1769,25 +1812,6 @@
       "drivers": [],
       "line": 48.5,
       "model_total": 41.8,
-      "wind": null,
-      "indoor": false
-    },
-    {
-      "game_id": "2026_15_SEA_PHI",
-      "week": 15,
-      "kickoff": "2026-12-19T22:00:00+00:00",
-      "away": "Seahawks",
-      "home": "Eagles",
-      "pick": "Over",
-      "edge": 6.7,
-      "confidence": 0.55,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [],
-      "line": 39.5,
-      "model_total": 46.2,
       "wind": null,
       "indoor": false
     },
@@ -1826,6 +1850,25 @@
       "drivers": [],
       "line": 42.5,
       "model_total": 48.3,
+      "wind": null,
+      "indoor": false
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "week": 16,
+      "kickoff": "2026-12-26T01:15:00+00:00",
+      "away": "Rams",
+      "home": "Seahawks",
+      "pick": "Over",
+      "edge": 5.4,
+      "confidence": 0.45,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": false,
+      "drivers": [],
+      "line": 40.5,
+      "model_total": 45.9,
       "wind": null,
       "indoor": false
     },
@@ -3678,7 +3721,7 @@
   ],
   "record": {
     "settled": 93,
-    "pending": 15,
+    "pending": 16,
     "wins": 47,
     "losses": 42,
     "pushes": 4,
@@ -4275,16 +4318,16 @@
   },
   "board_balance": {
     "spread": {
-      "n": 19,
-      "pct": 63.2,
+      "n": 20,
+      "pct": 65.0,
       "side": "underdog",
-      "corr": -0.435
+      "corr": -0.431
     },
     "total": {
-      "n": 19,
-      "pct": 52.6,
+      "n": 20,
+      "pct": 55.0,
       "side": "over",
-      "corr": -0.934
+      "corr": -0.938
     }
   },
   "ratings": [
