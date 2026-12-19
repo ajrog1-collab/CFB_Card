@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-19T17:43:50+00:00",
+  "generated_at": "2026-12-19T19:57:51+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 15,
@@ -697,12 +697,12 @@
       "active": true
     },
     "conf_weights": [
-      0.019572579636199947,
-      0.09754782082179925,
-      -0.10637500704410749,
-      -0.23421346300219933,
-      -0.0919098700291315,
-      9.514134544646462
+      0.01957257963620027,
+      0.09754782082179947,
+      -0.1063750070441066,
+      -0.23421346300219562,
+      -0.09190987002912972,
+      9.514134544646458
     ],
     "conf_names": [
       "abs_pred",
@@ -1257,8 +1257,8 @@
       "away": "Jaguars",
       "home": "Texans",
       "pick": "JAX",
-      "edge": -2.5,
-      "confidence": 0.27,
+      "edge": -2.7,
+      "confidence": 0.3,
       "tier": "A",
       "top_pick": true,
       "qualified": true,
@@ -1269,9 +1269,9 @@
           "text": "Division game, historically closer"
         }
       ],
-      "pick_spread": 3.5,
-      "model_margin": 1.0,
-      "market_margin": 3.5,
+      "pick_spread": 4.5,
+      "model_margin": 1.8,
+      "market_margin": 4.5,
       "sigma": 9.2
     },
     {
@@ -1347,30 +1347,6 @@
       "sigma": 9.4
     },
     {
-      "game_id": "2026_15_MIA_GB",
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "away": "Dolphins",
-      "home": "Packers",
-      "pick": "MIA",
-      "edge": -1.7,
-      "confidence": 0.18,
-      "tier": "A",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks Packers #15, Dolphins #31"
-        }
-      ],
-      "pick_spread": 14.0,
-      "model_margin": 12.3,
-      "market_margin": 14.0,
-      "sigma": 9.5
-    },
-    {
       "game_id": "2026_16_CLE_BAL",
       "week": 16,
       "kickoff": "2026-12-27T18:00:00+00:00",
@@ -1380,7 +1356,7 @@
       "edge": -1.6,
       "confidence": 0.17,
       "tier": "A",
-      "top_pick": false,
+      "top_pick": true,
       "qualified": true,
       "current_week": false,
       "drivers": [
@@ -1421,6 +1397,30 @@
       "model_margin": 2.9,
       "market_margin": 4.5,
       "sigma": 9.2
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "away": "Dolphins",
+      "home": "Packers",
+      "pick": "MIA",
+      "edge": -1.6,
+      "confidence": 0.16,
+      "tier": "B",
+      "top_pick": false,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks Packers #15, Dolphins #31"
+        }
+      ],
+      "pick_spread": 13.5,
+      "model_margin": 11.9,
+      "market_margin": 13.5,
+      "sigma": 9.5
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -1573,30 +1573,6 @@
       "pick_spread": -2.5,
       "model_margin": -3.6,
       "market_margin": -2.5,
-      "sigma": 9.3
-    },
-    {
-      "game_id": "2026_15_NYJ_ARI",
-      "week": 15,
-      "kickoff": "2026-12-20T21:05:00+00:00",
-      "away": "Jets",
-      "home": "Cardinals",
-      "pick": "ARI",
-      "edge": 1.0,
-      "confidence": 0.1,
-      "tier": "D",
-      "top_pick": false,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Cardinals on 7 more days of rest"
-        }
-      ],
-      "pick_spread": 5.5,
-      "model_margin": -4.5,
-      "market_margin": -5.5,
       "sigma": 9.3
     },
     {
@@ -1780,6 +1756,30 @@
       "model_margin": 1.8,
       "market_margin": 2.5,
       "sigma": 9.2
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "week": 15,
+      "kickoff": "2026-12-20T21:05:00+00:00",
+      "away": "Jets",
+      "home": "Cardinals",
+      "pick": "ARI",
+      "edge": 0.7,
+      "confidence": 0.08,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Cardinals on 7 more days of rest"
+        }
+      ],
+      "pick_spread": 4.5,
+      "model_margin": -3.8,
+      "market_margin": -4.5,
+      "sigma": 9.3
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -2193,25 +2193,6 @@
       "indoor": true
     },
     {
-      "game_id": "2026_15_JAX_HOU",
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "away": "Jaguars",
-      "home": "Texans",
-      "pick": "Over",
-      "edge": 4.2,
-      "confidence": 0.35,
-      "tier": "A",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [],
-      "line": 39.5,
-      "model_total": 43.7,
-      "wind": null,
-      "indoor": false
-    },
-    {
       "game_id": "2026_15_DAL_LA",
       "week": 15,
       "kickoff": "2026-12-20T21:25:00+00:00",
@@ -2395,6 +2376,25 @@
       "model_total": 42.1,
       "wind": null,
       "indoor": true
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "away": "Jaguars",
+      "home": "Texans",
+      "pick": "Over",
+      "edge": 3.0,
+      "confidence": 0.25,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [],
+      "line": 40.5,
+      "model_total": 43.5,
+      "wind": null,
+      "indoor": false
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -4768,13 +4768,13 @@
       "n": 30,
       "pct": 63.3,
       "side": "underdog",
-      "corr": -0.415
+      "corr": -0.398
     },
     "total": {
       "n": 30,
       "pct": 53.3,
       "side": "over",
-      "corr": -0.913
+      "corr": -0.912
     }
   },
   "ratings": [
