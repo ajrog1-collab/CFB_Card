@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-18T20:49:02+00:00",
+  "generated_at": "2026-12-19T17:43:50+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 15,
@@ -697,12 +697,12 @@
       "active": true
     },
     "conf_weights": [
-      0.019572579636200377,
+      0.019572579636199947,
       0.09754782082179925,
-      -0.10637500704410482,
-      -0.23421346300219828,
-      -0.09190987002913065,
-      9.51413454464646
+      -0.10637500704410749,
+      -0.23421346300219933,
+      -0.0919098700291315,
+      9.514134544646462
     ],
     "conf_names": [
       "abs_pred",
@@ -1323,6 +1323,54 @@
       "sigma": 9.1
     },
     {
+      "game_id": "2026_16_JAX_DAL",
+      "week": 16,
+      "kickoff": "2026-12-28T01:20:00+00:00",
+      "away": "Jaguars",
+      "home": "Cowboys",
+      "pick": "JAX",
+      "edge": -2.2,
+      "confidence": 0.23,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks Jaguars #2, Cowboys #18"
+        }
+      ],
+      "pick_spread": -3.5,
+      "model_margin": -5.7,
+      "market_margin": -3.5,
+      "sigma": 9.4
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "away": "Dolphins",
+      "home": "Packers",
+      "pick": "MIA",
+      "edge": -1.7,
+      "confidence": 0.18,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks Packers #15, Dolphins #31"
+        }
+      ],
+      "pick_spread": 14.0,
+      "model_margin": 12.3,
+      "market_margin": 14.0,
+      "sigma": 9.5
+    },
+    {
       "game_id": "2026_16_CLE_BAL",
       "week": 16,
       "kickoff": "2026-12-27T18:00:00+00:00",
@@ -1332,7 +1380,7 @@
       "edge": -1.6,
       "confidence": 0.17,
       "tier": "A",
-      "top_pick": true,
+      "top_pick": false,
       "qualified": true,
       "current_week": false,
       "drivers": [
@@ -1356,7 +1404,7 @@
       "edge": -1.6,
       "confidence": 0.17,
       "tier": "B",
-      "top_pick": true,
+      "top_pick": false,
       "qualified": true,
       "current_week": true,
       "drivers": [
@@ -1373,30 +1421,6 @@
       "model_margin": 2.9,
       "market_margin": 4.5,
       "sigma": 9.2
-    },
-    {
-      "game_id": "2026_15_MIA_GB",
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "away": "Dolphins",
-      "home": "Packers",
-      "pick": "MIA",
-      "edge": -1.6,
-      "confidence": 0.16,
-      "tier": "B",
-      "top_pick": false,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks Packers #15, Dolphins #31"
-        }
-      ],
-      "pick_spread": 13.5,
-      "model_margin": 11.9,
-      "market_margin": 13.5,
-      "sigma": 9.5
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -1507,6 +1531,30 @@
       "model_margin": 3.4,
       "market_margin": 4.5,
       "sigma": 9.2
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "week": 16,
+      "kickoff": "2026-12-27T21:25:00+00:00",
+      "away": "49ers",
+      "home": "Chiefs",
+      "pick": "SF",
+      "edge": -1.1,
+      "confidence": 0.12,
+      "tier": "C",
+      "top_pick": false,
+      "qualified": true,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "49ers on 4 more days of rest"
+        }
+      ],
+      "pick_spread": -2.5,
+      "model_margin": -3.6,
+      "market_margin": -2.5,
+      "sigma": 9.3
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -1753,25 +1801,6 @@
       "sigma": 9.3
     },
     {
-      "game_id": "2026_16_CAR_PIT",
-      "week": 16,
-      "kickoff": "2026-12-27T18:00:00+00:00",
-      "away": "Panthers",
-      "home": "Steelers",
-      "pick": "CAR",
-      "edge": -0.7,
-      "confidence": 0.07,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": false,
-      "drivers": [],
-      "pick_spread": 2.5,
-      "model_margin": 1.8,
-      "market_margin": 2.5,
-      "sigma": 9.3
-    },
-    {
       "game_id": "2026_16_CIN_IND",
       "week": 16,
       "kickoff": "2026-12-26T21:30:00+00:00",
@@ -1843,6 +1872,25 @@
       "sigma": 9.3
     },
     {
+      "game_id": "2026_16_TEN_LV",
+      "week": 16,
+      "kickoff": "2026-12-27T21:05:00+00:00",
+      "away": "Titans",
+      "home": "Raiders",
+      "pick": "TEN",
+      "edge": -0.6,
+      "confidence": 0.06,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": false,
+      "drivers": [],
+      "pick_spread": 2.5,
+      "model_margin": 1.9,
+      "market_margin": 2.5,
+      "sigma": 9.3
+    },
+    {
       "game_id": "2026_16_LAC_MIA",
       "week": 16,
       "kickoff": "2026-12-27T18:00:00+00:00",
@@ -1864,6 +1912,25 @@
       "pick_spread": -3.5,
       "model_margin": -4.1,
       "market_margin": -3.5,
+      "sigma": 9.3
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "week": 16,
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "away": "Panthers",
+      "home": "Steelers",
+      "pick": "CAR",
+      "edge": -0.4,
+      "confidence": 0.05,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": false,
+      "drivers": [],
+      "pick_spread": 1.5,
+      "model_margin": 1.1,
+      "market_margin": 1.5,
       "sigma": 9.3
     }
   ],
@@ -1931,21 +1998,59 @@
       "indoor": false
     },
     {
+      "game_id": "2026_16_JAX_DAL",
+      "week": 16,
+      "kickoff": "2026-12-28T01:20:00+00:00",
+      "away": "Jaguars",
+      "home": "Cowboys",
+      "pick": "Under",
+      "edge": -8.0,
+      "confidence": 0.66,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": false,
+      "drivers": [],
+      "line": 54.5,
+      "model_total": 46.5,
+      "wind": null,
+      "indoor": false
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "week": 16,
+      "kickoff": "2026-12-25T21:30:00+00:00",
+      "away": "Bills",
+      "home": "Broncos",
+      "pick": "Under",
+      "edge": -6.7,
+      "confidence": 0.56,
+      "tier": "A",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": false,
+      "drivers": [],
+      "line": 48.5,
+      "model_total": 41.8,
+      "wind": null,
+      "indoor": false
+    },
+    {
       "game_id": "2026_15_SEA_PHI",
       "week": 15,
       "kickoff": "2026-12-19T22:00:00+00:00",
       "away": "Seahawks",
       "home": "Eagles",
       "pick": "Over",
-      "edge": 7.8,
-      "confidence": 0.65,
+      "edge": 6.7,
+      "confidence": 0.55,
       "tier": "A",
-      "top_pick": true,
+      "top_pick": false,
       "qualified": true,
       "current_week": true,
       "drivers": [],
-      "line": 38.5,
-      "model_total": 46.3,
+      "line": 39.5,
+      "model_total": 46.2,
       "wind": null,
       "indoor": false
     },
@@ -1959,7 +2064,7 @@
       "edge": -6.3,
       "confidence": 0.52,
       "tier": "A",
-      "top_pick": true,
+      "top_pick": false,
       "qualified": true,
       "current_week": false,
       "drivers": [],
@@ -1984,25 +2089,6 @@
       "drivers": [],
       "line": 42.5,
       "model_total": 48.3,
-      "wind": null,
-      "indoor": false
-    },
-    {
-      "game_id": "2026_16_BUF_DEN",
-      "week": 16,
-      "kickoff": "2026-12-25T21:30:00+00:00",
-      "away": "Bills",
-      "home": "Broncos",
-      "pick": "Under",
-      "edge": -5.6,
-      "confidence": 0.46,
-      "tier": "A",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": false,
-      "drivers": [],
-      "line": 47.5,
-      "model_total": 41.9,
       "wind": null,
       "indoor": false
     },
@@ -2079,6 +2165,49 @@
       "drivers": [],
       "line": 42.5,
       "model_total": 47.1,
+      "wind": null,
+      "indoor": false
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "week": 16,
+      "kickoff": "2026-12-27T21:05:00+00:00",
+      "away": "Titans",
+      "home": "Raiders",
+      "pick": "Under",
+      "edge": -4.5,
+      "confidence": 0.38,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "weather",
+          "text": "Indoors, weather removed"
+        }
+      ],
+      "line": 49.5,
+      "model_total": 45.0,
+      "wind": null,
+      "indoor": true
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "away": "Jaguars",
+      "home": "Texans",
+      "pick": "Over",
+      "edge": 4.2,
+      "confidence": 0.35,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [],
+      "line": 39.5,
+      "model_total": 43.7,
       "wind": null,
       "indoor": false
     },
@@ -2268,25 +2397,6 @@
       "indoor": true
     },
     {
-      "game_id": "2026_15_JAX_HOU",
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "away": "Jaguars",
-      "home": "Texans",
-      "pick": "Over",
-      "edge": 3.0,
-      "confidence": 0.25,
-      "tier": "A",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [],
-      "line": 40.5,
-      "model_total": 43.5,
-      "wind": null,
-      "indoor": false
-    },
-    {
       "game_id": "2026_15_IND_TEN",
       "week": 15,
       "kickoff": "2026-12-20T18:00:00+00:00",
@@ -2345,6 +2455,30 @@
       ],
       "line": 43.5,
       "model_total": 44.7,
+      "wind": null,
+      "indoor": false
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "week": 16,
+      "kickoff": "2026-12-27T21:25:00+00:00",
+      "away": "49ers",
+      "home": "Chiefs",
+      "pick": "Under",
+      "edge": -0.9,
+      "confidence": 0.07,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": false,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "49ers on 4 more days of rest"
+        }
+      ],
+      "line": 48.5,
+      "model_total": 47.6,
       "wind": null,
       "indoor": false
     },
@@ -4631,16 +4765,16 @@
   },
   "board_balance": {
     "spread": {
-      "n": 27,
-      "pct": 66.7,
+      "n": 30,
+      "pct": 63.3,
       "side": "underdog",
-      "corr": -0.491
+      "corr": -0.415
     },
     "total": {
-      "n": 27,
-      "pct": 59.3,
+      "n": 30,
+      "pct": 53.3,
       "side": "over",
-      "corr": -0.908
+      "corr": -0.913
     }
   },
   "ratings": [
