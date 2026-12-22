@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-22T19:57:42+00:00",
+  "generated_at": "2026-12-22T21:41:19+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 16,
@@ -697,12 +697,12 @@
       "active": true
     },
     "conf_weights": [
-      0.019572579636199357,
+      0.01957257963620027,
       0.09754782082179925,
-      -0.10637500704410037,
-      -0.23421346300220347,
-      -0.09190987002913102,
-      9.514134544646463
+      -0.1063750070441075,
+      -0.23421346300220028,
+      -0.09190987002913027,
+      9.514134544646462
     ],
     "conf_names": [
       "abs_pred",
@@ -1349,7 +1349,7 @@
       "home": "Ravens",
       "pick": "CLE",
       "edge": -0.7,
-      "confidence": 0.08,
+      "confidence": 0.07,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1421,7 +1421,7 @@
       "home": "Raiders",
       "pick": "LV",
       "edge": 0.3,
-      "confidence": 0.03,
+      "confidence": 0.04,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1439,7 +1439,7 @@
       "away": "Commanders",
       "home": "Vikings",
       "pick": "MIN",
-      "edge": 0.2,
+      "edge": 0.3,
       "confidence": 0.03,
       "tier": "E",
       "top_pick": false,
@@ -1452,7 +1452,7 @@
         }
       ],
       "pick_spread": -7.0,
-      "model_margin": 7.2,
+      "model_margin": 7.3,
       "market_margin": 7.0,
       "sigma": 9.4
     },
@@ -1497,25 +1497,6 @@
       "pick_spread": 7.0,
       "model_margin": -6.8,
       "market_margin": -7.0,
-      "sigma": 9.4
-    },
-    {
-      "game_id": "2026_16_ARI_NO",
-      "week": 16,
-      "kickoff": "2026-12-27T18:00:00+00:00",
-      "away": "Cardinals",
-      "home": "Saints",
-      "pick": "NO",
-      "edge": 0.2,
-      "confidence": 0.02,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [],
-      "pick_spread": -6.0,
-      "model_margin": 6.2,
-      "market_margin": 6.0,
       "sigma": 9.4
     },
     {
@@ -1589,6 +1570,25 @@
       "model_margin": 3.6,
       "market_margin": 3.5,
       "sigma": 9.2
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "week": 16,
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "away": "Cardinals",
+      "home": "Saints",
+      "pick": "NO",
+      "edge": 0.1,
+      "confidence": 0.01,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [],
+      "pick_spread": -6.5,
+      "model_margin": 6.6,
+      "market_margin": 6.5,
+      "sigma": 9.4
     },
     {
       "game_id": "2026_16_LA_SEA",
@@ -4410,7 +4410,7 @@
       "n": 16,
       "pct": 43.8,
       "side": "underdog",
-      "corr": -0.0
+      "corr": 0.0
     },
     "total": {
       "n": 16,
