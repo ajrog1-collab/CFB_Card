@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-23T19:38:43+00:00",
+  "generated_at": "2026-12-23T21:35:26+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 16,
@@ -1257,8 +1257,8 @@
       "away": "Jaguars",
       "home": "Cowboys",
       "pick": "JAX",
-      "edge": -1.3,
-      "confidence": 0.14,
+      "edge": -1.4,
+      "confidence": 0.15,
       "tier": "B",
       "top_pick": true,
       "qualified": true,
@@ -1270,27 +1270,8 @@
         }
       ],
       "pick_spread": -3.5,
-      "model_margin": -4.8,
+      "model_margin": -4.9,
       "market_margin": -3.5,
-      "sigma": 9.3
-    },
-    {
-      "game_id": "2026_16_CAR_PIT",
-      "week": 16,
-      "kickoff": "2026-12-27T18:00:00+00:00",
-      "away": "Panthers",
-      "home": "Steelers",
-      "pick": "PIT",
-      "edge": 1.1,
-      "confidence": 0.11,
-      "tier": "D",
-      "top_pick": true,
-      "qualified": true,
-      "current_week": true,
-      "drivers": [],
-      "pick_spread": 3.0,
-      "model_margin": -1.9,
-      "market_margin": -3.0,
       "sigma": 9.3
     },
     {
@@ -1300,9 +1281,9 @@
       "away": "Patriots",
       "home": "Jets",
       "pick": "NE",
-      "edge": -1.0,
-      "confidence": 0.11,
-      "tier": "D",
+      "edge": -1.3,
+      "confidence": 0.14,
+      "tier": "C",
       "top_pick": true,
       "qualified": true,
       "current_week": true,
@@ -1312,10 +1293,29 @@
           "text": "Division game, historically closer"
         }
       ],
-      "pick_spread": 1.5,
-      "model_margin": 0.5,
-      "market_margin": 1.5,
+      "pick_spread": 2.5,
+      "model_margin": 1.2,
+      "market_margin": 2.5,
       "sigma": 9.2
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "week": 16,
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "away": "Panthers",
+      "home": "Steelers",
+      "pick": "PIT",
+      "edge": 1.0,
+      "confidence": 0.11,
+      "tier": "D",
+      "top_pick": true,
+      "qualified": true,
+      "current_week": true,
+      "drivers": [],
+      "pick_spread": 3.0,
+      "model_margin": -2.0,
+      "market_margin": -3.0,
+      "sigma": 9.3
     },
     {
       "game_id": "2026_16_NYG_DET",
@@ -1324,11 +1324,11 @@
       "away": "Giants",
       "home": "Lions",
       "pick": "DET",
-      "edge": 0.8,
-      "confidence": 0.08,
+      "edge": 0.9,
+      "confidence": 0.1,
       "tier": "E",
-      "top_pick": false,
-      "qualified": false,
+      "top_pick": true,
+      "qualified": true,
       "current_week": true,
       "drivers": [
         {
@@ -1336,9 +1336,9 @@
           "text": "Model ranks Lions #7, Giants #19"
         }
       ],
-      "pick_spread": -6.0,
-      "model_margin": 6.8,
-      "market_margin": 6.0,
+      "pick_spread": -5.5,
+      "model_margin": 6.4,
+      "market_margin": 5.5,
       "sigma": 9.4
     },
     {
@@ -1348,7 +1348,7 @@
       "away": "Browns",
       "home": "Ravens",
       "pick": "CLE",
-      "edge": -0.7,
+      "edge": -0.6,
       "confidence": 0.07,
       "tier": "E",
       "top_pick": false,
@@ -1361,7 +1361,7 @@
         }
       ],
       "pick_spread": 3.0,
-      "model_margin": 2.3,
+      "model_margin": 2.4,
       "market_margin": 3.0,
       "sigma": 9.2
     },
@@ -1390,54 +1390,6 @@
       "sigma": 9.3
     },
     {
-      "game_id": "2026_16_LAC_MIA",
-      "week": 16,
-      "kickoff": "2026-12-27T18:00:00+00:00",
-      "away": "Chargers",
-      "home": "Dolphins",
-      "pick": "MIA",
-      "edge": 0.4,
-      "confidence": 0.04,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Chargers on 3 more days of rest"
-        }
-      ],
-      "pick_spread": 4.5,
-      "model_margin": -4.1,
-      "market_margin": -4.5,
-      "sigma": 9.3
-    },
-    {
-      "game_id": "2026_16_CIN_IND",
-      "week": 16,
-      "kickoff": "2026-12-26T21:30:00+00:00",
-      "away": "Bengals",
-      "home": "Colts",
-      "pick": "IND",
-      "edge": 0.3,
-      "confidence": 0.04,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks Bengals #11, Colts #24"
-        }
-      ],
-      "pick_spread": 7.0,
-      "model_margin": -6.7,
-      "market_margin": -7.0,
-      "sigma": 9.4
-    },
-    {
       "game_id": "2026_16_WAS_MIN",
       "week": 16,
       "kickoff": "2026-12-27T01:00:00+00:00",
@@ -1445,7 +1397,7 @@
       "home": "Vikings",
       "pick": "MIN",
       "edge": 0.3,
-      "confidence": 0.03,
+      "confidence": 0.04,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1462,23 +1414,52 @@
       "sigma": 9.4
     },
     {
-      "game_id": "2026_16_TEN_LV",
+      "game_id": "2026_16_LAC_MIA",
       "week": 16,
-      "kickoff": "2026-12-27T21:05:00+00:00",
-      "away": "Titans",
-      "home": "Raiders",
-      "pick": "LV",
-      "edge": 0.2,
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "away": "Chargers",
+      "home": "Dolphins",
+      "pick": "MIA",
+      "edge": 0.3,
+      "confidence": 0.04,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Chargers on 3 more days of rest"
+        }
+      ],
+      "pick_spread": 4.5,
+      "model_margin": -4.2,
+      "market_margin": -4.5,
+      "sigma": 9.3
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "week": 16,
+      "kickoff": "2026-12-26T21:30:00+00:00",
+      "away": "Bengals",
+      "home": "Colts",
+      "pick": "IND",
+      "edge": 0.3,
       "confidence": 0.03,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
       "current_week": true,
-      "drivers": [],
-      "pick_spread": -3.0,
-      "model_margin": 3.2,
-      "market_margin": 3.0,
-      "sigma": 9.3
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks Bengals #11, Colts #24"
+        }
+      ],
+      "pick_spread": 7.0,
+      "model_margin": -6.7,
+      "market_margin": -7.0,
+      "sigma": 9.4
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -1487,17 +1468,60 @@
       "away": "Cardinals",
       "home": "Saints",
       "pick": "NO",
-      "edge": 0.2,
-      "confidence": 0.02,
+      "edge": 0.3,
+      "confidence": 0.03,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
       "current_week": true,
       "drivers": [],
       "pick_spread": -6.0,
-      "model_margin": 6.2,
+      "model_margin": 6.3,
       "market_margin": 6.0,
       "sigma": 9.4
+    },
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "week": 16,
+      "kickoff": "2026-12-25T01:15:00+00:00",
+      "away": "Texans",
+      "home": "Eagles",
+      "pick": "PHI",
+      "edge": 0.3,
+      "confidence": 0.03,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "Model ranks Texans #12, Eagles #28"
+        }
+      ],
+      "pick_spread": 7.5,
+      "model_margin": -7.2,
+      "market_margin": -7.5,
+      "sigma": 9.4
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "week": 16,
+      "kickoff": "2026-12-27T21:05:00+00:00",
+      "away": "Titans",
+      "home": "Raiders",
+      "pick": "LV",
+      "edge": 0.3,
+      "confidence": 0.03,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [],
+      "pick_spread": -3.0,
+      "model_margin": 3.3,
+      "market_margin": 3.0,
+      "sigma": 9.3
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -1517,30 +1541,6 @@
       "model_margin": -3.2,
       "market_margin": -3.0,
       "sigma": 9.3
-    },
-    {
-      "game_id": "2026_16_HOU_PHI",
-      "week": 16,
-      "kickoff": "2026-12-25T01:15:00+00:00",
-      "away": "Texans",
-      "home": "Eagles",
-      "pick": "PHI",
-      "edge": 0.2,
-      "confidence": 0.02,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "Model ranks Texans #12, Eagles #28"
-        }
-      ],
-      "pick_spread": 7.0,
-      "model_margin": -6.8,
-      "market_margin": -7.0,
-      "sigma": 9.4
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -1574,7 +1574,7 @@
       "home": "Bears",
       "pick": "CHI",
       "edge": 0.1,
-      "confidence": 0.01,
+      "confidence": 0.02,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -3853,7 +3853,7 @@
   ],
   "record": {
     "settled": 109,
-    "pending": 9,
+    "pending": 10,
     "wins": 55,
     "losses": 50,
     "pushes": 4,
