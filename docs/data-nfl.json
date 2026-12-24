@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-24T19:35:47+00:00",
+  "generated_at": "2026-12-24T21:33:01+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 16,
@@ -1281,7 +1281,7 @@
       "away": "Jaguars",
       "home": "Cowboys",
       "pick": "JAX",
-      "edge": -1.3,
+      "edge": -1.4,
       "confidence": 0.14,
       "tier": "B",
       "top_pick": true,
@@ -1294,7 +1294,7 @@
         }
       ],
       "pick_spread": -3.5,
-      "model_margin": -4.8,
+      "model_margin": -4.9,
       "market_margin": -3.5,
       "sigma": 9.3
     },
@@ -1420,7 +1420,7 @@
       "away": "Chargers",
       "home": "Dolphins",
       "pick": "MIA",
-      "edge": 0.4,
+      "edge": 0.3,
       "confidence": 0.04,
       "tier": "E",
       "top_pick": false,
@@ -1433,7 +1433,7 @@
         }
       ],
       "pick_spread": 4.5,
-      "model_margin": -4.1,
+      "model_margin": -4.2,
       "market_margin": -4.5,
       "sigma": 9.3
     },
@@ -1460,6 +1460,30 @@
       "model_margin": 6.7,
       "market_margin": 7.0,
       "sigma": 9.3
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "week": 16,
+      "kickoff": "2026-12-25T18:00:00+00:00",
+      "away": "Packers",
+      "home": "Bears",
+      "pick": "CHI",
+      "edge": 0.3,
+      "confidence": 0.03,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rivalry",
+          "text": "Division game, historically closer"
+        }
+      ],
+      "pick_spread": -3.0,
+      "model_margin": 3.3,
+      "market_margin": 3.0,
+      "sigma": 9.2
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -1517,30 +1541,6 @@
       "model_margin": 6.7,
       "market_margin": 6.5,
       "sigma": 9.4
-    },
-    {
-      "game_id": "2026_16_GB_CHI",
-      "week": 16,
-      "kickoff": "2026-12-25T18:00:00+00:00",
-      "away": "Packers",
-      "home": "Bears",
-      "pick": "CHI",
-      "edge": 0.2,
-      "confidence": 0.02,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rivalry",
-          "text": "Division game, historically closer"
-        }
-      ],
-      "pick_spread": -3.5,
-      "model_margin": 3.7,
-      "market_margin": 3.5,
-      "sigma": 9.2
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -1622,7 +1622,7 @@
       "home": "Eagles",
       "pick": "PHI",
       "edge": 0.0,
-      "confidence": 0.01,
+      "confidence": 0.0,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1779,25 +1779,6 @@
       "indoor": false
     },
     {
-      "game_id": "2026_16_GB_CHI",
-      "week": 16,
-      "kickoff": "2026-12-25T18:00:00+00:00",
-      "away": "Packers",
-      "home": "Bears",
-      "pick": "Under",
-      "edge": -5.1,
-      "confidence": 0.43,
-      "tier": "A",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [],
-      "line": 48.5,
-      "model_total": 43.4,
-      "wind": null,
-      "indoor": false
-    },
-    {
       "game_id": "2026_16_NYG_DET",
       "week": 16,
       "kickoff": "2026-12-29T01:15:00+00:00",
@@ -1837,6 +1818,25 @@
       "drivers": [],
       "line": 50.5,
       "model_total": 46.1,
+      "wind": null,
+      "indoor": false
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "week": 16,
+      "kickoff": "2026-12-25T18:00:00+00:00",
+      "away": "Packers",
+      "home": "Bears",
+      "pick": "Under",
+      "edge": -4.0,
+      "confidence": 0.33,
+      "tier": "A",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [],
+      "line": 47.5,
+      "model_total": 43.5,
       "wind": null,
       "indoor": false
     },
@@ -4453,7 +4453,7 @@
       "n": 17,
       "pct": 47.1,
       "side": "underdog",
-      "corr": -0.0
+      "corr": 0.0
     },
     "total": {
       "n": 17,
