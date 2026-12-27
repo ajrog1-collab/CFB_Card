@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T20:54:55+00:00",
+  "generated_at": "2026-12-27T00:46:45+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 16,
   "assumed_price": -110.0,
   "state": {
-    "games_played": 923,
-    "in_season_weight": 0.674,
+    "games_played": 925,
+    "in_season_weight": 0.675,
     "home_field": 3.35,
     "uses_epa": true,
     "uses_turnovers": true,
@@ -28,107 +28,107 @@
     }
   },
   "debias": {
-    "intercept": 3.239,
+    "intercept": 3.237,
     "slope": 0.495,
     "active": true
   },
   "bias_check": {
     "edge_vs_line_corr": 0.0,
-    "pct_on_underdog": 53.3,
+    "pct_on_underdog": 53.4,
     "qualified_share": 24.9
   },
   "totals_bias_check": {
-    "pct_over": 49.8,
-    "edge_vs_line_corr": 0.0,
-    "qualified_share": 24.9
+    "pct_over": 49.9,
+    "edge_vs_line_corr": 0.001,
+    "qualified_share": 25.1
   },
   "board_balance": {
     "spread": {
-      "n": 21,
-      "pct": 66.7,
+      "n": 19,
+      "pct": 63.2,
       "side": "underdog",
-      "corr": -0.541,
+      "corr": -0.478,
       "debias": "history"
     },
     "total": {
-      "n": 21,
-      "pct": 76.2,
+      "n": 19,
+      "pct": 68.4,
       "side": "over",
-      "corr": -0.529,
+      "corr": -0.506,
       "debias": "history"
     }
   },
   "week_strength": [
     {
       "market": "spreads",
-      "top_n": 5,
+      "top_n": 4,
       "weak": 0,
       "top_edge": 10.0
     },
     {
       "market": "totals",
-      "top_n": 5,
+      "top_n": 4,
       "weak": 0,
       "top_edge": 16.2
     }
   ],
   "uncertainty": {
-    "abs_pred": -0.001,
-    "model_disagree": 0.026,
-    "missing_epa": 0.22,
-    "rivalry": -0.352,
-    "wx_unknown": -4.211,
-    "immaturity": 0.232,
-    "baseline": 11.86
+    "abs_pred": -0.003,
+    "model_disagree": 0.03,
+    "missing_epa": 0.202,
+    "rivalry": -0.334,
+    "wx_unknown": -3.922,
+    "immaturity": 0.239,
+    "baseline": 11.83
   },
   "confidence_tiers": [
     {
       "label": "bottom 20%",
       "bets": 1081,
-      "win_pct": 50.1,
+      "win_pct": 50.3,
       "se": 1.5,
-      "units": -46.73,
-      "roi_pct": -4.3,
+      "units": -42.91,
+      "roi_pct": -4.0,
       "avg_conf": 0.02,
       "avg_edge": 0.3
     },
     {
       "label": "20-35%",
       "bets": 811,
-      "win_pct": 50.5,
+      "win_pct": 48.9,
       "se": 1.8,
-      "units": -28.55,
-      "roi_pct": -3.5,
+      "units": -52.45,
+      "roi_pct": -6.5,
       "avg_conf": 0.07,
       "avg_edge": 0.8
     },
     {
       "label": "35-50%",
       "bets": 810,
-      "win_pct": 49.7,
+      "win_pct": 50.2,
       "se": 1.8,
-      "units": -40.0,
-      "roi_pct": -4.9,
+      "units": -33.27,
+      "roi_pct": -4.1,
       "avg_conf": 0.11,
       "avg_edge": 1.3
     },
     {
       "label": "50-70%",
       "bets": 1081,
-      "win_pct": 49.9,
+      "win_pct": 49.3,
       "se": 1.5,
-      "units": -50.91,
-      "roi_pct": -4.7,
+      "units": -61.45,
+      "roi_pct": -5.7,
       "avg_conf": 0.17,
       "avg_edge": 2.1
     },
     {
       "label": "top 30%",
       "bets": 1622,
-      "win_pct": 49.9,
+      "win_pct": 49.8,
       "se": 1.2,
-      "units": -75.73,
-      "roi_pct": -4.7,
+      "units": -77.55,
+      "roi_pct": -4.8,
       "avg_conf": 0.44,
       "avg_edge": 5.7
     }
@@ -136,15 +136,15 @@
   "tier_trend": {
     "A": [
       {
-        "bets": 57,
+        "bets": 56,
         "wins": 29,
-        "losses": 26,
+        "losses": 25,
         "pushes": 2,
-        "win_pct": 52.7,
-        "units": 0.36,
-        "roi_pct": 0.6,
-        "avg_conf": 0.85,
-        "avg_gap": 11.0,
+        "win_pct": 53.7,
+        "units": 1.36,
+        "roi_pct": 2.4,
+        "avg_conf": 0.86,
+        "avg_gap": 11.1,
         "season": 2019
       },
       {
@@ -172,27 +172,27 @@
         "season": 2022
       },
       {
-        "bets": 59,
+        "bets": 60,
         "wins": 25,
         "losses": 34,
-        "pushes": 0,
+        "pushes": 1,
         "win_pct": 42.4,
         "units": -11.27,
-        "roi_pct": -19.1,
-        "avg_conf": 0.85,
-        "avg_gap": 11.0,
+        "roi_pct": -18.8,
+        "avg_conf": 0.86,
+        "avg_gap": 11.1,
         "season": 2023
       },
       {
         "bets": 42,
-        "wins": 22,
-        "losses": 20,
+        "wins": 24,
+        "losses": 18,
         "pushes": 0,
-        "win_pct": 52.4,
-        "units": 0.0,
-        "roi_pct": 0.0,
+        "win_pct": 57.1,
+        "units": 3.82,
+        "roi_pct": 9.1,
         "avg_conf": 0.85,
-        "avg_gap": 11.2,
+        "avg_gap": 11.1,
         "season": 2024
       },
       {
@@ -203,20 +203,20 @@
         "win_pct": 64.7,
         "units": 8.0,
         "roi_pct": 23.5,
-        "avg_conf": 0.82,
+        "avg_conf": 0.83,
         "avg_gap": 10.8,
         "season": 2025
       }
     ],
     "B": [
       {
-        "bets": 51,
+        "bets": 52,
         "wins": 28,
-        "losses": 22,
+        "losses": 23,
         "pushes": 1,
-        "win_pct": 56.0,
-        "units": 3.45,
-        "roi_pct": 6.8,
+        "win_pct": 54.9,
+        "units": 2.45,
+        "roi_pct": 4.7,
         "avg_conf": 0.53,
         "avg_gap": 6.9,
         "season": 2019
@@ -234,49 +234,49 @@
         "season": 2021
       },
       {
-        "bets": 51,
-        "wins": 24,
+        "bets": 50,
+        "wins": 23,
         "losses": 27,
         "pushes": 0,
-        "win_pct": 47.1,
-        "units": -5.18,
-        "roi_pct": -10.2,
+        "win_pct": 46.0,
+        "units": -6.09,
+        "roi_pct": -12.2,
         "avg_conf": 0.56,
-        "avg_gap": 7.3,
+        "avg_gap": 7.4,
         "season": 2022
       },
       {
-        "bets": 49,
-        "wins": 28,
-        "losses": 20,
+        "bets": 50,
+        "wins": 27,
+        "losses": 22,
         "pushes": 1,
-        "win_pct": 58.3,
-        "units": 5.45,
-        "roi_pct": 11.1,
+        "win_pct": 55.1,
+        "units": 2.55,
+        "roi_pct": 5.1,
         "avg_conf": 0.54,
         "avg_gap": 7.0,
         "season": 2023
       },
       {
-        "bets": 44,
-        "wins": 24,
-        "losses": 20,
+        "bets": 45,
+        "wins": 21,
+        "losses": 24,
         "pushes": 0,
-        "win_pct": 54.5,
-        "units": 1.82,
-        "roi_pct": 4.1,
-        "avg_conf": 0.52,
+        "win_pct": 46.7,
+        "units": -4.91,
+        "roi_pct": -10.9,
+        "avg_conf": 0.53,
         "avg_gap": 6.8,
         "season": 2024
       },
       {
-        "bets": 48,
-        "wins": 26,
+        "bets": 49,
+        "wins": 27,
         "losses": 21,
         "pushes": 1,
-        "win_pct": 55.3,
-        "units": 2.64,
-        "roi_pct": 5.5,
+        "win_pct": 56.2,
+        "units": 3.55,
+        "roi_pct": 7.2,
         "avg_conf": 0.55,
         "avg_gap": 7.2,
         "season": 2025
@@ -284,223 +284,223 @@
     ],
     "C": [
       {
-        "bets": 41,
+        "bets": 39,
         "wins": 17,
-        "losses": 23,
+        "losses": 21,
         "pushes": 1,
-        "win_pct": 42.5,
-        "units": -7.55,
-        "roi_pct": -18.4,
+        "win_pct": 44.7,
+        "units": -5.55,
+        "roi_pct": -14.2,
         "avg_conf": 0.42,
         "avg_gap": 5.4,
         "season": 2019
       },
       {
-        "bets": 42,
+        "bets": 41,
         "wins": 18,
-        "losses": 23,
+        "losses": 22,
         "pushes": 1,
-        "win_pct": 43.9,
-        "units": -6.64,
-        "roi_pct": -15.8,
+        "win_pct": 45.0,
+        "units": -5.64,
+        "roi_pct": -13.7,
         "avg_conf": 0.44,
-        "avg_gap": 5.7,
+        "avg_gap": 5.8,
         "season": 2021
       },
       {
         "bets": 42,
-        "wins": 19,
+        "wins": 20,
         "losses": 22,
-        "pushes": 1,
-        "win_pct": 46.3,
-        "units": -4.73,
-        "roi_pct": -11.3,
-        "avg_conf": 0.41,
-        "avg_gap": 5.3,
+        "pushes": 0,
+        "win_pct": 47.6,
+        "units": -3.82,
+        "roi_pct": -9.1,
+        "avg_conf": 0.42,
+        "avg_gap": 5.4,
         "season": 2022
       },
       {
-        "bets": 55,
-        "wins": 25,
-        "losses": 28,
-        "pushes": 2,
-        "win_pct": 47.2,
-        "units": -5.27,
-        "roi_pct": -9.6,
-        "avg_conf": 0.41,
-        "avg_gap": 5.3,
+        "bets": 54,
+        "wins": 26,
+        "losses": 27,
+        "pushes": 1,
+        "win_pct": 49.1,
+        "units": -3.36,
+        "roi_pct": -6.2,
+        "avg_conf": 0.42,
+        "avg_gap": 5.4,
         "season": 2023
       },
       {
-        "bets": 45,
-        "wins": 23,
-        "losses": 22,
+        "bets": 46,
+        "wins": 26,
+        "losses": 20,
         "pushes": 0,
-        "win_pct": 51.1,
-        "units": -1.09,
-        "roi_pct": -2.4,
+        "win_pct": 56.5,
+        "units": 3.64,
+        "roi_pct": 7.9,
         "avg_conf": 0.42,
-        "avg_gap": 5.5,
+        "avg_gap": 5.4,
         "season": 2024
       },
       {
-        "bets": 45,
-        "wins": 23,
-        "losses": 22,
+        "bets": 46,
+        "wins": 20,
+        "losses": 26,
         "pushes": 0,
-        "win_pct": 51.1,
-        "units": -1.09,
-        "roi_pct": -2.4,
+        "win_pct": 43.5,
+        "units": -7.82,
+        "roi_pct": -17.0,
         "avg_conf": 0.42,
-        "avg_gap": 5.5,
+        "avg_gap": 5.4,
         "season": 2025
       }
     ],
     "D": [
       {
-        "bets": 34,
-        "wins": 16,
-        "losses": 18,
+        "bets": 35,
+        "wins": 15,
+        "losses": 20,
         "pushes": 0,
-        "win_pct": 47.1,
-        "units": -3.45,
-        "roi_pct": -10.2,
-        "avg_conf": 0.33,
-        "avg_gap": 4.3,
+        "win_pct": 42.9,
+        "units": -6.36,
+        "roi_pct": -18.2,
+        "avg_conf": 0.34,
+        "avg_gap": 4.4,
         "season": 2019
       },
       {
-        "bets": 40,
-        "wins": 21,
-        "losses": 18,
+        "bets": 44,
+        "wins": 23,
+        "losses": 20,
         "pushes": 1,
-        "win_pct": 53.8,
-        "units": 1.09,
-        "roi_pct": 2.7,
+        "win_pct": 53.5,
+        "units": 0.91,
+        "roi_pct": 2.1,
         "avg_conf": 0.34,
         "avg_gap": 4.4,
         "season": 2021
       },
       {
-        "bets": 53,
-        "wins": 26,
-        "losses": 27,
-        "pushes": 0,
-        "win_pct": 49.1,
-        "units": -3.36,
-        "roi_pct": -6.3,
-        "avg_conf": 0.33,
-        "avg_gap": 4.3,
+        "bets": 50,
+        "wins": 25,
+        "losses": 24,
+        "pushes": 1,
+        "win_pct": 51.0,
+        "units": -1.27,
+        "roi_pct": -2.5,
+        "avg_conf": 0.34,
+        "avg_gap": 4.4,
         "season": 2022
       },
       {
-        "bets": 44,
+        "bets": 41,
         "wins": 26,
-        "losses": 18,
-        "pushes": 0,
-        "win_pct": 59.1,
-        "units": 5.64,
-        "roi_pct": 12.8,
-        "avg_conf": 0.33,
-        "avg_gap": 4.3,
+        "losses": 14,
+        "pushes": 1,
+        "win_pct": 65.0,
+        "units": 9.64,
+        "roi_pct": 23.5,
+        "avg_conf": 0.32,
+        "avg_gap": 4.1,
         "season": 2023
       },
       {
-        "bets": 46,
-        "wins": 23,
-        "losses": 23,
-        "pushes": 0,
-        "win_pct": 50.0,
-        "units": -2.09,
-        "roi_pct": -4.5,
+        "bets": 50,
+        "wins": 25,
+        "losses": 24,
+        "pushes": 1,
+        "win_pct": 51.0,
+        "units": -1.27,
+        "roi_pct": -2.5,
         "avg_conf": 0.34,
         "avg_gap": 4.4,
         "season": 2024
       },
       {
-        "bets": 51,
-        "wins": 20,
-        "losses": 30,
+        "bets": 50,
+        "wins": 24,
+        "losses": 25,
         "pushes": 1,
-        "win_pct": 40.0,
-        "units": -11.82,
-        "roi_pct": -23.2,
-        "avg_conf": 0.33,
-        "avg_gap": 4.3,
+        "win_pct": 49.0,
+        "units": -3.18,
+        "roi_pct": -6.4,
+        "avg_conf": 0.34,
+        "avg_gap": 4.4,
         "season": 2025
       }
     ],
     "E": [
       {
-        "bets": 40,
-        "wins": 19,
+        "bets": 41,
+        "wins": 20,
         "losses": 21,
         "pushes": 0,
-        "win_pct": 47.5,
-        "units": -3.73,
-        "roi_pct": -9.3,
+        "win_pct": 48.8,
+        "units": -2.82,
+        "roi_pct": -6.9,
         "avg_conf": 0.27,
         "avg_gap": 3.4,
         "season": 2019
       },
       {
-        "bets": 47,
-        "wins": 22,
-        "losses": 24,
+        "bets": 44,
+        "wins": 20,
+        "losses": 23,
         "pushes": 1,
-        "win_pct": 47.8,
-        "units": -4.0,
-        "roi_pct": -8.5,
+        "win_pct": 46.5,
+        "units": -4.82,
+        "roi_pct": -11.0,
         "avg_conf": 0.27,
-        "avg_gap": 3.5,
+        "avg_gap": 3.4,
         "season": 2021
       },
       {
-        "bets": 41,
-        "wins": 18,
-        "losses": 23,
+        "bets": 45,
+        "wins": 19,
+        "losses": 26,
         "pushes": 0,
-        "win_pct": 43.9,
-        "units": -6.64,
-        "roi_pct": -16.2,
+        "win_pct": 42.2,
+        "units": -8.73,
+        "roi_pct": -19.4,
         "avg_conf": 0.27,
         "avg_gap": 3.4,
         "season": 2022
       },
       {
-        "bets": 39,
-        "wins": 18,
-        "losses": 20,
+        "bets": 44,
+        "wins": 19,
+        "losses": 24,
         "pushes": 1,
-        "win_pct": 47.4,
-        "units": -3.64,
-        "roi_pct": -9.3,
-        "avg_conf": 0.27,
-        "avg_gap": 3.5,
+        "win_pct": 44.2,
+        "units": -6.73,
+        "roi_pct": -15.3,
+        "avg_conf": 0.28,
+        "avg_gap": 3.6,
         "season": 2023
       },
       {
-        "bets": 55,
-        "wins": 25,
-        "losses": 30,
+        "bets": 50,
+        "wins": 23,
+        "losses": 27,
         "pushes": 0,
-        "win_pct": 45.5,
-        "units": -7.27,
-        "roi_pct": -13.2,
+        "win_pct": 46.0,
+        "units": -6.09,
+        "roi_pct": -12.2,
         "avg_conf": 0.27,
-        "avg_gap": 3.5,
+        "avg_gap": 3.4,
         "season": 2024
       },
       {
-        "bets": 47,
-        "wins": 26,
-        "losses": 21,
+        "bets": 46,
+        "wins": 22,
+        "losses": 24,
         "pushes": 0,
-        "win_pct": 55.3,
-        "units": 2.64,
-        "roi_pct": 5.6,
-        "avg_conf": 0.26,
-        "avg_gap": 3.4,
+        "win_pct": 47.8,
+        "units": -4.0,
+        "roi_pct": -8.7,
+        "avg_conf": 0.27,
+        "avg_gap": 3.5,
         "season": 2025
       }
     ],
@@ -542,39 +542,39 @@
         "season": 2022
       },
       {
-        "bets": 246,
-        "wins": 122,
-        "losses": 120,
-        "pushes": 4,
+        "bets": 249,
+        "wins": 123,
+        "losses": 121,
+        "pushes": 5,
         "win_pct": 50.4,
-        "units": -9.09,
+        "units": -9.18,
         "roi_pct": -3.7,
         "avg_conf": 0.51,
-        "avg_gap": 6.5,
+        "avg_gap": 6.6,
         "season": 2023
       },
       {
-        "bets": 232,
-        "wins": 117,
-        "losses": 115,
-        "pushes": 0,
-        "win_pct": 50.4,
-        "units": -8.64,
-        "roi_pct": -3.7,
+        "bets": 233,
+        "wins": 119,
+        "losses": 113,
+        "pushes": 1,
+        "win_pct": 51.3,
+        "units": -4.82,
+        "roi_pct": -2.1,
         "avg_conf": 0.47,
         "avg_gap": 6.1,
         "season": 2024
       },
       {
         "bets": 225,
-        "wins": 117,
-        "losses": 106,
+        "wins": 115,
+        "losses": 108,
         "pushes": 2,
-        "win_pct": 52.5,
-        "units": 0.36,
-        "roi_pct": 0.2,
+        "win_pct": 51.6,
+        "units": -3.45,
+        "roi_pct": -1.5,
         "avg_conf": 0.46,
-        "avg_gap": 5.9,
+        "avg_gap": 6.0,
         "season": 2025
       }
     ]
@@ -582,66 +582,66 @@
   "tier_summary": {
     "A": {
       "bets": 270,
+      "wins": 138,
+      "losses": 128,
+      "pushes": 4,
+      "win_pct": 51.9,
+      "units": -2.55,
+      "roi_pct": -0.9,
+      "avg_conf": 0.85,
+      "avg_gap": 11.0
+    },
+    "B": {
+      "bets": 270,
       "wins": 136,
       "losses": 131,
       "pushes": 3,
       "win_pct": 50.9,
       "units": -7.36,
       "roi_pct": -2.7,
-      "avg_conf": 0.85,
-      "avg_gap": 11.0
-    },
-    "B": {
-      "bets": 267,
-      "wins": 140,
-      "losses": 124,
-      "pushes": 3,
-      "win_pct": 53.0,
-      "units": 3.27,
-      "roi_pct": 1.2,
       "avg_conf": 0.55,
       "avg_gap": 7.1
     },
     "C": {
-      "bets": 270,
-      "wins": 125,
-      "losses": 140,
-      "pushes": 5,
-      "win_pct": 47.2,
-      "units": -26.36,
-      "roi_pct": -9.8,
+      "bets": 268,
+      "wins": 127,
+      "losses": 138,
+      "pushes": 3,
+      "win_pct": 47.9,
+      "units": -22.55,
+      "roi_pct": -8.4,
       "avg_conf": 0.42,
       "avg_gap": 5.5
     },
     "D": {
-      "bets": 268,
-      "wins": 132,
-      "losses": 134,
-      "pushes": 2,
-      "win_pct": 49.6,
-      "units": -14.0,
-      "roi_pct": -5.2,
+      "bets": 270,
+      "wins": 138,
+      "losses": 127,
+      "pushes": 5,
+      "win_pct": 52.1,
+      "units": -1.55,
+      "roi_pct": -0.6,
       "avg_conf": 0.34,
-      "avg_gap": 4.3
+      "avg_gap": 4.4
     },
     "E": {
-      "bets": 269,
-      "wins": 128,
-      "losses": 139,
+      "bets": 270,
+      "wins": 123,
+      "losses": 145,
       "pushes": 2,
-      "win_pct": 47.9,
-      "units": -22.64,
-      "roi_pct": -8.4,
+      "win_pct": 45.9,
+      "units": -33.18,
+      "roi_pct": -12.3,
       "avg_conf": 0.27,
-      "avg_gap": 3.4
+      "avg_gap": 3.5
     },
     "ALL": {
-      "bets": 1344,
-      "wins": 661,
-      "losses": 668,
-      "pushes": 15,
+      "bets": 1348,
+      "wins": 662,
+      "losses": 669,
+      "pushes": 17,
       "win_pct": 49.7,
-      "units": -67.09,
+      "units": -67.18,
       "roi_pct": -5.0,
       "avg_conf": 0.48,
       "avg_gap": 6.3
@@ -649,22 +649,22 @@
   },
   "tier_cuts": {
     "early": [
-      0.7173,
-      0.5205,
-      0.4099,
-      0.3085
+      0.7115,
+      0.523,
+      0.4113,
+      0.3052
     ],
     "late": [
-      0.4704,
-      0.37,
-      0.3107,
-      0.275
+      0.4779,
+      0.3711,
+      0.3148,
+      0.281
     ],
     "all": [
-      0.6441,
-      0.4623,
-      0.3622,
-      0.2893
+      0.6503,
+      0.4632,
+      0.3652,
+      0.2916
     ]
   },
   "tier_regime": "late",
@@ -672,52 +672,52 @@
     {
       "label": "bottom 20%",
       "bets": 187,
-      "win_pct": 55.9,
+      "win_pct": 55.1,
       "se": 3.6,
-      "units": 12.55,
-      "roi_pct": 6.7,
+      "units": 9.64,
+      "roi_pct": 5.2,
       "avg_conf": 0.02,
       "avg_edge": 0.3
     },
     {
       "label": "20-35%",
       "bets": 140,
-      "win_pct": 52.9,
+      "win_pct": 51.8,
       "se": 4.2,
-      "units": 1.27,
-      "roi_pct": 0.9,
+      "units": -1.55,
+      "roi_pct": -1.1,
       "avg_conf": 0.06,
       "avg_edge": 0.7
     },
     {
       "label": "35-50%",
       "bets": 140,
-      "win_pct": 51.8,
-      "se": 4.3,
-      "units": -1.45,
-      "roi_pct": -1.0,
+      "win_pct": 51.1,
+      "se": 4.2,
+      "units": -3.45,
+      "roi_pct": -2.5,
       "avg_conf": 0.1,
       "avg_edge": 1.2
     },
     {
       "label": "50-70%",
       "bets": 187,
-      "win_pct": 46.7,
+      "win_pct": 51.6,
       "se": 3.7,
-      "units": -19.82,
-      "roi_pct": -10.6,
+      "units": -2.55,
+      "roi_pct": -1.4,
       "avg_conf": 0.15,
       "avg_edge": 1.9
     },
     {
       "label": "top 30%",
       "bets": 280,
-      "win_pct": 54.7,
+      "win_pct": 52.3,
       "se": 3.0,
-      "units": 12.18,
-      "roi_pct": 4.4,
-      "avg_conf": 0.41,
-      "avg_edge": 5.3
+      "units": -0.18,
+      "roi_pct": -0.1,
+      "avg_conf": 0.42,
+      "avg_edge": 5.4
     }
   ],
   "top_pick_count": 5,
@@ -736,20 +736,20 @@
   "backtest": {
     "overall": {
       "games": 5405,
-      "model_mae": 12.51,
-      "market_mae": 12.12,
+      "model_mae": 12.5,
+      "market_mae": 12.11,
       "model_mae_raw": 14.13
     },
     "early": {
       "games": 1825,
       "model_mae": 13.04,
-      "market_mae": 12.15,
+      "market_mae": 12.16,
       "model_mae_raw": 15.3
     },
     "late": {
       "games": 3580,
-      "model_mae": 12.24,
-      "market_mae": 12.11,
+      "model_mae": 12.22,
+      "market_mae": 12.09,
       "model_mae_raw": 13.53
     },
     "situational": {
@@ -762,13 +762,13 @@
       }
     },
     "debias": {
-      "intercept": 3.239,
+      "intercept": 3.237,
       "slope": 0.495,
       "active": true
     },
     "bias_check": {
       "edge_vs_line_corr": 0.0,
-      "pct_on_underdog": 53.3,
+      "pct_on_underdog": 53.4,
       "qualified_share": 24.9
     },
     "by_season": [
@@ -796,7 +796,7 @@
         "units": -19.82,
         "roi_pct": -10.5,
         "model_mae": 12.98,
-        "market_mae": 12.6,
+        "market_mae": 12.59,
         "gap": 0.38,
         "gap_raw": 2.05
       },
@@ -816,80 +816,80 @@
       },
       {
         "season": 2023,
-        "bets": 246,
-        "wins": 122,
-        "losses": 120,
-        "pushes": 4,
+        "bets": 249,
+        "wins": 123,
+        "losses": 121,
+        "pushes": 5,
         "win_pct": 50.4,
-        "units": -9.09,
+        "units": -9.18,
         "roi_pct": -3.7,
-        "model_mae": 12.5,
-        "market_mae": 12.08,
-        "gap": 0.41,
-        "gap_raw": 1.57
+        "model_mae": 12.47,
+        "market_mae": 12.04,
+        "gap": 0.43,
+        "gap_raw": 1.61
       },
       {
         "season": 2024,
-        "bets": 232,
-        "wins": 117,
-        "losses": 115,
-        "pushes": 0,
-        "win_pct": 50.4,
-        "units": -8.64,
-        "roi_pct": -3.7,
-        "model_mae": 12.36,
-        "market_mae": 11.99,
-        "gap": 0.36,
-        "gap_raw": 2.2
+        "bets": 233,
+        "wins": 119,
+        "losses": 113,
+        "pushes": 1,
+        "win_pct": 51.3,
+        "units": -4.82,
+        "roi_pct": -2.1,
+        "model_mae": 12.34,
+        "market_mae": 11.93,
+        "gap": 0.4,
+        "gap_raw": 2.26
       },
       {
         "season": 2025,
         "bets": 225,
-        "wins": 117,
-        "losses": 106,
+        "wins": 115,
+        "losses": 108,
         "pushes": 2,
-        "win_pct": 52.5,
-        "units": 0.36,
-        "roi_pct": 0.2,
+        "win_pct": 51.6,
+        "units": -3.45,
+        "roi_pct": -1.5,
         "model_mae": 12.07,
-        "market_mae": 11.9,
-        "gap": 0.17,
-        "gap_raw": 2.37
+        "market_mae": 11.92,
+        "gap": 0.15,
+        "gap_raw": 2.35
       }
     ],
     "min_edge": 3.1,
     "tier_cuts": {
       "early": [
-        0.7173,
-        0.5205,
-        0.4099,
-        0.3085
+        0.7115,
+        0.523,
+        0.4113,
+        0.3052
       ],
       "late": [
-        0.4704,
-        0.37,
-        0.3107,
-        0.275
+        0.4779,
+        0.3711,
+        0.3148,
+        0.281
       ],
       "all": [
-        0.6441,
-        0.4623,
-        0.3622,
-        0.2893
+        0.6503,
+        0.4632,
+        0.3652,
+        0.2916
       ]
     },
     "tier_trend": {
       "A": [
         {
-          "bets": 57,
+          "bets": 56,
           "wins": 29,
-          "losses": 26,
+          "losses": 25,
           "pushes": 2,
-          "win_pct": 52.7,
-          "units": 0.36,
-          "roi_pct": 0.6,
-          "avg_conf": 0.85,
-          "avg_gap": 11.0,
+          "win_pct": 53.7,
+          "units": 1.36,
+          "roi_pct": 2.4,
+          "avg_conf": 0.86,
+          "avg_gap": 11.1,
           "season": 2019
         },
         {
@@ -917,27 +917,27 @@
           "season": 2022
         },
         {
-          "bets": 59,
+          "bets": 60,
           "wins": 25,
           "losses": 34,
-          "pushes": 0,
+          "pushes": 1,
           "win_pct": 42.4,
           "units": -11.27,
-          "roi_pct": -19.1,
-          "avg_conf": 0.85,
-          "avg_gap": 11.0,
+          "roi_pct": -18.8,
+          "avg_conf": 0.86,
+          "avg_gap": 11.1,
           "season": 2023
         },
         {
           "bets": 42,
-          "wins": 22,
-          "losses": 20,
+          "wins": 24,
+          "losses": 18,
           "pushes": 0,
-          "win_pct": 52.4,
-          "units": 0.0,
-          "roi_pct": 0.0,
+          "win_pct": 57.1,
+          "units": 3.82,
+          "roi_pct": 9.1,
           "avg_conf": 0.85,
-          "avg_gap": 11.2,
+          "avg_gap": 11.1,
           "season": 2024
         },
         {
@@ -948,20 +948,20 @@
           "win_pct": 64.7,
           "units": 8.0,
           "roi_pct": 23.5,
-          "avg_conf": 0.82,
+          "avg_conf": 0.83,
           "avg_gap": 10.8,
           "season": 2025
         }
       ],
       "B": [
         {
-          "bets": 51,
+          "bets": 52,
           "wins": 28,
-          "losses": 22,
+          "losses": 23,
           "pushes": 1,
-          "win_pct": 56.0,
-          "units": 3.45,
-          "roi_pct": 6.8,
+          "win_pct": 54.9,
+          "units": 2.45,
+          "roi_pct": 4.7,
           "avg_conf": 0.53,
           "avg_gap": 6.9,
           "season": 2019
@@ -979,49 +979,49 @@
           "season": 2021
         },
         {
-          "bets": 51,
-          "wins": 24,
+          "bets": 50,
+          "wins": 23,
           "losses": 27,
           "pushes": 0,
-          "win_pct": 47.1,
-          "units": -5.18,
-          "roi_pct": -10.2,
+          "win_pct": 46.0,
+          "units": -6.09,
+          "roi_pct": -12.2,
           "avg_conf": 0.56,
-          "avg_gap": 7.3,
+          "avg_gap": 7.4,
           "season": 2022
         },
         {
-          "bets": 49,
-          "wins": 28,
-          "losses": 20,
+          "bets": 50,
+          "wins": 27,
+          "losses": 22,
           "pushes": 1,
-          "win_pct": 58.3,
-          "units": 5.45,
-          "roi_pct": 11.1,
+          "win_pct": 55.1,
+          "units": 2.55,
+          "roi_pct": 5.1,
           "avg_conf": 0.54,
           "avg_gap": 7.0,
           "season": 2023
         },
         {
-          "bets": 44,
-          "wins": 24,
-          "losses": 20,
+          "bets": 45,
+          "wins": 21,
+          "losses": 24,
           "pushes": 0,
-          "win_pct": 54.5,
-          "units": 1.82,
-          "roi_pct": 4.1,
-          "avg_conf": 0.52,
+          "win_pct": 46.7,
+          "units": -4.91,
+          "roi_pct": -10.9,
+          "avg_conf": 0.53,
           "avg_gap": 6.8,
           "season": 2024
         },
         {
-          "bets": 48,
-          "wins": 26,
+          "bets": 49,
+          "wins": 27,
           "losses": 21,
           "pushes": 1,
-          "win_pct": 55.3,
-          "units": 2.64,
-          "roi_pct": 5.5,
+          "win_pct": 56.2,
+          "units": 3.55,
+          "roi_pct": 7.2,
           "avg_conf": 0.55,
           "avg_gap": 7.2,
           "season": 2025
@@ -1029,223 +1029,223 @@
       ],
       "C": [
         {
-          "bets": 41,
+          "bets": 39,
           "wins": 17,
-          "losses": 23,
+          "losses": 21,
           "pushes": 1,
-          "win_pct": 42.5,
-          "units": -7.55,
-          "roi_pct": -18.4,
+          "win_pct": 44.7,
+          "units": -5.55,
+          "roi_pct": -14.2,
           "avg_conf": 0.42,
           "avg_gap": 5.4,
           "season": 2019
         },
         {
-          "bets": 42,
+          "bets": 41,
           "wins": 18,
-          "losses": 23,
+          "losses": 22,
           "pushes": 1,
-          "win_pct": 43.9,
-          "units": -6.64,
-          "roi_pct": -15.8,
+          "win_pct": 45.0,
+          "units": -5.64,
+          "roi_pct": -13.7,
           "avg_conf": 0.44,
-          "avg_gap": 5.7,
+          "avg_gap": 5.8,
           "season": 2021
         },
         {
           "bets": 42,
-          "wins": 19,
+          "wins": 20,
           "losses": 22,
-          "pushes": 1,
-          "win_pct": 46.3,
-          "units": -4.73,
-          "roi_pct": -11.3,
-          "avg_conf": 0.41,
-          "avg_gap": 5.3,
+          "pushes": 0,
+          "win_pct": 47.6,
+          "units": -3.82,
+          "roi_pct": -9.1,
+          "avg_conf": 0.42,
+          "avg_gap": 5.4,
           "season": 2022
         },
         {
-          "bets": 55,
-          "wins": 25,
-          "losses": 28,
-          "pushes": 2,
-          "win_pct": 47.2,
-          "units": -5.27,
-          "roi_pct": -9.6,
-          "avg_conf": 0.41,
-          "avg_gap": 5.3,
+          "bets": 54,
+          "wins": 26,
+          "losses": 27,
+          "pushes": 1,
+          "win_pct": 49.1,
+          "units": -3.36,
+          "roi_pct": -6.2,
+          "avg_conf": 0.42,
+          "avg_gap": 5.4,
           "season": 2023
         },
         {
-          "bets": 45,
-          "wins": 23,
-          "losses": 22,
+          "bets": 46,
+          "wins": 26,
+          "losses": 20,
           "pushes": 0,
-          "win_pct": 51.1,
-          "units": -1.09,
-          "roi_pct": -2.4,
+          "win_pct": 56.5,
+          "units": 3.64,
+          "roi_pct": 7.9,
           "avg_conf": 0.42,
-          "avg_gap": 5.5,
+          "avg_gap": 5.4,
           "season": 2024
         },
         {
-          "bets": 45,
-          "wins": 23,
-          "losses": 22,
+          "bets": 46,
+          "wins": 20,
+          "losses": 26,
           "pushes": 0,
-          "win_pct": 51.1,
-          "units": -1.09,
-          "roi_pct": -2.4,
+          "win_pct": 43.5,
+          "units": -7.82,
+          "roi_pct": -17.0,
           "avg_conf": 0.42,
-          "avg_gap": 5.5,
+          "avg_gap": 5.4,
           "season": 2025
         }
       ],
       "D": [
         {
-          "bets": 34,
-          "wins": 16,
-          "losses": 18,
+          "bets": 35,
+          "wins": 15,
+          "losses": 20,
           "pushes": 0,
-          "win_pct": 47.1,
-          "units": -3.45,
-          "roi_pct": -10.2,
-          "avg_conf": 0.33,
-          "avg_gap": 4.3,
+          "win_pct": 42.9,
+          "units": -6.36,
+          "roi_pct": -18.2,
+          "avg_conf": 0.34,
+          "avg_gap": 4.4,
           "season": 2019
         },
         {
-          "bets": 40,
-          "wins": 21,
-          "losses": 18,
+          "bets": 44,
+          "wins": 23,
+          "losses": 20,
           "pushes": 1,
-          "win_pct": 53.8,
-          "units": 1.09,
-          "roi_pct": 2.7,
+          "win_pct": 53.5,
+          "units": 0.91,
+          "roi_pct": 2.1,
           "avg_conf": 0.34,
           "avg_gap": 4.4,
           "season": 2021
         },
         {
-          "bets": 53,
-          "wins": 26,
-          "losses": 27,
-          "pushes": 0,
-          "win_pct": 49.1,
-          "units": -3.36,
-          "roi_pct": -6.3,
-          "avg_conf": 0.33,
-          "avg_gap": 4.3,
+          "bets": 50,
+          "wins": 25,
+          "losses": 24,
+          "pushes": 1,
+          "win_pct": 51.0,
+          "units": -1.27,
+          "roi_pct": -2.5,
+          "avg_conf": 0.34,
+          "avg_gap": 4.4,
           "season": 2022
         },
         {
-          "bets": 44,
+          "bets": 41,
           "wins": 26,
-          "losses": 18,
-          "pushes": 0,
-          "win_pct": 59.1,
-          "units": 5.64,
-          "roi_pct": 12.8,
-          "avg_conf": 0.33,
-          "avg_gap": 4.3,
+          "losses": 14,
+          "pushes": 1,
+          "win_pct": 65.0,
+          "units": 9.64,
+          "roi_pct": 23.5,
+          "avg_conf": 0.32,
+          "avg_gap": 4.1,
           "season": 2023
         },
         {
-          "bets": 46,
-          "wins": 23,
-          "losses": 23,
-          "pushes": 0,
-          "win_pct": 50.0,
-          "units": -2.09,
-          "roi_pct": -4.5,
+          "bets": 50,
+          "wins": 25,
+          "losses": 24,
+          "pushes": 1,
+          "win_pct": 51.0,
+          "units": -1.27,
+          "roi_pct": -2.5,
           "avg_conf": 0.34,
           "avg_gap": 4.4,
           "season": 2024
         },
         {
-          "bets": 51,
-          "wins": 20,
-          "losses": 30,
+          "bets": 50,
+          "wins": 24,
+          "losses": 25,
           "pushes": 1,
-          "win_pct": 40.0,
-          "units": -11.82,
-          "roi_pct": -23.2,
-          "avg_conf": 0.33,
-          "avg_gap": 4.3,
+          "win_pct": 49.0,
+          "units": -3.18,
+          "roi_pct": -6.4,
+          "avg_conf": 0.34,
+          "avg_gap": 4.4,
           "season": 2025
         }
       ],
       "E": [
         {
-          "bets": 40,
-          "wins": 19,
+          "bets": 41,
+          "wins": 20,
           "losses": 21,
           "pushes": 0,
-          "win_pct": 47.5,
-          "units": -3.73,
-          "roi_pct": -9.3,
+          "win_pct": 48.8,
+          "units": -2.82,
+          "roi_pct": -6.9,
           "avg_conf": 0.27,
           "avg_gap": 3.4,
           "season": 2019
         },
         {
-          "bets": 47,
-          "wins": 22,
-          "losses": 24,
+          "bets": 44,
+          "wins": 20,
+          "losses": 23,
           "pushes": 1,
-          "win_pct": 47.8,
-          "units": -4.0,
-          "roi_pct": -8.5,
+          "win_pct": 46.5,
+          "units": -4.82,
+          "roi_pct": -11.0,
           "avg_conf": 0.27,
-          "avg_gap": 3.5,
+          "avg_gap": 3.4,
           "season": 2021
         },
         {
-          "bets": 41,
-          "wins": 18,
-          "losses": 23,
+          "bets": 45,
+          "wins": 19,
+          "losses": 26,
           "pushes": 0,
-          "win_pct": 43.9,
-          "units": -6.64,
-          "roi_pct": -16.2,
+          "win_pct": 42.2,
+          "units": -8.73,
+          "roi_pct": -19.4,
           "avg_conf": 0.27,
           "avg_gap": 3.4,
           "season": 2022
         },
         {
-          "bets": 39,
-          "wins": 18,
-          "losses": 20,
+          "bets": 44,
+          "wins": 19,
+          "losses": 24,
           "pushes": 1,
-          "win_pct": 47.4,
-          "units": -3.64,
-          "roi_pct": -9.3,
-          "avg_conf": 0.27,
-          "avg_gap": 3.5,
+          "win_pct": 44.2,
+          "units": -6.73,
+          "roi_pct": -15.3,
+          "avg_conf": 0.28,
+          "avg_gap": 3.6,
           "season": 2023
         },
         {
-          "bets": 55,
-          "wins": 25,
-          "losses": 30,
+          "bets": 50,
+          "wins": 23,
+          "losses": 27,
           "pushes": 0,
-          "win_pct": 45.5,
-          "units": -7.27,
-          "roi_pct": -13.2,
+          "win_pct": 46.0,
+          "units": -6.09,
+          "roi_pct": -12.2,
           "avg_conf": 0.27,
-          "avg_gap": 3.5,
+          "avg_gap": 3.4,
           "season": 2024
         },
         {
-          "bets": 47,
-          "wins": 26,
-          "losses": 21,
+          "bets": 46,
+          "wins": 22,
+          "losses": 24,
           "pushes": 0,
-          "win_pct": 55.3,
-          "units": 2.64,
-          "roi_pct": 5.6,
-          "avg_conf": 0.26,
-          "avg_gap": 3.4,
+          "win_pct": 47.8,
+          "units": -4.0,
+          "roi_pct": -8.7,
+          "avg_conf": 0.27,
+          "avg_gap": 3.5,
           "season": 2025
         }
       ],
@@ -1287,39 +1287,39 @@
           "season": 2022
         },
         {
-          "bets": 246,
-          "wins": 122,
-          "losses": 120,
-          "pushes": 4,
+          "bets": 249,
+          "wins": 123,
+          "losses": 121,
+          "pushes": 5,
           "win_pct": 50.4,
-          "units": -9.09,
+          "units": -9.18,
           "roi_pct": -3.7,
           "avg_conf": 0.51,
-          "avg_gap": 6.5,
+          "avg_gap": 6.6,
           "season": 2023
         },
         {
-          "bets": 232,
-          "wins": 117,
-          "losses": 115,
-          "pushes": 0,
-          "win_pct": 50.4,
-          "units": -8.64,
-          "roi_pct": -3.7,
+          "bets": 233,
+          "wins": 119,
+          "losses": 113,
+          "pushes": 1,
+          "win_pct": 51.3,
+          "units": -4.82,
+          "roi_pct": -2.1,
           "avg_conf": 0.47,
           "avg_gap": 6.1,
           "season": 2024
         },
         {
           "bets": 225,
-          "wins": 117,
-          "losses": 106,
+          "wins": 115,
+          "losses": 108,
           "pushes": 2,
-          "win_pct": 52.5,
-          "units": 0.36,
-          "roi_pct": 0.2,
+          "win_pct": 51.6,
+          "units": -3.45,
+          "roi_pct": -1.5,
           "avg_conf": 0.46,
-          "avg_gap": 5.9,
+          "avg_gap": 6.0,
           "season": 2025
         }
       ]
@@ -1327,128 +1327,128 @@
     "tier_summary": {
       "A": {
         "bets": 270,
+        "wins": 138,
+        "losses": 128,
+        "pushes": 4,
+        "win_pct": 51.9,
+        "units": -2.55,
+        "roi_pct": -0.9,
+        "avg_conf": 0.85,
+        "avg_gap": 11.0
+      },
+      "B": {
+        "bets": 270,
         "wins": 136,
         "losses": 131,
         "pushes": 3,
         "win_pct": 50.9,
         "units": -7.36,
         "roi_pct": -2.7,
-        "avg_conf": 0.85,
-        "avg_gap": 11.0
-      },
-      "B": {
-        "bets": 267,
-        "wins": 140,
-        "losses": 124,
-        "pushes": 3,
-        "win_pct": 53.0,
-        "units": 3.27,
-        "roi_pct": 1.2,
         "avg_conf": 0.55,
         "avg_gap": 7.1
       },
       "C": {
-        "bets": 270,
-        "wins": 125,
-        "losses": 140,
-        "pushes": 5,
-        "win_pct": 47.2,
-        "units": -26.36,
-        "roi_pct": -9.8,
+        "bets": 268,
+        "wins": 127,
+        "losses": 138,
+        "pushes": 3,
+        "win_pct": 47.9,
+        "units": -22.55,
+        "roi_pct": -8.4,
         "avg_conf": 0.42,
         "avg_gap": 5.5
       },
       "D": {
-        "bets": 268,
-        "wins": 132,
-        "losses": 134,
-        "pushes": 2,
-        "win_pct": 49.6,
-        "units": -14.0,
-        "roi_pct": -5.2,
+        "bets": 270,
+        "wins": 138,
+        "losses": 127,
+        "pushes": 5,
+        "win_pct": 52.1,
+        "units": -1.55,
+        "roi_pct": -0.6,
         "avg_conf": 0.34,
-        "avg_gap": 4.3
+        "avg_gap": 4.4
       },
       "E": {
-        "bets": 269,
-        "wins": 128,
-        "losses": 139,
+        "bets": 270,
+        "wins": 123,
+        "losses": 145,
         "pushes": 2,
-        "win_pct": 47.9,
-        "units": -22.64,
-        "roi_pct": -8.4,
+        "win_pct": 45.9,
+        "units": -33.18,
+        "roi_pct": -12.3,
         "avg_conf": 0.27,
-        "avg_gap": 3.4
+        "avg_gap": 3.5
       },
       "ALL": {
-        "bets": 1344,
-        "wins": 661,
-        "losses": 668,
-        "pushes": 15,
+        "bets": 1348,
+        "wins": 662,
+        "losses": 669,
+        "pushes": 17,
         "win_pct": 49.7,
-        "units": -67.09,
+        "units": -67.18,
         "roi_pct": -5.0,
         "avg_conf": 0.48,
         "avg_gap": 6.3
       }
     },
     "uncertainty": {
-      "abs_pred": -0.001,
-      "model_disagree": 0.026,
-      "missing_epa": 0.22,
-      "rivalry": -0.352,
-      "wx_unknown": -4.211,
-      "immaturity": 0.232,
-      "baseline": 11.86
+      "abs_pred": -0.003,
+      "model_disagree": 0.03,
+      "missing_epa": 0.202,
+      "rivalry": -0.334,
+      "wx_unknown": -3.922,
+      "immaturity": 0.239,
+      "baseline": 11.83
     },
     "confidence_tiers": [
       {
         "label": "bottom 20%",
         "bets": 1081,
-        "win_pct": 50.1,
+        "win_pct": 50.3,
         "se": 1.5,
-        "units": -46.73,
-        "roi_pct": -4.3,
+        "units": -42.91,
+        "roi_pct": -4.0,
         "avg_conf": 0.02,
         "avg_edge": 0.3
       },
       {
         "label": "20-35%",
         "bets": 811,
-        "win_pct": 50.5,
+        "win_pct": 48.9,
         "se": 1.8,
-        "units": -28.55,
-        "roi_pct": -3.5,
+        "units": -52.45,
+        "roi_pct": -6.5,
         "avg_conf": 0.07,
         "avg_edge": 0.8
       },
       {
         "label": "35-50%",
         "bets": 810,
-        "win_pct": 49.7,
+        "win_pct": 50.2,
         "se": 1.8,
-        "units": -40.0,
-        "roi_pct": -4.9,
+        "units": -33.27,
+        "roi_pct": -4.1,
         "avg_conf": 0.11,
         "avg_edge": 1.3
       },
       {
         "label": "50-70%",
         "bets": 1081,
-        "win_pct": 49.9,
+        "win_pct": 49.3,
         "se": 1.5,
-        "units": -50.91,
-        "roi_pct": -4.7,
+        "units": -61.45,
+        "roi_pct": -5.7,
         "avg_conf": 0.17,
         "avg_edge": 2.1
       },
       {
         "label": "top 30%",
         "bets": 1622,
-        "win_pct": 49.9,
+        "win_pct": 49.8,
         "se": 1.2,
-        "units": -75.73,
-        "roi_pct": -4.7,
+        "units": -77.55,
+        "roi_pct": -4.8,
         "avg_conf": 0.44,
         "avg_edge": 5.7
       }
@@ -1457,62 +1457,62 @@
       {
         "label": "bottom 20%",
         "bets": 187,
-        "win_pct": 55.9,
+        "win_pct": 55.1,
         "se": 3.6,
-        "units": 12.55,
-        "roi_pct": 6.7,
+        "units": 9.64,
+        "roi_pct": 5.2,
         "avg_conf": 0.02,
         "avg_edge": 0.3
       },
       {
         "label": "20-35%",
         "bets": 140,
-        "win_pct": 52.9,
+        "win_pct": 51.8,
         "se": 4.2,
-        "units": 1.27,
-        "roi_pct": 0.9,
+        "units": -1.55,
+        "roi_pct": -1.1,
         "avg_conf": 0.06,
         "avg_edge": 0.7
       },
       {
         "label": "35-50%",
         "bets": 140,
-        "win_pct": 51.8,
-        "se": 4.3,
-        "units": -1.45,
-        "roi_pct": -1.0,
+        "win_pct": 51.1,
+        "se": 4.2,
+        "units": -3.45,
+        "roi_pct": -2.5,
         "avg_conf": 0.1,
         "avg_edge": 1.2
       },
       {
         "label": "50-70%",
         "bets": 187,
-        "win_pct": 46.7,
+        "win_pct": 51.6,
         "se": 3.7,
-        "units": -19.82,
-        "roi_pct": -10.6,
+        "units": -2.55,
+        "roi_pct": -1.4,
         "avg_conf": 0.15,
         "avg_edge": 1.9
       },
       {
         "label": "top 30%",
         "bets": 280,
-        "win_pct": 54.7,
+        "win_pct": 52.3,
         "se": 3.0,
-        "units": 12.18,
-        "roi_pct": 4.4,
-        "avg_conf": 0.41,
-        "avg_edge": 5.3
+        "units": -0.18,
+        "roi_pct": -0.1,
+        "avg_conf": 0.42,
+        "avg_edge": 5.4
       }
     ],
     "conf_weights": [
-      -0.0014895110661314213,
-      0.026353581598246745,
-      0.22009504806676197,
-      -0.3519219119513352,
-      -4.210732250079821,
-      0.23204772018125377,
-      11.861644082486508
+      -0.0027745666369570396,
+      0.030064770069105462,
+      0.20169479634086976,
+      -0.3338988338738144,
+      -3.9222707415890934,
+      0.23903155385118627,
+      11.82988460800425
     ],
     "conf_names": [
       "abs_pred",
@@ -1522,135 +1522,135 @@
       "wx_unknown",
       "immaturity"
     ],
-    "conf_mae": 12.51,
+    "conf_mae": 12.5,
     "tiers": [
       {
         "label": "3-5",
-        "bets": 662,
-        "wins": 325,
-        "losses": 332,
-        "pushes": 5,
+        "bets": 668,
+        "wins": 326,
+        "losses": 333,
+        "pushes": 9,
         "win_pct": 49.5,
-        "se": 2.0,
-        "units": -36.55,
+        "se": 1.9,
+        "units": -36.64,
         "roi_pct": -5.5,
         "pred_edge": 3.8,
-        "realized_edge": 0.5,
-        "calibration": 0.12
+        "realized_edge": 0.6,
+        "calibration": 0.15
       },
       {
         "label": "5-7",
-        "bets": 343,
-        "wins": 168,
-        "losses": 168,
-        "pushes": 7,
-        "win_pct": 50.0,
-        "se": 2.7,
-        "units": -15.27,
-        "roi_pct": -4.5,
+        "bets": 335,
+        "wins": 165,
+        "losses": 164,
+        "pushes": 6,
+        "win_pct": 50.2,
+        "se": 2.8,
+        "units": -14.0,
+        "roi_pct": -4.2,
         "pred_edge": 5.9,
-        "realized_edge": 0.1,
-        "calibration": 0.01
+        "realized_edge": -0.0,
+        "calibration": -0.01
       },
       {
         "label": "7-10",
-        "bets": 226,
+        "bets": 230,
         "wins": 119,
-        "losses": 106,
+        "losses": 110,
         "pushes": 1,
-        "win_pct": 52.9,
+        "win_pct": 52.0,
         "se": 3.3,
-        "units": 2.18,
-        "roi_pct": 1.0,
+        "units": -1.82,
+        "roi_pct": -0.8,
         "pred_edge": 8.4,
         "realized_edge": 1.5,
         "calibration": 0.18
       },
       {
         "label": "10-15",
-        "bets": 134,
-        "wins": 60,
+        "bets": 137,
+        "wins": 62,
         "losses": 72,
-        "pushes": 2,
-        "win_pct": 45.5,
+        "pushes": 3,
+        "win_pct": 46.3,
         "se": 4.3,
-        "units": -17.45,
-        "roi_pct": -13.0,
+        "units": -15.64,
+        "roi_pct": -11.4,
         "pred_edge": 11.8,
-        "realized_edge": -1.6,
-        "calibration": -0.13
+        "realized_edge": -1.1,
+        "calibration": -0.1
       },
       {
         "label": "15+",
-        "bets": 33,
-        "wins": 16,
+        "bets": 32,
+        "wins": 15,
         "losses": 16,
         "pushes": 1,
-        "win_pct": 50.0,
-        "se": 8.8,
-        "units": -1.45,
-        "roi_pct": -4.4,
-        "pred_edge": 17.4,
-        "realized_edge": 0.2,
-        "calibration": 0.01
+        "win_pct": 48.4,
+        "se": 9.0,
+        "units": -2.36,
+        "roi_pct": -7.4,
+        "pred_edge": 17.5,
+        "realized_edge": -0.3,
+        "calibration": -0.02
       }
     ],
     "tiers_holdout": [
       {
         "label": "3-5",
-        "bets": 118,
-        "wins": 57,
-        "losses": 61,
-        "pushes": 0,
-        "win_pct": 48.3,
+        "bets": 119,
+        "wins": 56,
+        "losses": 62,
+        "pushes": 1,
+        "win_pct": 47.5,
         "se": 4.6,
-        "units": -9.18,
-        "roi_pct": -7.8,
-        "pred_edge": 3.8,
-        "realized_edge": 0.3,
-        "calibration": 0.08
+        "units": -11.09,
+        "roi_pct": -9.3,
+        "pred_edge": 3.9,
+        "realized_edge": -0.1,
+        "calibration": -0.03
       },
       {
         "label": "5-7",
         "bets": 52,
-        "wins": 26,
-        "losses": 24,
+        "wins": 24,
+        "losses": 26,
         "pushes": 2,
-        "win_pct": 52.0,
+        "win_pct": 48.0,
         "se": 7.1,
-        "units": -0.36,
-        "roi_pct": -0.7,
+        "units": -4.18,
+        "roi_pct": -8.0,
         "pred_edge": 5.9,
-        "realized_edge": 1.2,
-        "calibration": 0.21
+        "realized_edge": 0.6,
+        "calibration": 0.1
       },
       {
         "label": "7-10",
-        "bets": 37,
+        "bets": 39,
         "wins": 23,
-        "losses": 14,
+        "losses": 16,
         "pushes": 0,
-        "win_pct": 62.2,
-        "se": 8.0,
-        "units": 6.91,
-        "roi_pct": 18.7,
-        "pred_edge": 8.2,
-        "realized_edge": 2.1,
-        "calibration": 0.26
+        "win_pct": 59.0,
+        "se": 7.9,
+        "units": 4.91,
+        "roi_pct": 12.6,
+        "pred_edge": 8.3,
+        "realized_edge": 2.2,
+        "calibration": 0.27
       },
       {
         "label": "10-15",
-        "bets": 24,
+        "bets": 23,
         "wins": 15,
-        "losses": 9,
+        "losses": 8,
         "pushes": 0,
-        "win_pct": 62.5,
+        "win_pct": 65.2,
         "se": 9.9,
-        "units": 4.64,
-        "roi_pct": 19.3,
+        "units": 5.64,
+        "roi_pct": 24.5,
         "pred_edge": 11.7,
-        "realized_edge": 1.1,
-        "calibration": 0.09
+        "realized_edge": 2.0,
+        "calibration": 0.17
       }
     ],
     "tuning": {
@@ -1661,59 +1661,59 @@
         2023,
         2024
       ],
-      "win_pct": 49.1,
-      "bets": 1152,
+      "win_pct": 49.3,
+      "bets": 1151,
       "games": 4471,
-      "model_mae": 12.6,
-      "market_mae": 12.17,
+      "model_mae": 12.59,
+      "market_mae": 12.15,
       "model_mae_raw": 14.1
     },
     "holdout": {
       "season": 2025,
-      "win_pct": 53.0,
-      "bets": 230,
+      "win_pct": 51.5,
+      "bets": 231,
       "games": 934,
       "model_mae": 12.07,
-      "market_mae": 11.9,
+      "market_mae": 11.92,
       "model_mae_raw": 14.27
     },
     "qualified_win_pct": 49.7,
-    "qualified_bets": 1329,
+    "qualified_bets": 1331,
     "thresholds": [
       {
         "edge": 0,
-        "bets": 5322,
-        "win_pct": 50.0
+        "bets": 5321,
+        "win_pct": 49.7
       },
       {
         "edge": 2,
-        "bets": 2178,
-        "win_pct": 50.8
+        "bets": 2173,
+        "win_pct": 50.5
       },
       {
         "edge": 3,
         "bets": 1382,
-        "win_pct": 49.8
+        "win_pct": 49.7
       },
       {
         "edge": 4,
-        "bets": 953,
-        "win_pct": 50.1
+        "bets": 952,
+        "win_pct": 50.0
       },
       {
         "edge": 6,
-        "bets": 528,
-        "win_pct": 50.4
+        "bets": 535,
+        "win_pct": 49.7
       },
       {
         "edge": 8,
-        "bets": 299,
-        "win_pct": 50.5
+        "bets": 307,
+        "win_pct": 50.8
       },
       {
         "edge": 10,
-        "bets": 164,
-        "win_pct": 46.3
+        "bets": 165,
+        "win_pct": 46.7
       }
     ],
     "seasons": [
@@ -1765,14 +1765,6 @@
       "alt": "#002e5d",
       "logo": "https://cdn.collegefootballdata.com/logos/500/252.png",
       "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/252.png"
-    },
-    "Central Michigan": {
-      "abbr": "CMU",
-      "conf": "Mid-American",
-      "color": "#6a0032",
-      "alt": "#ffc82e",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/2117.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/2117.png"
     },
     "Clemson": {
       "abbr": "CLEM",
@@ -1870,14 +1862,6 @@
       "logo": "https://cdn.collegefootballdata.com/logos/500/99.png",
       "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/99.png"
     },
-    "Marshall": {
-      "abbr": "MRSH",
-      "conf": "Sun Belt",
-      "color": "#00b140",
-      "alt": "#000000",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/276.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/276.png"
-    },
     "Memphis": {
       "abbr": "MEM",
       "conf": "American Athletic",
@@ -1893,14 +1877,6 @@
       "alt": "#005030",
       "logo": "https://cdn.collegefootballdata.com/logos/500/2390.png",
       "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/2390.png"
-    },
-    "Minnesota": {
-      "abbr": "MINN",
-      "conf": "Big Ten",
-      "color": "#7a0019",
-      "alt": "#ffcc33",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/135.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/135.png"
     },
     "Missouri": {
       "abbr": "MIZ",
@@ -2006,14 +1982,6 @@
       "logo": "https://cdn.collegefootballdata.com/logos/500/251.png",
       "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/251.png"
     },
-    "UCF": {
-      "abbr": "UCF",
-      "conf": "Big 12",
-      "color": "#000000",
-      "alt": "#b4a169",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/2116.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/2116.png"
-    },
     "UCLA": {
       "abbr": "UCLA",
       "conf": "Big Ten",
@@ -2117,14 +2085,6 @@
       "points": -5.8,
       "estimated": false
     },
-    "Central Michigan": {
-      "starter": "Angel H Flores",
-      "starter_ppa": -0.001,
-      "backup": "Jadyn Glasser",
-      "backup_ppa": 0.114,
-      "points": -3.5,
-      "estimated": false
-    },
     "Clemson": {
       "starter": "Christopher Vizzina",
       "starter_ppa": -0.189,
@@ -2221,14 +2181,6 @@
       "points": 9.8,
       "estimated": false
     },
-    "Marshall": {
-      "starter": "Carlos Del Rio-Wilson",
-      "starter_ppa": -0.723,
-      "backup": "Zion Turner",
-      "backup_ppa": 0.022,
-      "points": -22.4,
-      "estimated": false
-    },
     "Memphis": {
       "starter": "Air Noland",
       "starter_ppa": 0.333,
@@ -2243,14 +2195,6 @@
       "backup": "Luke Nickel",
       "backup_ppa": 0.64,
       "points": -3.8,
-      "estimated": false
-    },
-    "Minnesota": {
-      "starter": "Drake Lindsey",
-      "starter_ppa": 0.076,
-      "backup": "Max Shikenjanski",
-      "backup_ppa": 1.174,
-      "points": -32.9,
       "estimated": false
     },
     "Missouri": {
@@ -2357,14 +2301,6 @@
       "points": -1.4,
       "estimated": false
     },
-    "UCF": {
-      "starter": "Alonza Barnett",
-      "starter_ppa": 0.022,
-      "backup": "Keyone Jenkins",
-      "backup_ppa": 0.155,
-      "points": -4.0,
-      "estimated": false
-    },
     "UCLA": {
       "starter": "Nico Iamaleava",
       "starter_ppa": 0.058,
@@ -2421,7 +2357,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "We rate Penn State 5.3 pts lower than the book's number implies"
+          "text": "We rate Penn State 5.2 pts lower than the book's number implies"
         }
       ],
       "home_rating": -0.1,
@@ -2448,7 +2384,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "We rate Louisville 3.5 pts lower than the book's number implies"
+          "text": "We rate Louisville 3.6 pts lower than the book's number implies"
         }
       ],
       "home_rating": 1.6,
@@ -2475,7 +2411,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "6.8 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "6.8 pts of disagreement against a typical miss of 12 on games like this"
         }
       ],
       "home_rating": 1.7,
@@ -2502,7 +2438,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "We rate UCLA 5.1 pts higher than the book's number implies"
+          "text": "We rate UCLA 5.4 pts higher than the book's number implies"
         },
         {
           "kind": "rating",
@@ -2517,9 +2453,9 @@
       "home": "UCLA",
       "pick": "SMU",
       "pick_spread": 6.5,
-      "model_margin": -0.3,
+      "model_margin": -0.2,
       "market_margin": 6.5,
-      "edge": -6.8,
+      "edge": -6.7,
       "confidence": 0.54,
       "sigma": 12.5,
       "top_pick": true,
@@ -2550,7 +2486,7 @@
       "confidence": 0.51,
       "sigma": 12.5,
       "top_pick": true,
-      "tier": "A",
+      "tier": "B",
       "tier_absolute": "A",
       "qualified": true,
       "current_week": true
@@ -2614,11 +2550,11 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "We rate Oklahoma State 11.4 pts higher than the book's number implies"
+          "text": "We rate Oklahoma State 11.6 pts higher than the book's number implies"
         },
         {
           "kind": "rating",
-          "text": "We rate Clemson 5.3 pts lower than the book's number implies"
+          "text": "We rate Clemson 5.4 pts lower than the book's number implies"
         }
       ],
       "home_rating": 1.4,
@@ -2645,7 +2581,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "4.1 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "4.2 pts of disagreement against a typical miss of 12 on games like this"
         }
       ],
       "home_rating": 0.2,
@@ -2656,13 +2592,40 @@
       "home": "Virginia Tech",
       "pick": "Army",
       "pick_spread": 1.5,
-      "model_margin": -2.6,
+      "model_margin": -2.7,
       "market_margin": 1.5,
-      "edge": -4.1,
+      "edge": -4.2,
       "confidence": 0.33,
       "sigma": 12.5,
       "top_pick": false,
-      "tier": "B",
+      "tier": "C",
+      "tier_absolute": "C",
+      "qualified": true,
+      "current_week": true
+    },
+    {
+      "game_id": 401874320,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "We rate Notre Dame 6.0 pts lower than the book's number implies"
+        }
+      ],
+      "home_rating": 8.2,
+      "away_rating": 5.4,
+      "week": 16,
+      "kickoff": "2027-01-01T17:00:00+00:00",
+      "away": "Iowa",
+      "home": "Notre Dame",
+      "pick": "Iowa",
+      "pick_spread": 10.0,
+      "model_margin": 6.0,
+      "market_margin": 10.0,
+      "edge": -4.0,
+      "confidence": 0.32,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "C",
       "tier_absolute": "C",
       "qualified": true,
       "current_week": true
@@ -2672,7 +2635,7 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "4.0 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "4.0 pts of disagreement against a typical miss of 12 on games like this"
         }
       ],
       "home_rating": 4.0,
@@ -2695,33 +2658,6 @@
       "current_week": true
     },
     {
-      "game_id": 401874320,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "We rate Notre Dame 5.9 pts lower than the book's number implies"
-        }
-      ],
-      "home_rating": 8.2,
-      "away_rating": 5.4,
-      "week": 16,
-      "kickoff": "2027-01-01T17:00:00+00:00",
-      "away": "Iowa",
-      "home": "Notre Dame",
-      "pick": "Iowa",
-      "pick_spread": 10.0,
-      "model_margin": 6.1,
-      "market_margin": 10.0,
-      "edge": -3.9,
-      "confidence": 0.31,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "C",
-      "qualified": true,
-      "current_week": true
-    },
-    {
       "game_id": 401874321,
       "drivers": [
         {
@@ -2730,7 +2666,7 @@
         },
         {
           "kind": "rating",
-          "text": "We rate Texas 3.4 pts lower than the book's number implies"
+          "text": "We rate Texas 3.1 pts lower than the book's number implies"
         }
       ],
       "home_rating": 6.0,
@@ -2753,33 +2689,6 @@
       "current_week": true
     },
     {
-      "game_id": 401874299,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "2.6 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": 7.0,
-      "away_rating": 6.9,
-      "week": 16,
-      "kickoff": "2026-12-31T00:30:00+00:00",
-      "away": "Miami",
-      "home": "Utah",
-      "pick": "Miami",
-      "pick_spread": -1.0,
-      "model_margin": -3.6,
-      "market_margin": -1.0,
-      "edge": -2.6,
-      "confidence": 0.21,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": true
-    },
-    {
       "game_id": 401874432,
       "drivers": [
         {
@@ -2799,9 +2708,9 @@
       "home": "Wisconsin",
       "pick": "Oklahoma",
       "pick_spread": -3.0,
-      "model_margin": -5.6,
+      "model_margin": -5.5,
       "market_margin": -3.0,
-      "edge": -2.6,
+      "edge": -2.5,
       "confidence": 0.2,
       "sigma": 12.5,
       "top_pick": false,
@@ -2811,25 +2720,25 @@
       "current_week": true
     },
     {
-      "game_id": 401874422,
+      "game_id": 401874299,
       "drivers": [
         {
           "kind": "rating",
-          "text": "Model ranks Minnesota #218, UCF #79"
+          "text": "2.5 pts of disagreement against a typical miss of 12 on games like this"
         }
       ],
-      "home_rating": -0.5,
-      "away_rating": -2.1,
+      "home_rating": 7.0,
+      "away_rating": 6.9,
       "week": 16,
-      "kickoff": "2026-12-27T00:30:00+00:00",
-      "away": "Minnesota",
-      "home": "UCF",
-      "pick": "Minnesota",
-      "pick_spread": 3.0,
-      "model_margin": 0.6,
-      "market_margin": 3.0,
-      "edge": -2.4,
-      "confidence": 0.19,
+      "kickoff": "2026-12-31T00:30:00+00:00",
+      "away": "Miami",
+      "home": "Utah",
+      "pick": "Miami",
+      "pick_spread": -1.0,
+      "model_margin": -3.5,
+      "market_margin": -1.0,
+      "edge": -2.5,
+      "confidence": 0.2,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
@@ -2870,10 +2779,6 @@
         {
           "kind": "rating",
           "text": "We rate USC 4.2 pts lower than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate Ole Miss 3.2 pts lower than the book's number implies"
         }
       ],
       "home_rating": 4.9,
@@ -2900,10 +2805,10 @@
       "drivers": [
         {
           "kind": "rating",
-          "text": "1.5 pts of disagreement against a typical miss of 13 on games like this"
+          "text": "1.5 pts of disagreement against a typical miss of 12 on games like this"
         }
       ],
-      "home_rating": 2.8,
+      "home_rating": 2.9,
       "away_rating": 2.7,
       "week": 16,
       "kickoff": "2026-12-31T17:00:00+00:00",
@@ -2937,11 +2842,11 @@
       "away": "Houston",
       "home": "Oregon",
       "pick": "Houston",
-      "pick_spread": 3.0,
-      "model_margin": 2.7,
-      "market_margin": 3.0,
-      "edge": -0.3,
-      "confidence": 0.03,
+      "pick_spread": 3.5,
+      "model_margin": 3.0,
+      "market_margin": 3.5,
+      "edge": -0.5,
+      "confidence": 0.04,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "E",
@@ -2975,33 +2880,6 @@
       "tier_absolute": "E",
       "qualified": false,
       "current_week": true
-    },
-    {
-      "game_id": 401874420,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "0.2 pts of disagreement against a typical miss of 13 on games like this"
-        }
-      ],
-      "home_rating": -2.0,
-      "away_rating": -2.0,
-      "week": 16,
-      "kickoff": "2026-12-26T22:30:00+00:00",
-      "away": "Marshall",
-      "home": "Central Michigan",
-      "pick": "Central Michigan",
-      "pick_spread": 7.0,
-      "model_margin": -6.8,
-      "market_margin": -7.0,
-      "edge": 0.2,
-      "confidence": 0.02,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "E",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": true
     }
   ],
   "total_picks": [
@@ -3023,7 +2901,7 @@
       "edge": 16.2,
       "wind": null,
       "indoor": false,
-      "confidence": 1.2,
+      "confidence": 1.19,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
@@ -3044,8 +2922,8 @@
       "home": "UCLA",
       "pick": "Over",
       "line": 48.5,
-      "model_total": 63.5,
-      "edge": 15.0,
+      "model_total": 63.4,
+      "edge": 14.9,
       "wind": null,
       "indoor": false,
       "confidence": 1.1,
@@ -3073,8 +2951,8 @@
       "home": "Missouri",
       "pick": "Over",
       "line": 42.5,
-      "model_total": 56.3,
-      "edge": 13.8,
+      "model_total": 56.2,
+      "edge": 13.7,
       "wind": 0.0,
       "indoor": true,
       "confidence": 1.01,
@@ -3114,31 +2992,6 @@
       "current_week": true
     },
     {
-      "game_id": 401874422,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 6 pts above average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-27T00:30:00+00:00",
-      "away": "Minnesota",
-      "home": "UCF",
-      "pick": "Over",
-      "line": 41.5,
-      "model_total": 53.2,
-      "edge": 11.7,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.86,
-      "top_pick": true,
-      "tier": "A",
-      "tier_absolute": "A",
-      "qualified": true,
-      "current_week": true
-    },
-    {
       "game_id": 401923399,
       "drivers": [],
       "week": 16,
@@ -3152,7 +3005,7 @@
       "wind": null,
       "indoor": false,
       "confidence": 0.69,
-      "top_pick": false,
+      "top_pick": true,
       "tier": "B",
       "tier_absolute": "A",
       "qualified": true,
@@ -3220,40 +3073,15 @@
       "away": "Duke",
       "home": "Arizona",
       "pick": "Over",
-      "line": 51.0,
-      "model_total": 57.0,
-      "edge": 6.0,
+      "line": 51.5,
+      "model_total": 56.9,
+      "edge": 5.4,
       "wind": null,
       "indoor": false,
-      "confidence": 0.44,
+      "confidence": 0.4,
       "top_pick": false,
       "tier": "B",
       "tier_absolute": "B",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401874420,
-      "drivers": [
-        {
-          "kind": "offense",
-          "text": "Scoring drives this one: the two offences rate 7 pts below average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-26T22:30:00+00:00",
-      "away": "Marshall",
-      "home": "Central Michigan",
-      "pick": "Over",
-      "line": 43.5,
-      "model_total": 48.3,
-      "edge": 4.8,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.35,
-      "top_pick": false,
-      "tier": "C",
-      "tier_absolute": "C",
       "qualified": false,
       "current_week": true
     },
@@ -3270,10 +3098,35 @@
       "edge": 4.7,
       "wind": null,
       "indoor": false,
-      "confidence": 0.35,
+      "confidence": 0.34,
       "top_pick": false,
       "tier": "C",
       "tier_absolute": "C",
+      "qualified": false,
+      "current_week": true
+    },
+    {
+      "game_id": 401874425,
+      "drivers": [
+        {
+          "kind": "offense",
+          "text": "Scoring drives this one: the two offences rate 12 pts above average combined"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-29T22:30:00+00:00",
+      "away": "Oklahoma State",
+      "home": "Clemson",
+      "pick": "Over",
+      "line": 51.0,
+      "model_total": 55.0,
+      "edge": 4.0,
+      "wind": null,
+      "indoor": false,
+      "confidence": 0.29,
+      "top_pick": false,
+      "tier": "C",
+      "tier_absolute": "D",
       "qualified": false,
       "current_week": true
     },
@@ -3298,7 +3151,7 @@
       "confidence": 0.28,
       "top_pick": false,
       "tier": "C",
-      "tier_absolute": "D",
+      "tier_absolute": "E",
       "qualified": false,
       "current_week": true
     },
@@ -3316,38 +3169,13 @@
       "home": "Nebraska",
       "pick": "Over",
       "line": 47.0,
-      "model_total": 50.7,
-      "edge": 3.7,
+      "model_total": 50.6,
+      "edge": 3.6,
       "wind": null,
       "indoor": false,
       "confidence": 0.27,
       "top_pick": false,
       "tier": "C",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401874425,
-      "drivers": [
-        {
-          "kind": "offense",
-          "text": "Scoring drives this one: the two offences rate 12 pts above average combined"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-29T22:30:00+00:00",
-      "away": "Oklahoma State",
-      "home": "Clemson",
-      "pick": "Over",
-      "line": 51.5,
-      "model_total": 55.0,
-      "edge": 3.5,
-      "wind": null,
-      "indoor": false,
-      "confidence": 0.26,
-      "top_pick": false,
-      "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
       "current_week": true
@@ -3370,11 +3198,11 @@
       "home": "Georgia",
       "pick": "Under",
       "line": 49.5,
-      "model_total": 46.1,
-      "edge": -3.4,
+      "model_total": 46.0,
+      "edge": -3.5,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.25,
+      "confidence": 0.26,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
@@ -3403,7 +3231,7 @@
       "edge": 2.4,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.18,
+      "confidence": 0.17,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
@@ -3428,7 +3256,7 @@
       "edge": 2.0,
       "wind": null,
       "indoor": false,
-      "confidence": 0.15,
+      "confidence": 0.14,
       "top_pick": false,
       "tier": "D",
       "tier_absolute": "E",
@@ -3449,13 +3277,13 @@
       "home": "Virginia Tech",
       "pick": "Under",
       "line": 45.5,
-      "model_total": 44.0,
-      "edge": -1.5,
+      "model_total": 43.9,
+      "edge": -1.6,
       "wind": null,
       "indoor": false,
-      "confidence": 0.11,
+      "confidence": 0.12,
       "top_pick": false,
-      "tier": "E",
+      "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
       "current_week": true
@@ -3478,11 +3306,11 @@
       "home": "Notre Dame",
       "pick": "Under",
       "line": 43.5,
-      "model_total": 42.0,
-      "edge": -1.5,
+      "model_total": 41.9,
+      "edge": -1.6,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.11,
+      "confidence": 0.12,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
@@ -3530,13 +3358,13 @@
       "kickoff": "2026-12-30T02:00:00+00:00",
       "away": "Houston",
       "home": "Oregon",
-      "pick": "Over",
-      "line": 59.0,
-      "model_total": 59.6,
-      "edge": 0.6,
+      "pick": "Under",
+      "line": 60.0,
+      "model_total": 59.5,
+      "edge": -0.5,
       "wind": 0.0,
       "indoor": true,
-      "confidence": 0.05,
+      "confidence": 0.03,
       "top_pick": false,
       "tier": "E",
       "tier_absolute": "E",
@@ -3549,82 +3377,82 @@
     "model_mae": 13.58,
     "market_mae": 12.54,
     "qualified_win_pct": 46.6,
-    "qualified_bets": 879,
+    "qualified_bets": 884,
     "holdout": {
       "season": 2025,
-      "win_pct": 46.4,
-      "bets": 140
+      "win_pct": 45.7,
+      "bets": 138
     },
     "tiers": [
       {
         "label": "3-5",
-        "bets": 816,
-        "wins": 386,
-        "losses": 419,
-        "pushes": 11,
-        "win_pct": 48.0,
+        "bets": 796,
+        "wins": 378,
+        "losses": 403,
+        "pushes": 15,
+        "win_pct": 48.4,
         "se": 1.8,
-        "units": -68.09,
-        "roi_pct": -8.3,
+        "units": -59.36,
+        "roi_pct": -7.5,
         "pred_edge": 3.9,
-        "realized_edge": -0.2,
-        "calibration": -0.05
+        "realized_edge": -0.1,
+        "calibration": -0.01
       },
       {
         "label": "5-7",
-        "bets": 559,
-        "wins": 295,
-        "losses": 258,
-        "pushes": 6,
-        "win_pct": 53.3,
+        "bets": 556,
+        "wins": 285,
+        "losses": 264,
+        "pushes": 7,
+        "win_pct": 51.9,
         "se": 2.1,
-        "units": 10.18,
-        "roi_pct": 1.8,
+        "units": -4.91,
+        "roi_pct": -0.9,
         "pred_edge": 5.9,
-        "realized_edge": 1.1,
-        "calibration": 0.19
+        "realized_edge": 0.6,
+        "calibration": 0.11
       },
       {
         "label": "7-10",
-        "bets": 409,
-        "wins": 169,
-        "losses": 230,
-        "pushes": 10,
-        "win_pct": 42.4,
-        "se": 2.5,
-        "units": -76.36,
-        "roi_pct": -18.7,
+        "bets": 420,
+        "wins": 175,
+        "losses": 236,
+        "pushes": 9,
+        "win_pct": 42.6,
+        "se": 2.4,
+        "units": -76.91,
+        "roi_pct": -18.3,
         "pred_edge": 8.3,
-        "realized_edge": -2.2,
-        "calibration": -0.27
+        "realized_edge": -1.9,
+        "calibration": -0.23
       },
       {
         "label": "10-15",
         "bets": 212,
-        "wins": 98,
-        "losses": 113,
+        "wins": 100,
+        "losses": 111,
         "pushes": 1,
-        "win_pct": 46.4,
+        "win_pct": 47.4,
         "se": 3.4,
-        "units": -23.91,
-        "roi_pct": -11.3,
-        "pred_edge": 11.7,
-        "realized_edge": -2.7,
-        "calibration": -0.23
+        "units": -20.09,
+        "roi_pct": -9.5,
+        "pred_edge": 11.9,
+        "realized_edge": -2.2,
+        "calibration": -0.19
       },
       {
         "label": "15+",
-        "bets": 69,
-        "wins": 37,
-        "losses": 31,
+        "bets": 68,
+        "wins": 35,
+        "losses": 32,
         "pushes": 1,
-        "win_pct": 54.4,
-        "se": 6.0,
-        "units": 2.64,
-        "roi_pct": 3.8,
-        "pred_edge": 20.9,
-        "realized_edge": 1.9,
-        "calibration": 0.09
+        "win_pct": 52.2,
+        "se": 6.1,
+        "units": -0.18,
+        "roi_pct": -0.3,
+        "pred_edge": 21.0,
+        "realized_edge": 0.9,
+        "calibration": 0.05
       }
     ],
     "by_season": [
@@ -3669,42 +3497,42 @@
       },
       {
         "season": 2023,
-        "bets": 157,
-        "wins": 70,
+        "bets": 159,
+        "wins": 72,
         "losses": 85,
         "pushes": 2,
-        "win_pct": 45.2,
-        "units": -21.36,
-        "roi_pct": -13.6,
+        "win_pct": 45.9,
+        "units": -19.55,
+        "roi_pct": -12.3,
         "model_mae": 13.43,
         "market_mae": 12.31,
-        "gap": 1.12
+        "gap": 1.11
       },
       {
         "season": 2024,
-        "bets": 141,
-        "wins": 70,
-        "losses": 66,
-        "pushes": 5,
-        "win_pct": 51.5,
-        "units": -2.36,
-        "roi_pct": -1.7,
-        "model_mae": 13.81,
-        "market_mae": 12.83,
-        "gap": 0.98
+        "bets": 145,
+        "wins": 72,
+        "losses": 69,
+        "pushes": 4,
+        "win_pct": 51.1,
+        "units": -3.55,
+        "roi_pct": -2.4,
+        "model_mae": 13.82,
+        "market_mae": 12.85,
+        "gap": 0.96
       },
       {
         "season": 2025,
-        "bets": 141,
-        "wins": 65,
+        "bets": 140,
+        "wins": 63,
         "losses": 75,
-        "pushes": 1,
-        "win_pct": 46.4,
-        "units": -15.91,
-        "roi_pct": -11.3,
-        "model_mae": 13.28,
-        "market_mae": 12.36,
-        "gap": 0.92
+        "pushes": 2,
+        "win_pct": 45.7,
+        "units": -17.73,
+        "roi_pct": -12.7,
+        "model_mae": 13.27,
+        "market_mae": 12.33,
+        "gap": 0.94
       }
     ],
     "seasons": [
@@ -3718,14 +3546,14 @@
     "min_edge": 6.2,
     "uses_weather": true,
     "debias": {
-      "intercept": -3.527,
-      "slope": 1.063,
+      "intercept": -3.385,
+      "slope": 1.061,
       "active": true
     },
     "bias_check": {
-      "pct_over": 49.8,
-      "edge_vs_line_corr": 0.0,
-      "qualified_share": 24.9
+      "pct_over": 49.9,
+      "edge_vs_line_corr": 0.001,
+      "qualified_share": 25.1
     }
   },
   "gap_trend": [
@@ -3752,24 +3580,24 @@
     },
     {
       "season": 2023,
-      "spread": 0.41,
-      "spread_raw": 1.57,
-      "total": 1.12,
+      "spread": 0.43,
+      "spread_raw": 1.61,
+      "total": 1.11,
       "all": 0.69
     },
     {
       "season": 2024,
-      "spread": 0.36,
-      "spread_raw": 2.2,
-      "total": 0.98,
-      "all": 0.59
+      "spread": 0.4,
+      "spread_raw": 2.26,
+      "total": 0.96,
+      "all": 0.61
     },
     {
       "season": 2025,
-      "spread": 0.17,
-      "spread_raw": 2.37,
-      "total": 0.92,
-      "all": 0.46
+      "spread": 0.15,
+      "spread_raw": 2.35,
+      "total": 0.94,
+      "all": 0.45
     }
   ],
   "totals_ratings": [
@@ -4611,6 +4439,18 @@
     },
     {
       "week": 16,
+      "away": "Illinois",
+      "home": "North Carolina",
+      "pick": "Illinois",
+      "pick_spread": 6.5,
+      "edge": -6.4,
+      "margin": -21,
+      "result": "win",
+      "units": 0.91,
+      "clv": -2.5
+    },
+    {
+      "week": 16,
       "away": "Virginia",
       "home": "Northwestern",
       "pick": "Virginia",
@@ -4620,6 +4460,18 @@
       "result": "loss",
       "units": -1.0,
       "clv": 3.5
+    },
+    {
+      "week": 16,
+      "away": "Illinois",
+      "home": "North Carolina",
+      "pick": "Over",
+      "pick_spread": 47.5,
+      "edge": 8.8,
+      "margin": -21,
+      "result": "win",
+      "units": 0.91,
+      "clv": -2.5
     },
     {
       "week": 16,
@@ -4668,6 +4520,18 @@
       "result": "loss",
       "units": -1.0,
       "clv": 0.5
+    },
+    {
+      "week": 16,
+      "away": "James Madison",
+      "home": "Pittsburgh",
+      "pick": "James Madison",
+      "pick_spread": -3.5,
+      "edge": -4.6,
+      "margin": -14,
+      "result": "win",
+      "units": 0.91,
+      "clv": 7.5
     },
     {
       "week": 16,
@@ -9843,16 +9707,16 @@
     }
   ],
   "record": {
-    "settled": 437,
-    "pending": 29,
-    "wins": 226,
+    "settled": 440,
+    "pending": 26,
+    "wins": 229,
     "losses": 211,
     "pushes": 0,
-    "win_pct": 51.7,
-    "units": -5.55,
-    "roi_pct": -1.3,
+    "win_pct": 52.0,
+    "units": -2.82,
+    "roi_pct": -0.6,
     "avg_clv": 0.19,
-    "beat_close_pct": 41.0,
+    "beat_close_pct": 40.9,
     "breakeven_pct": 52.4
   },
   "equity": [
@@ -11958,27 +11822,27 @@
     },
     {
       "n": 421,
-      "units": -2.91,
+      "units": -1.0,
       "market": "spread"
     },
     {
       "n": 422,
-      "units": -3.91,
+      "units": -2.0,
       "market": "spread"
     },
     {
       "n": 423,
-      "units": -4.91,
+      "units": -3.0,
       "market": "spread"
     },
     {
       "n": 424,
-      "units": -5.91,
+      "units": -4.0,
       "market": "spread"
     },
     {
       "n": 425,
-      "units": -6.91,
+      "units": -5.0,
       "market": "spread"
     },
     {
@@ -11989,11 +11853,11 @@
     {
       "n": 427,
       "units": -5.09,
-      "market": "total"
+      "market": "spread"
     },
     {
       "n": 428,
-      "units": -6.09,
+      "units": -4.18,
       "market": "total"
     },
     {
@@ -12018,58 +11882,73 @@
     },
     {
       "n": 433,
-      "units": -3.45,
-      "market": "spread"
+      "units": -1.55,
+      "market": "total"
     },
     {
       "n": 434,
-      "units": -4.45,
-      "market": "total"
+      "units": -2.55,
+      "market": "spread"
     },
     {
       "n": 435,
       "units": -3.55,
-      "market": "spread"
+      "market": "total"
     },
     {
       "n": 436,
-      "units": -4.55,
+      "units": -2.64,
       "market": "spread"
     },
     {
       "n": 437,
-      "units": -5.55,
+      "units": -1.73,
+      "market": "spread"
+    },
+    {
+      "n": 438,
+      "units": -2.73,
+      "market": "spread"
+    },
+    {
+      "n": 439,
+      "units": -1.82,
+      "market": "total"
+    },
+    {
+      "n": 440,
+      "units": -2.82,
       "market": "spread"
     }
   ],
   "record_tiers": [
     {
       "label": "3-5",
-      "bets": 36,
-      "wins": 15,
+      "bets": 37,
+      "wins": 16,
       "losses": 21,
       "pushes": 0,
-      "win_pct": 41.7,
-      "se": 8.2,
-      "units": -7.36,
-      "roi_pct": -20.5,
+      "win_pct": 43.2,
+      "se": 8.1,
+      "units": -6.45,
+      "roi_pct": -17.4,
       "pred_edge": 3.9,
-      "realized_edge": -3.3,
-      "calibration": -0.86
+      "realized_edge": -3.0,
+      "calibration": -0.76
     },
     {
       "label": "5-7",
-      "bets": 26,
-      "wins": 8,
+      "bets": 27,
+      "wins": 9,
       "losses": 18,
       "pushes": 0,
-      "win_pct": 30.8,
+      "win_pct": 33.3,
       "se": 9.1,
-      "units": -10.73,
-      "roi_pct": -41.3,
+      "units": -9.82,
+      "roi_pct": -36.4,
       "pred_edge": 5.7,
-      "realized_edge": -2.6,
-      "calibration": -0.46
+      "realized_edge": -1.5,
+      "calibration": -0.26
     },
     {
       "label": "7-10",
@@ -12117,14 +11996,14 @@
     },
     {
       "label": "7-10",
-      "bets": 124,
-      "wins": 64,
+      "bets": 125,
+      "wins": 65,
       "losses": 60,
       "pushes": 0,
-      "win_pct": 51.6,
+      "win_pct": 52.0,
       "se": 4.5,
-      "units": -1.82,
-      "roi_pct": -1.5,
+      "units": -0.91,
+      "roi_pct": -0.7,
       "pred_edge": 8.3,
       "realized_edge": -0.5,
       "calibration": -0.06
@@ -12160,94 +12039,94 @@
   ],
   "record_by_market": {
     "spread": {
-      "settled": 99,
-      "wins": 40,
+      "settled": 101,
+      "wins": 42,
       "losses": 59,
       "pushes": 0,
-      "win_pct": 40.4,
-      "units": -22.64,
-      "roi_pct": -22.9
+      "win_pct": 41.6,
+      "units": -20.82,
+      "roi_pct": -20.6
     },
     "total": {
-      "settled": 338,
-      "wins": 186,
+      "settled": 339,
+      "wins": 187,
       "losses": 152,
       "pushes": 0,
-      "win_pct": 55.0,
-      "units": 17.09,
-      "roi_pct": 5.1
+      "win_pct": 55.2,
+      "units": 18.0,
+      "roi_pct": 5.3
     },
     "top": {
-      "settled": 133,
-      "wins": 70,
+      "settled": 134,
+      "wins": 71,
       "losses": 63,
       "pushes": 0,
-      "win_pct": 52.6,
-      "units": 0.64,
-      "roi_pct": 0.5
+      "win_pct": 53.0,
+      "units": 1.55,
+      "roi_pct": 1.2
     }
   },
   "clv_by_market": {
     "spread": {
-      "n": 99,
-      "avg": 0.55,
-      "beat_pct": 41.4,
+      "n": 101,
+      "avg": 0.59,
+      "beat_pct": 41.6,
       "median": 0.0
     },
     "total": {
-      "n": 338,
-      "avg": 0.08,
-      "beat_pct": 40.8,
+      "n": 339,
+      "avg": 0.07,
+      "beat_pct": 40.7,
       "median": 0.0
     },
     "all": {
-      "n": 437,
+      "n": 440,
       "avg": 0.19,
-      "beat_pct": 41.0,
+      "beat_pct": 40.9,
       "median": 0.0
     }
   },
   "clv_by_tier": {
     "A": {
-      "n": 263,
-      "avg": 0.25,
-      "beat_pct": 42.2,
+      "n": 253,
+      "avg": 0.26,
+      "beat_pct": 43.5,
       "median": 0.0
     },
     "B": {
-      "n": 84,
-      "avg": 0.17,
-      "beat_pct": 35.7,
+      "n": 94,
+      "avg": 0.11,
+      "beat_pct": 33.0,
       "median": 0.0
     },
     "C": {
-      "n": 43,
-      "avg": 0.02,
-      "beat_pct": 39.5,
+      "n": 45,
+      "avg": 0.17,
+      "beat_pct": 40.0,
       "median": 0.0
     },
     "D": {
-      "n": 25,
-      "avg": 0.12,
-      "beat_pct": 52.0,
-      "median": 0.5
+      "n": 23,
+      "avg": 0.0,
+      "beat_pct": 47.8,
+      "median": 0.0
     },
     "E": {
-      "n": 12,
-      "avg": 0.46,
-      "beat_pct": 50.0,
-      "median": 0.25
+      "n": 15,
+      "avg": 0.57,
+      "beat_pct": 53.3,
+      "median": 0.5
     }
   },
   "record_live_season": {
     "season": 2026,
-    "settled": 437,
-    "wins": 226,
+    "settled": 440,
+    "wins": 229,
     "losses": 211,
     "pushes": 0,
-    "win_pct": 51.7,
-    "units": -5.55,
-    "roi_pct": -1.3
+    "win_pct": 52.0,
+    "units": -2.82,
+    "roi_pct": -0.6
   },
   "ratings": [
     {
@@ -12258,12 +12137,12 @@
     {
       "rank": 2,
       "team": "Notre Dame",
-      "rating": 8.21
+      "rating": 8.18
     },
     {
       "rank": 3,
       "team": "Ohio State",
-      "rating": 7.76
+      "rating": 7.79
     },
     {
       "rank": 4,
@@ -12278,12 +12157,12 @@
     {
       "rank": 6,
       "team": "Miami",
-      "rating": 6.93
+      "rating": 6.89
     },
     {
       "rank": 7,
       "team": "Wake Forest",
-      "rating": 6.03
+      "rating": 6.02
     },
     {
       "rank": 8,
@@ -12298,12 +12177,12 @@
     {
       "rank": 10,
       "team": "Oregon",
-      "rating": 5.52
+      "rating": 5.55
     },
     {
       "rank": 11,
       "team": "Iowa",
-      "rating": 5.36
+      "rating": 5.38
     },
     {
       "rank": 12,
@@ -12333,12 +12212,12 @@
     {
       "rank": 17,
       "team": "USC",
-      "rating": 4.4
+      "rating": 4.41
     },
     {
       "rank": 18,
       "team": "James Madison",
-      "rating": 4.07
+      "rating": 4.34
     },
     {
       "rank": 19,
@@ -12367,13 +12246,13 @@
     },
     {
       "rank": 24,
-      "team": "Louisville",
-      "rating": 3.24
+      "team": "Texas State",
+      "rating": 3.23
     },
     {
       "rank": 25,
-      "team": "Texas State",
-      "rating": 3.23
+      "team": "Louisville",
+      "rating": 3.2
     },
     {
       "rank": 26,
@@ -12383,12 +12262,12 @@
     {
       "rank": 27,
       "team": "Liberty",
-      "rating": 2.98
+      "rating": 2.99
     },
     {
       "rank": 28,
       "team": "Nebraska",
-      "rating": 2.83
+      "rating": 2.85
     },
     {
       "rank": 29,
@@ -12408,7 +12287,7 @@
     {
       "rank": 32,
       "team": "South Carolina",
-      "rating": 2.4
+      "rating": 2.39
     },
     {
       "rank": 33,
@@ -12418,7 +12297,7 @@
     {
       "rank": 34,
       "team": "Duke",
-      "rating": 2.33
+      "rating": 2.32
     },
     {
       "rank": 35,
@@ -12428,7 +12307,7 @@
     {
       "rank": 36,
       "team": "SMU",
-      "rating": 2.28
+      "rating": 2.27
     },
     {
       "rank": 37,
@@ -12438,17 +12317,17 @@
     {
       "rank": 38,
       "team": "UCLA",
-      "rating": 2.06
+      "rating": 2.08
     },
     {
       "rank": 39,
       "team": "Georgia Southern",
-      "rating": 2.0
+      "rating": 2.01
     },
     {
       "rank": 40,
       "team": "Toledo",
-      "rating": 1.92
+      "rating": 1.93
     },
     {
       "rank": 41,
@@ -12457,83 +12336,83 @@
     },
     {
       "rank": 42,
+      "team": "Illinois",
+      "rating": 1.84
+    },
+    {
+      "rank": 43,
       "team": "Baylor",
       "rating": 1.81
     },
     {
-      "rank": 43,
+      "rank": 44,
       "team": "North Dakota State",
       "rating": 1.71
     },
     {
-      "rank": 44,
+      "rank": 45,
       "team": "Jacksonville State",
       "rating": 1.7
     },
     {
-      "rank": 45,
+      "rank": 46,
       "team": "Missouri",
       "rating": 1.69
     },
     {
-      "rank": 46,
+      "rank": 47,
       "team": "Michigan",
-      "rating": 1.6
+      "rating": 1.61
     },
     {
-      "rank": 47,
+      "rank": 48,
       "team": "Auburn",
       "rating": 1.6
     },
     {
-      "rank": 48,
-      "team": "Florida State",
-      "rating": 1.55
-    },
-    {
       "rank": 49,
-      "team": "UConn",
-      "rating": 1.52
+      "team": "Florida State",
+      "rating": 1.53
     },
     {
       "rank": 50,
-      "team": "TCU",
-      "rating": 1.49
+      "team": "UConn",
+      "rating": 1.5
     },
     {
       "rank": 51,
-      "team": "Kansas",
-      "rating": 1.43
+      "team": "TCU",
+      "rating": 1.46
     },
     {
       "rank": 52,
       "team": "Northwestern",
-      "rating": 1.4
+      "rating": 1.43
     },
     {
       "rank": 53,
+      "team": "Kansas",
+      "rating": 1.42
+    },
+    {
+      "rank": 54,
       "team": "Oklahoma State",
       "rating": 1.39
     },
     {
-      "rank": 54,
-      "team": "Clemson",
-      "rating": 1.39
-    },
-    {
       "rank": 55,
-      "team": "North Carolina",
-      "rating": 1.37
+      "team": "Clemson",
+      "rating": 1.36
     },
     {
       "rank": 56,
-      "team": "Illinois",
-      "rating": 1.31
+      "team": "UNLV",
+      "rating": 1.29
     },
     {
       "rank": 57,
-      "team": "UNLV",
-      "rating": 1.29
+      "team": "North Carolina",
+      "rating": 0.85
     },
     {
       "rank": 58,
@@ -12557,37 +12436,37 @@
     },
     {
       "rank": 62,
-      "team": "Virginia",
+      "team": "Louisiana Tech",
       "rating": 0.57
     },
     {
       "rank": 63,
-      "team": "Pittsburgh",
-      "rating": 0.57
+      "team": "Virginia",
+      "rating": 0.55
     },
     {
       "rank": 64,
-      "team": "Louisiana Tech",
-      "rating": 0.56
+      "team": "Louisiana",
+      "rating": 0.52
     },
     {
       "rank": 65,
-      "team": "Louisiana",
-      "rating": 0.51
-    },
-    {
-      "rank": 66,
       "team": "Fresno State",
       "rating": 0.46
     },
     {
-      "rank": 67,
+      "rank": 66,
       "team": "UTSA",
       "rating": 0.46
     },
     {
-      "rank": 68,
+      "rank": 67,
       "team": "Army",
+      "rating": 0.29
+    },
+    {
+      "rank": 68,
+      "team": "Pittsburgh",
       "rating": 0.29
     },
     {
@@ -12603,7 +12482,7 @@
     {
       "rank": 71,
       "team": "Virginia Tech",
-      "rating": 0.18
+      "rating": 0.16
     },
     {
       "rank": 72,
@@ -12627,13 +12506,13 @@
     },
     {
       "rank": 76,
-      "team": "NC State",
-      "rating": -0.32
+      "team": "Grambling",
+      "rating": -0.33
     },
     {
       "rank": 77,
-      "team": "Grambling",
-      "rating": -0.33
+      "team": "NC State",
+      "rating": -0.35
     },
     {
       "rank": 78,
@@ -12643,22 +12522,22 @@
     {
       "rank": 79,
       "team": "UCF",
-      "rating": -0.51
+      "rating": -0.52
     },
     {
       "rank": 80,
-      "team": "Miami (OH)",
-      "rating": -0.54
-    },
-    {
-      "rank": 81,
       "team": "Florida Atlantic",
       "rating": -0.55
     },
     {
-      "rank": 82,
+      "rank": 81,
       "team": "App State",
-      "rating": -0.56
+      "rating": -0.55
+    },
+    {
+      "rank": 82,
+      "team": "Miami (OH)",
+      "rating": -0.55
     },
     {
       "rank": 83,
@@ -12683,7 +12562,7 @@
     {
       "rank": 87,
       "team": "Vanderbilt",
-      "rating": -0.71
+      "rating": -0.72
     },
     {
       "rank": 88,
@@ -12712,18 +12591,18 @@
     },
     {
       "rank": 93,
+      "team": "UAB",
+      "rating": -0.79
+    },
+    {
+      "rank": 94,
       "team": "Arizona State",
       "rating": -0.8
     },
     {
-      "rank": 94,
+      "rank": 95,
       "team": "Cal Poly",
       "rating": -0.8
-    },
-    {
-      "rank": 95,
-      "team": "UAB",
-      "rating": -0.81
     },
     {
       "rank": 96,
@@ -12738,7 +12617,7 @@
     {
       "rank": 98,
       "team": "Georgia State",
-      "rating": -0.87
+      "rating": -0.86
     },
     {
       "rank": 99,
@@ -12792,32 +12671,32 @@
     },
     {
       "rank": 109,
-      "team": "Howard",
+      "team": "Michigan State",
       "rating": -1.01
     },
     {
       "rank": 110,
+      "team": "Howard",
+      "rating": -1.01
+    },
+    {
+      "rank": 111,
       "team": "South Carolina State",
       "rating": -1.02
     },
     {
-      "rank": 111,
+      "rank": 112,
       "team": "Harvard",
       "rating": -1.02
     },
     {
-      "rank": 112,
+      "rank": 113,
       "team": "Murray State",
       "rating": -1.03
     },
     {
-      "rank": 113,
-      "team": "Samford",
-      "rating": -1.03
-    },
-    {
       "rank": 114,
-      "team": "Michigan State",
+      "team": "Samford",
       "rating": -1.03
     },
     {
@@ -12892,17 +12771,17 @@
     },
     {
       "rank": 129,
+      "team": "San Diego State",
+      "rating": -1.12
+    },
+    {
+      "rank": 130,
       "team": "Montana State",
       "rating": -1.13
     },
     {
-      "rank": 130,
-      "team": "Yale",
-      "rating": -1.13
-    },
-    {
       "rank": 131,
-      "team": "San Diego State",
+      "team": "Yale",
       "rating": -1.13
     },
     {
@@ -13017,12 +12896,12 @@
     },
     {
       "rank": 154,
-      "team": "Tennessee Tech",
+      "team": "Idaho State",
       "rating": -1.23
     },
     {
       "rank": 155,
-      "team": "Idaho State",
+      "team": "Tennessee Tech",
       "rating": -1.23
     },
     {
@@ -13187,113 +13066,113 @@
     },
     {
       "rank": 188,
-      "team": "Syracuse",
-      "rating": -1.36
-    },
-    {
-      "rank": 189,
       "team": "Hawai'i",
       "rating": -1.37
     },
     {
-      "rank": 190,
+      "rank": 189,
       "team": "Bucknell",
       "rating": -1.37
     },
     {
-      "rank": 191,
+      "rank": 190,
       "team": "Illinois State",
       "rating": -1.38
     },
     {
+      "rank": 191,
+      "team": "Syracuse",
+      "rating": -1.4
+    },
+    {
       "rank": 192,
-      "team": "Southeastern Louisiana",
-      "rating": -1.44
-    },
-    {
-      "rank": 193,
-      "team": "Morehead State",
-      "rating": -1.44
-    },
-    {
-      "rank": 194,
-      "team": "Alcorn State",
-      "rating": -1.44
-    },
-    {
-      "rank": 195,
-      "team": "Dayton",
-      "rating": -1.44
-    },
-    {
-      "rank": 196,
-      "team": "Morgan State",
-      "rating": -1.44
-    },
-    {
-      "rank": 197,
-      "team": "Lafayette",
-      "rating": -1.44
-    },
-    {
-      "rank": 198,
-      "team": "North Dakota",
-      "rating": -1.44
-    },
-    {
-      "rank": 199,
-      "team": "Wagner",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "Indiana State",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
-      "team": "Maine",
-      "rating": -1.44
-    },
-    {
-      "rank": 203,
-      "team": "Davidson",
-      "rating": -1.44
-    },
-    {
-      "rank": 204,
-      "team": "Stetson",
-      "rating": -1.44
-    },
-    {
-      "rank": 205,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 206,
       "team": "Butler",
       "rating": -1.44
     },
     {
-      "rank": 207,
+      "rank": 193,
+      "team": "Maine",
+      "rating": -1.44
+    },
+    {
+      "rank": 194,
+      "team": "Stetson",
+      "rating": -1.44
+    },
+    {
+      "rank": 195,
+      "team": "Wagner",
+      "rating": -1.44
+    },
+    {
+      "rank": 196,
+      "team": "Davidson",
+      "rating": -1.44
+    },
+    {
+      "rank": 197,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 198,
       "team": "Charleston Southern",
       "rating": -1.44
     },
     {
+      "rank": 199,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 200,
+      "team": "Morgan State",
+      "rating": -1.44
+    },
+    {
+      "rank": 201,
+      "team": "Indiana State",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
+      "team": "North Dakota",
+      "rating": -1.44
+    },
+    {
+      "rank": 203,
+      "team": "Morehead State",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "Valparaiso",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
+      "team": "Dayton",
+      "rating": -1.44
+    },
+    {
+      "rank": 206,
+      "team": "Alcorn State",
+      "rating": -1.44
+    },
+    {
+      "rank": 207,
+      "team": "Southeastern Louisiana",
+      "rating": -1.44
+    },
+    {
       "rank": 208,
-      "team": "Buffalo",
+      "team": "Maryland",
       "rating": -1.45
     },
     {
       "rank": 209,
-      "team": "Maryland",
-      "rating": -1.47
+      "team": "Buffalo",
+      "rating": -1.45
     },
     {
       "rank": 210,
@@ -13303,7 +13182,7 @@
     {
       "rank": 211,
       "team": "Georgia Tech",
-      "rating": -1.63
+      "rating": -1.64
     },
     {
       "rank": 212,
@@ -13323,12 +13202,12 @@
     {
       "rank": 215,
       "team": "Marshall",
-      "rating": -1.98
+      "rating": -1.97
     },
     {
       "rank": 216,
       "team": "Central Michigan",
-      "rating": -1.99
+      "rating": -2.0
     },
     {
       "rank": 217,
@@ -13338,7 +13217,7 @@
     {
       "rank": 218,
       "team": "Minnesota",
-      "rating": -2.07
+      "rating": -2.06
     },
     {
       "rank": 219,
@@ -13358,17 +13237,17 @@
     {
       "rank": 222,
       "team": "Arkansas State",
-      "rating": -2.29
+      "rating": -2.28
     },
     {
       "rank": 223,
       "team": "Coastal Carolina",
-      "rating": -2.47
+      "rating": -2.46
     },
     {
       "rank": 224,
       "team": "Purdue",
-      "rating": -2.54
+      "rating": -2.51
     },
     {
       "rank": 225,
@@ -13383,7 +13262,7 @@
     {
       "rank": 227,
       "team": "Old Dominion",
-      "rating": -2.68
+      "rating": -2.67
     },
     {
       "rank": 228,
@@ -13393,27 +13272,27 @@
     {
       "rank": 229,
       "team": "Southern Miss",
-      "rating": -2.92
+      "rating": -2.91
     },
     {
       "rank": 230,
       "team": "Boston College",
-      "rating": -3.18
+      "rating": -3.19
     },
     {
       "rank": 231,
-      "team": "California",
-      "rating": -3.25
+      "team": "San Jos\u00e9 State",
+      "rating": -3.26
     },
     {
       "rank": 232,
-      "team": "San Jos\u00e9 State",
+      "team": "California",
       "rating": -3.26
     },
     {
       "rank": 233,
       "team": "Troy",
-      "rating": -3.36
+      "rating": -3.35
     },
     {
       "rank": 234,
@@ -13496,7 +13375,5 @@
       "rating": -7.27
     }
   ],
-  "notes": [
-    "76.2% of total picks are on the over. A balanced board sits near 50%, so treat this week's lean as a quirk of the model rather than a read on the slate."
-  ]
+  "notes": []
 }
