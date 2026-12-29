@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:26:28+00:00",
+  "generated_at": "2026-12-29T00:47:58+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 16,
@@ -45,16 +45,16 @@
   "board_balance": {
     "spread": {
       "n": 17,
-      "pct": 58.8,
+      "pct": 64.7,
       "side": "underdog",
-      "corr": -0.553,
+      "corr": -0.542,
       "debias": "history"
     },
     "total": {
       "n": 17,
       "pct": 64.7,
       "side": "over",
-      "corr": -0.612,
+      "corr": -0.624,
       "debias": "history"
     }
   },
@@ -1506,13 +1506,13 @@
       }
     ],
     "conf_weights": [
-      -0.0014895110661312485,
-      0.026353581598246523,
-      0.2200950480667593,
-      -0.3519219119513423,
-      -4.2107322500798094,
-      0.23204772018125253,
-      11.861644082486512
+      -0.0014895110661313348,
+      0.026353581598246745,
+      0.2200950480667613,
+      -0.35192191195133876,
+      -4.210732250079832,
+      0.23204772018125364,
+      11.86164408248651
     ],
     "conf_names": [
       "abs_pred",
@@ -2540,6 +2540,37 @@
       "current_week": true
     },
     {
+      "game_id": 401874430,
+      "drivers": [
+        {
+          "kind": "rating",
+          "text": "We rate USC 4.2 pts lower than the book's number implies"
+        },
+        {
+          "kind": "rating",
+          "text": "We rate Ole Miss 3.2 pts lower than the book's number implies"
+        }
+      ],
+      "home_rating": 4.9,
+      "away_rating": 4.4,
+      "week": 16,
+      "kickoff": "2026-12-31T20:45:00+00:00",
+      "away": "USC",
+      "home": "Ole Miss",
+      "pick": "USC",
+      "pick_spread": 1.5,
+      "model_margin": -1.8,
+      "market_margin": 1.5,
+      "edge": -3.3,
+      "confidence": 0.26,
+      "sigma": 12.5,
+      "top_pick": false,
+      "tier": "C",
+      "tier_absolute": "E",
+      "qualified": true,
+      "current_week": true
+    },
+    {
       "game_id": 401874321,
       "drivers": [
         {
@@ -2596,7 +2627,7 @@
       "confidence": 0.21,
       "sigma": 12.5,
       "top_pick": false,
-      "tier": "C",
+      "tier": "D",
       "tier_absolute": "E",
       "qualified": false,
       "current_week": true
@@ -2621,37 +2652,6 @@
       "market_margin": -1.0,
       "edge": -2.5,
       "confidence": 0.2,
-      "sigma": 12.5,
-      "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "E",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401874430,
-      "drivers": [
-        {
-          "kind": "rating",
-          "text": "We rate USC 4.2 pts lower than the book's number implies"
-        },
-        {
-          "kind": "rating",
-          "text": "We rate Ole Miss 3.2 pts lower than the book's number implies"
-        }
-      ],
-      "home_rating": 4.9,
-      "away_rating": 4.4,
-      "week": 16,
-      "kickoff": "2026-12-31T20:45:00+00:00",
-      "away": "USC",
-      "home": "Ole Miss",
-      "pick": "USC",
-      "pick_spread": -1.0,
-      "model_margin": -3.1,
-      "market_margin": -1.0,
-      "edge": -2.1,
-      "confidence": 0.17,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
@@ -2820,6 +2820,35 @@
       "current_week": true
     },
     {
+      "game_id": 401874299,
+      "drivers": [
+        {
+          "kind": "defense",
+          "text": "Defence drives this one: the two rate 12 pts above average combined"
+        },
+        {
+          "kind": "rest",
+          "text": "10-day rest gap"
+        }
+      ],
+      "week": 16,
+      "kickoff": "2026-12-31T00:30:00+00:00",
+      "away": "Miami",
+      "home": "Utah",
+      "pick": "Under",
+      "line": 60.5,
+      "model_total": 46.0,
+      "edge": -14.5,
+      "wind": 0.0,
+      "indoor": true,
+      "confidence": 1.06,
+      "top_pick": true,
+      "tier": "A",
+      "tier_absolute": "A",
+      "qualified": true,
+      "current_week": true
+    },
+    {
       "game_id": 401874431,
       "drivers": [
         {
@@ -2842,35 +2871,6 @@
       "wind": 0.0,
       "indoor": true,
       "confidence": 1.01,
-      "top_pick": true,
-      "tier": "A",
-      "tier_absolute": "A",
-      "qualified": true,
-      "current_week": true
-    },
-    {
-      "game_id": 401874299,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 12 pts above average combined"
-        },
-        {
-          "kind": "rest",
-          "text": "10-day rest gap"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2026-12-31T00:30:00+00:00",
-      "away": "Miami",
-      "home": "Utah",
-      "pick": "Under",
-      "line": 59.5,
-      "model_total": 46.1,
-      "edge": -13.4,
-      "wind": 0.0,
-      "indoor": true,
-      "confidence": 0.99,
       "top_pick": true,
       "tier": "A",
       "tier_absolute": "A",
@@ -9585,7 +9585,7 @@
   ],
   "record": {
     "settled": 443,
-    "pending": 24,
+    "pending": 25,
     "wins": 230,
     "losses": 213,
     "pushes": 0,
@@ -12978,17 +12978,17 @@
     },
     {
       "rank": 192,
-      "team": "Davidson",
+      "team": "Butler",
       "rating": -1.44
     },
     {
       "rank": 193,
-      "team": "Indiana State",
+      "team": "Morgan State",
       "rating": -1.44
     },
     {
       "rank": 194,
-      "team": "Stetson",
+      "team": "Southeastern Louisiana",
       "rating": -1.44
     },
     {
@@ -12998,62 +12998,62 @@
     },
     {
       "rank": 196,
-      "team": "Morehead State",
+      "team": "Indiana State",
       "rating": -1.44
     },
     {
       "rank": 197,
-      "team": "Wagner",
+      "team": "Maine",
       "rating": -1.44
     },
     {
       "rank": 198,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 199,
-      "team": "North Dakota",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "Butler",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Lafayette",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 203,
-      "team": "Morgan State",
-      "rating": -1.44
-    },
-    {
-      "rank": 204,
       "team": "Charleston Southern",
       "rating": -1.44
     },
     {
-      "rank": 205,
-      "team": "Southeastern Louisiana",
+      "rank": 199,
+      "team": "Morehead State",
       "rating": -1.44
     },
     {
-      "rank": 206,
+      "rank": 200,
       "team": "Dayton",
       "rating": -1.44
     },
     {
+      "rank": 201,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
+      "team": "Stetson",
+      "rating": -1.44
+    },
+    {
+      "rank": 203,
+      "team": "Davidson",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "Wagner",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 206,
+      "team": "Valparaiso",
+      "rating": -1.44
+    },
+    {
       "rank": 207,
-      "team": "Maine",
+      "team": "North Dakota",
       "rating": -1.44
     },
     {
