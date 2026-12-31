@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2026-12-31T20:36:43+00:00",
+  "generated_at": "2026-12-31T22:13:45+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 17,
@@ -697,11 +697,11 @@
       "active": true
     },
     "conf_weights": [
-      0.01957257963620027,
-      0.09754782082179947,
-      -0.1063750070441066,
-      -0.23421346300219562,
-      -0.09190987002912972,
+      0.019572579636199947,
+      0.09754782082179925,
+      -0.10637500704410305,
+      -0.234213463002197,
+      -0.09190987002912927,
       9.514134544646458
     ],
     "conf_names": [
@@ -1282,7 +1282,7 @@
       "home": "Titans",
       "pick": "PIT",
       "edge": -0.9,
-      "confidence": 0.1,
+      "confidence": 0.09,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1324,6 +1324,34 @@
       "pick_spread": 10.5,
       "model_margin": 10.0,
       "market_margin": 10.5,
+      "sigma": 9.3
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "week": 17,
+      "kickoff": "2027-01-03T01:00:00+00:00",
+      "away": "Chiefs",
+      "home": "Chargers",
+      "pick": "KC",
+      "edge": -0.5,
+      "confidence": 0.05,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rivalry",
+          "text": "Division game, historically closer"
+        },
+        {
+          "kind": "rating",
+          "text": "Model ranks Chiefs #5, Chargers #29"
+        }
+      ],
+      "pick_spread": -7.0,
+      "model_margin": -7.5,
+      "market_margin": -7.0,
       "sigma": 9.3
     },
     {
@@ -1370,12 +1398,12 @@
       "sigma": 9.3
     },
     {
-      "game_id": "2026_17_KC_LAC",
+      "game_id": "2026_17_DET_CHI",
       "week": 17,
-      "kickoff": "2027-01-03T01:00:00+00:00",
-      "away": "Chiefs",
-      "home": "Chargers",
-      "pick": "KC",
+      "kickoff": "2027-01-03T21:25:00+00:00",
+      "away": "Lions",
+      "home": "Bears",
+      "pick": "DET",
       "edge": -0.4,
       "confidence": 0.04,
       "tier": "E",
@@ -1384,17 +1412,17 @@
       "current_week": true,
       "drivers": [
         {
-          "kind": "rivalry",
-          "text": "Division game, historically closer"
+          "kind": "rest",
+          "text": "Bears on 3 more days of rest"
         },
         {
-          "kind": "rating",
-          "text": "Model ranks Chiefs #5, Chargers #29"
+          "kind": "rivalry",
+          "text": "Division game, historically closer"
         }
       ],
-      "pick_spread": -7.5,
-      "model_margin": -7.9,
-      "market_margin": -7.5,
+      "pick_spread": 6.0,
+      "model_margin": 5.6,
+      "market_margin": 6.0,
       "sigma": 9.3
     },
     {
@@ -1464,34 +1492,6 @@
       "sigma": 9.3
     },
     {
-      "game_id": "2026_17_DET_CHI",
-      "week": 17,
-      "kickoff": "2027-01-03T21:25:00+00:00",
-      "away": "Lions",
-      "home": "Bears",
-      "pick": "DET",
-      "edge": -0.3,
-      "confidence": 0.03,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Bears on 3 more days of rest"
-        },
-        {
-          "kind": "rivalry",
-          "text": "Division game, historically closer"
-        }
-      ],
-      "pick_spread": 5.5,
-      "model_margin": 5.2,
-      "market_margin": 5.5,
-      "sigma": 9.3
-    },
-    {
       "game_id": "2026_17_IND_CLE",
       "week": 17,
       "kickoff": "2027-01-03T18:00:00+00:00",
@@ -1539,30 +1539,6 @@
       "sigma": 9.6
     },
     {
-      "game_id": "2026_17_NYG_DAL",
-      "week": 17,
-      "kickoff": "2027-01-03T18:00:00+00:00",
-      "away": "Giants",
-      "home": "Cowboys",
-      "pick": "NYG",
-      "edge": -0.1,
-      "confidence": 0.01,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rivalry",
-          "text": "Division game, historically closer"
-        }
-      ],
-      "pick_spread": 3.0,
-      "model_margin": 2.9,
-      "market_margin": 3.0,
-      "sigma": 9.2
-    },
-    {
       "game_id": "2026_17_DEN_NE",
       "week": 17,
       "kickoff": "2027-01-04T01:20:00+00:00",
@@ -1599,6 +1575,30 @@
       "model_margin": -3.4,
       "market_margin": -3.5,
       "sigma": 9.3
+    },
+    {
+      "game_id": "2026_17_NYG_DAL",
+      "week": 17,
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "away": "Giants",
+      "home": "Cowboys",
+      "pick": "NYG",
+      "edge": -0.1,
+      "confidence": 0.01,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rivalry",
+          "text": "Division game, historically closer"
+        }
+      ],
+      "pick_spread": 3.0,
+      "model_margin": 2.9,
+      "market_margin": 3.0,
+      "sigma": 9.2
     },
     {
       "game_id": "2026_17_MIN_NYJ",
@@ -4610,7 +4610,7 @@
       "n": 16,
       "pct": 62.5,
       "side": "underdog",
-      "corr": -0.0
+      "corr": 0.0
     },
     "total": {
       "n": 16,
