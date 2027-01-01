@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "title": "THE PRO CARD",
-  "generated_at": "2027-01-01T20:55:56+00:00",
+  "generated_at": "2027-01-01T22:27:42+00:00",
   "season": 2026,
   "min_edge": 0.9,
   "board_week": 17,
@@ -1282,7 +1282,7 @@
       "home": "Titans",
       "pick": "PIT",
       "edge": -0.9,
-      "confidence": 0.09,
+      "confidence": 0.1,
       "tier": "E",
       "top_pick": false,
       "qualified": false,
@@ -1325,34 +1325,6 @@
       "model_margin": -15.9,
       "market_margin": -16.5,
       "sigma": 9.5
-    },
-    {
-      "game_id": "2026_17_DET_CHI",
-      "week": 17,
-      "kickoff": "2027-01-03T21:25:00+00:00",
-      "away": "Lions",
-      "home": "Bears",
-      "pick": "DET",
-      "edge": -0.5,
-      "confidence": 0.05,
-      "tier": "E",
-      "top_pick": false,
-      "qualified": false,
-      "current_week": true,
-      "drivers": [
-        {
-          "kind": "rest",
-          "text": "Bears on 3 more days of rest"
-        },
-        {
-          "kind": "rivalry",
-          "text": "Division game, historically closer"
-        }
-      ],
-      "pick_spread": 6.0,
-      "model_margin": 5.5,
-      "market_margin": 6.0,
-      "sigma": 9.3
     },
     {
       "game_id": "2026_17_NO_ATL",
@@ -1405,6 +1377,34 @@
       "model_margin": -7.4,
       "market_margin": -7.0,
       "sigma": 9.3
+    },
+    {
+      "game_id": "2026_17_DET_CHI",
+      "week": 17,
+      "kickoff": "2027-01-03T21:25:00+00:00",
+      "away": "Lions",
+      "home": "Bears",
+      "pick": "DET",
+      "edge": -0.4,
+      "confidence": 0.04,
+      "tier": "E",
+      "top_pick": false,
+      "qualified": false,
+      "current_week": true,
+      "drivers": [
+        {
+          "kind": "rest",
+          "text": "Bears on 3 more days of rest"
+        },
+        {
+          "kind": "rivalry",
+          "text": "Division game, historically closer"
+        }
+      ],
+      "pick_spread": 5.5,
+      "model_margin": 5.1,
+      "market_margin": 5.5,
+      "sigma": 9.2
     },
     {
       "game_id": "2026_17_SEA_CAR",
@@ -4563,7 +4563,7 @@
       "n": 15,
       "pct": 60.0,
       "side": "underdog",
-      "corr": 0.0
+      "corr": -0.0
     },
     "total": {
       "n": 15,

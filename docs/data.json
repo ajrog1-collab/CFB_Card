@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:55:52+00:00",
+  "generated_at": "2027-01-01T22:27:40+00:00",
   "season": 2026,
   "min_edge": 3.1,
   "board_week": 16,
@@ -44,14 +44,14 @@
   },
   "board_balance": {
     "spread": {
-      "n": 6,
-      "pct": 33.3,
+      "n": 5,
+      "pct": 20.0,
       "side": "underdog",
       "debias": "history"
     },
     "total": {
-      "n": 6,
-      "pct": 66.7,
+      "n": 5,
+      "pct": 80.0,
       "side": "over",
       "debias": "history"
     }
@@ -59,13 +59,13 @@
   "week_strength": [
     {
       "market": "spreads",
-      "top_n": 2,
+      "top_n": 1,
       "weak": 0,
-      "top_edge": 6.9
+      "top_edge": 6.6
     },
     {
       "market": "totals",
-      "top_n": 2,
+      "top_n": 1,
       "weak": 0,
       "top_edge": 15.7
     }
@@ -1504,13 +1504,13 @@
       }
     ],
     "conf_weights": [
-      -0.0014895110661318459,
-      0.02635358159824608,
-      0.22009504806676597,
-      -0.35192191195134587,
-      -4.210732250079825,
-      0.2320477201812536,
-      11.861644082486514
+      -0.0014895110661316806,
+      0.026353581598246745,
+      0.2200950480667633,
+      -0.3519219119513299,
+      -4.210732250079832,
+      0.23204772018125394,
+      11.861644082486512
     ],
     "conf_names": [
       "abs_pred",
@@ -1724,22 +1724,6 @@
     ]
   },
   "teams": {
-    "BYU": {
-      "abbr": "BYU",
-      "conf": "Big 12",
-      "color": "#003da5",
-      "alt": "#002e5d",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/252.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/252.png"
-    },
-    "Georgia": {
-      "abbr": "UGA",
-      "conf": "SEC",
-      "color": "#ba0c2f",
-      "alt": "#2c2a29",
-      "logo": "https://cdn.collegefootballdata.com/logos/500/61.png",
-      "logo_dark": "https://cdn.collegefootballdata.com/logos-dark/500/61.png"
-    },
     "Iowa State": {
       "abbr": "ISU",
       "conf": "Big 12",
@@ -1835,22 +1819,6 @@
     }
   ],
   "qb_value": {
-    "BYU": {
-      "starter": "Treyson Bourguet",
-      "starter_ppa": -1.506,
-      "backup": "Bear Bachmeier",
-      "backup_ppa": 0.309,
-      "points": -54.4,
-      "estimated": false
-    },
-    "Georgia": {
-      "starter": "Gunner Stockton",
-      "starter_ppa": 0.448,
-      "backup": "Ryan Puglisi",
-      "backup_ppa": 0.647,
-      "points": -6.0,
-      "estimated": false
-    },
     "Iowa State": {
       "starter": "Zane Flores",
       "starter_ppa": 2.394,
@@ -1934,33 +1902,6 @@
   },
   "qb_season": 2026,
   "picks": [
-    {
-      "game_id": 401874342,
-      "drivers": [
-        {
-          "kind": "contrarian",
-          "text": "Backing a 18-point underdog"
-        }
-      ],
-      "home_rating": 8.9,
-      "away_rating": 5.2,
-      "week": 16,
-      "kickoff": "2027-01-01T21:00:00+00:00",
-      "away": "BYU",
-      "home": "Georgia",
-      "pick": "BYU",
-      "pick_spread": 18.5,
-      "model_margin": 11.6,
-      "market_margin": 18.5,
-      "edge": -6.9,
-      "confidence": 0.55,
-      "sigma": 12.5,
-      "top_pick": true,
-      "tier": "A",
-      "tier_absolute": "A",
-      "qualified": true,
-      "current_week": true
-    },
     {
       "game_id": 401923399,
       "drivers": [
@@ -2065,11 +2006,11 @@
       "away": "Memphis",
       "home": "Louisiana Tech",
       "pick": "Memphis",
-      "pick_spread": -11.0,
-      "model_margin": -11.8,
-      "market_margin": -11.0,
-      "edge": -0.8,
-      "confidence": 0.07,
+      "pick_spread": -11.5,
+      "model_margin": -12.1,
+      "market_margin": -11.5,
+      "edge": -0.6,
+      "confidence": 0.05,
       "sigma": 12.5,
       "top_pick": false,
       "tier": "D",
@@ -2139,14 +2080,14 @@
       "away": "Ohio",
       "home": "North Dakota State",
       "pick": "Over",
-      "line": 44.0,
+      "line": 43.5,
       "model_total": 54.0,
-      "edge": 10.0,
+      "edge": 10.5,
       "wind": null,
       "indoor": false,
-      "confidence": 0.73,
+      "confidence": 0.77,
       "top_pick": true,
-      "tier": "A",
+      "tier": "B",
       "tier_absolute": "A",
       "qualified": true,
       "current_week": true
@@ -2171,7 +2112,7 @@
       "indoor": false,
       "confidence": 0.63,
       "top_pick": true,
-      "tier": "B",
+      "tier": "C",
       "tier_absolute": "A",
       "qualified": true,
       "current_week": true
@@ -2196,7 +2137,7 @@
       "indoor": false,
       "confidence": 0.61,
       "top_pick": true,
-      "tier": "C",
+      "tier": "D",
       "tier_absolute": "A",
       "qualified": true,
       "current_week": true
@@ -2221,37 +2162,8 @@
       "indoor": false,
       "confidence": 0.32,
       "top_pick": false,
-      "tier": "D",
-      "tier_absolute": "C",
-      "qualified": false,
-      "current_week": true
-    },
-    {
-      "game_id": 401874342,
-      "drivers": [
-        {
-          "kind": "defense",
-          "text": "Defence drives this one: the two rate 15 pts above average combined"
-        },
-        {
-          "kind": "rest",
-          "text": "7-day rest gap"
-        }
-      ],
-      "week": 16,
-      "kickoff": "2027-01-01T21:00:00+00:00",
-      "away": "BYU",
-      "home": "Georgia",
-      "pick": "Under",
-      "line": 48.5,
-      "model_total": 46.1,
-      "edge": -2.4,
-      "wind": 0.0,
-      "indoor": true,
-      "confidence": 0.17,
-      "top_pick": false,
       "tier": "E",
-      "tier_absolute": "E",
+      "tier_absolute": "C",
       "qualified": false,
       "current_week": true
     }
@@ -12322,82 +12234,82 @@
     },
     {
       "rank": 191,
-      "team": "Lafayette",
-      "rating": -1.44
-    },
-    {
-      "rank": 192,
-      "team": "Morgan State",
-      "rating": -1.44
-    },
-    {
-      "rank": 193,
-      "team": "Alcorn State",
-      "rating": -1.44
-    },
-    {
-      "rank": 194,
-      "team": "Butler",
-      "rating": -1.44
-    },
-    {
-      "rank": 195,
-      "team": "Davidson",
-      "rating": -1.44
-    },
-    {
-      "rank": 196,
-      "team": "Valparaiso",
-      "rating": -1.44
-    },
-    {
-      "rank": 197,
-      "team": "Drake",
-      "rating": -1.44
-    },
-    {
-      "rank": 198,
-      "team": "North Dakota",
-      "rating": -1.44
-    },
-    {
-      "rank": 199,
-      "team": "Charleston Southern",
-      "rating": -1.44
-    },
-    {
-      "rank": 200,
-      "team": "Maine",
-      "rating": -1.44
-    },
-    {
-      "rank": 201,
-      "team": "Dayton",
-      "rating": -1.44
-    },
-    {
-      "rank": 202,
       "team": "Stetson",
       "rating": -1.44
     },
     {
-      "rank": 203,
+      "rank": 192,
+      "team": "Dayton",
+      "rating": -1.44
+    },
+    {
+      "rank": 193,
       "team": "Morehead State",
       "rating": -1.44
     },
     {
-      "rank": 204,
+      "rank": 194,
+      "team": "Wagner",
+      "rating": -1.44
+    },
+    {
+      "rank": 195,
+      "team": "Morgan State",
+      "rating": -1.44
+    },
+    {
+      "rank": 196,
+      "team": "Davidson",
+      "rating": -1.44
+    },
+    {
+      "rank": 197,
+      "team": "Butler",
+      "rating": -1.44
+    },
+    {
+      "rank": 198,
       "team": "Indiana State",
       "rating": -1.44
     },
     {
-      "rank": 205,
+      "rank": 199,
+      "team": "Lafayette",
+      "rating": -1.44
+    },
+    {
+      "rank": 200,
+      "team": "Valparaiso",
+      "rating": -1.44
+    },
+    {
+      "rank": 201,
+      "team": "Drake",
+      "rating": -1.44
+    },
+    {
+      "rank": 202,
       "team": "Southeastern Louisiana",
       "rating": -1.44
     },
     {
+      "rank": 203,
+      "team": "Charleston Southern",
+      "rating": -1.44
+    },
+    {
+      "rank": 204,
+      "team": "North Dakota",
+      "rating": -1.44
+    },
+    {
+      "rank": 205,
+      "team": "Alcorn State",
+      "rating": -1.44
+    },
+    {
       "rank": 206,
-      "team": "Wagner",
+      "team": "Maine",
       "rating": -1.44
     },
     {
